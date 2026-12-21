@@ -146,7 +146,7 @@ function suggestions(){
  const matches=parts.filter(p=>matchPart(p,q)).sort((a,b)=>Number(norm(b.code)===q)-Number(norm(a.code)===q));
  const ms=q&&!adding?machines.filter(m=>norm(m.name).includes(q)):[];
  results.innerHTML=join(ms,m=>go(machineURL(m.pos),cutout(m,'')+'<b>'+m.name+'</b><span class="mono">p. '+m.pos+'</span>','hit'))+
- join(matches,p=>`<div class="hit">${go(partURL(p.code),cutout(p,'')+'<span>'+coded(p)+'</span>')}${addButton(p)}</div>`)||go("contact.html","No matching part code or name. Clear filters or send a worn-part photo for manual matching.",'empty');
+ join(matches,p=>`<div class="hit">${go(partURL(p.code),cutout(p,'')+'<span>'+coded(p)+'</span>')}${addButton(p)}</div>`)||go("/contact.html","No matching part code or name. Clear filters or send a worn-part photo for manual matching.",'empty');
  syncButtons();
 }
 function openSearch(menu=false,fromCart=false){
