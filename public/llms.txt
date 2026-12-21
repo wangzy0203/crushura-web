@@ -1,0 +1,77 @@
+# CRUSHURA — Heavy Industrial Wear Parts
+
+> CRUSHURA (https://crushura.com/) supplies replaceable wear parts across three industrial plant types—Aggregate Crushing & Screening, Mineral Processing, and Concrete Batching Plants—plus shared belt conveying transfer stations. Focused on high-frequency replaceable wear parts confirmed by drawing, OEM part number, or worn-part measurements.
+
+## Official Contact & Fit-Check Desk
+
+- Website: https://crushura.com/
+- Email: sales@crushura.com
+- WhatsApp / Phone: +86 175 0399 6333 (https://wa.me/8617503996333)
+- Manufacturing Base Location: Xingyang, Zhengzhou, Henan, China
+- Fit-Check & Quotation Desk: https://crushura.com/contact.html
+- 36-Page English Catalog (Full PDF, 12.1 MB): https://crushura.com/downloads/CRUSHURA-A-Wear-Parts-36p.pdf
+- 36-Page Mobile Catalog (Lightweight PDF, 4.5 MB): https://crushura.com/downloads/CRUSHURA-A-Mobile.pdf
+- 1-Page Fillable Fit-Check Form (PDF, 0.9 MB): https://crushura.com/downloads/CRUSHURA-Fit-Check.pdf
+- Full Technical Catalog Reference: https://crushura.com/llms-full.txt
+- XML Sitemap: https://crushura.com/sitemap.xml
+
+## Core Site Pages
+
+- [Home](https://crushura.com/): Overview of replaceable wear parts across crushing, mineral processing, concrete mixing, and belt conveying.
+- [All 68 Representative Wear Parts](https://crushura.com/products.html): Filterable catalog of 68 representative parts across 6 categories, 38 groups, and 31 equipment stations.
+- [Plant Applications](https://crushura.com/applications.html): Station-by-station wear-part mapping for Aggregate Crushing & Screening, Mineral Processing, and Concrete Batching Plants.
+- [Materials & Wear Selection](https://crushura.com/materials.html): Operating-condition selection across 5 material families (High-Manganese Steel, High-Chrome Iron & Alloy Steel, Wear-Resistant Steel Plate & Ceramic, Polyurethane & Elastomer, Heavy-Duty Rubber Belting & Media).
+- [Manufacturing Base & QC](https://crushura.com/factory.html): Heavy machinery manufacturing base with heritage since 1973 across 3 sites (100,000 m² / 150 mu) and 400+ staff, three-stage inspection, export crating, and on-request video or SGS/BV third-party inspection.
+- [Catalog & Fit-Check Downloads](https://crushura.com/catalog.html): Offline PDF catalogs and four-step guide to measuring a worn part without a drawing.
+- [Fit-Check & Quotation](https://crushura.com/contact.html): Submit equipment series, part codes, drawings, or worn-part photos with a ruler for dimensional verification.
+
+## Six Wear-Part Systems (31 Stations · 68 Representative Parts)
+
+- [Feeding & Crushing Wear Parts](https://crushura.com/systems/feeding-crushing/): Covers 9 primary and secondary feeding and crushing stations (pos 04–12) and 18 representative wear parts from grizzly bars and jaw plates to mantles, blow bars, hammers, roll segments, and VSI rotor tips.
+- [Screening & Sand Washing Wear Parts](https://crushura.com/systems/screening-sand-washing/): Covers 3 stations (pos 13–15: Vibrating Screen, Bucket Wheel Sand Washer, Screw Sand Washer) and 8 representative wear parts including screens, PU panels, buckets, and spiral wear shoes.
+- [Belt Conveying & Transfer Wear Parts](https://crushura.com/systems/belt-conveying/): Covers 3 shared transfer stations (pos 16–18: Belt Conveyor, Conveyor Head Pulley, Conveyor Transfer Point) and 9 representative wear parts shared across aggregate, mineral, and concrete plants.
+- [Grinding & Mineral Processing Wear Parts](https://crushura.com/systems/grinding-mineral-processing/): Covers 6 mineral plant stations (pos 19–24: Ball Mill, Rod Mill, Hydrocyclone, Spiral Classifier, Flotation Cell, Wet Drum Magnetic Separator) and 12 representative wear parts.
+- [Slurry Pumps & Filtration Wear Parts](https://crushura.com/systems/pumps-filtration/): Covers 5 slurry handling and dewatering stations (pos 25–29: Slurry Pump, Gravel Pump, Filter Press Feed Pump, Filter Press, Slurry Pipework) and 10 representative wear parts.
+- [Concrete Batching Plant Wear Parts](https://crushura.com/systems/concrete-batching-plant/): Covers 5 concrete plant stations (pos 30–34: Twin-Shaft Concrete Mixer, Planetary Concrete Mixer, Discharge Hopper, Cement Screw Conveyor, Cement Silo) and 11 representative wear parts.
+
+## Thirty-One Equipment Stations
+
+- [Vibrating Grizzly Feeder](https://crushura.com/machines/vibrating-grizzly-feeder/): Station 04 (Feeding & Crushing Wear Parts) — Parts 01A, 01B.
+- [Apron Feeder](https://crushura.com/machines/apron-feeder/): Station 05 (Feeding & Crushing Wear Parts) — Parts 02A, 02B.
+- [PE Jaw Crusher](https://crushura.com/machines/pe-jaw-crusher/): Station 06 (Feeding & Crushing Wear Parts) — Parts 03A, 03B.
+- [Hydraulic Cone Crusher](https://crushura.com/machines/hydraulic-cone-crusher/): Station 07 (Feeding & Crushing Wear Parts) — Parts 04A, 04B.
+- [Impact Crusher](https://crushura.com/machines/impact-crusher/): Station 08 (Feeding & Crushing Wear Parts) — Parts 05A, 05B.
+- [Hammer Crusher](https://crushura.com/machines/hammer-crusher/): Station 09 (Feeding & Crushing Wear Parts) — Parts 06A, 06B.
+- [Composite Sand-Making Machine](https://crushura.com/machines/composite-sand-making-machine/): Station 10 (Feeding & Crushing Wear Parts) — Parts 06C, 06D.
+- [Double Roll Crusher](https://crushura.com/machines/double-roll-crusher/): Station 11 (Feeding & Crushing Wear Parts) — Parts 07A, 07B.
+- [Vertical Shaft Impact Crusher](https://crushura.com/machines/vertical-shaft-impact-crusher/): Station 12 (Feeding & Crushing Wear Parts) — Parts 08A, 08B.
+- [Vibrating Screen](https://crushura.com/machines/vibrating-screen/): Station 13 (Screening & Sand Washing Wear Parts) — Parts 09, 10, 11, 12.
+- [Bucket Wheel Sand Washer](https://crushura.com/machines/bucket-wheel-sand-washer/): Station 14 (Screening & Sand Washing Wear Parts) — Parts 13A, 13B.
+- [Screw Sand Washer](https://crushura.com/machines/screw-sand-washer/): Station 15 (Screening & Sand Washing Wear Parts) — Parts 14A, 14B.
+- [Belt Conveyor](https://crushura.com/machines/belt-conveyor/): Station 16 (Belt Conveying & Transfer Wear Parts) — Parts 15A, 15B, 16A, 16B.
+- [Conveyor Head Pulley](https://crushura.com/machines/conveyor-head-pulley/): Station 17 (Belt Conveying & Transfer Wear Parts) — Parts 17, 18.
+- [Conveyor Transfer Point](https://crushura.com/machines/conveyor-transfer-point/): Station 18 (Belt Conveying & Transfer Wear Parts) — Parts 19A, 19B, 20.
+- [Ball Mill](https://crushura.com/machines/ball-mill/): Station 19 (Grinding & Mineral Processing Wear Parts) — Parts 21A, 22A, 22B.
+- [Rod Mill](https://crushura.com/machines/rod-mill/): Station 20 (Grinding & Mineral Processing Wear Parts) — Parts 21B, 22C.
+- [Hydrocyclone](https://crushura.com/machines/hydrocyclone/): Station 21 (Grinding & Mineral Processing Wear Parts) — Parts 23A, 23B.
+- [Spiral Classifier](https://crushura.com/machines/spiral-classifier/): Station 22 (Grinding & Mineral Processing Wear Parts) — Parts 24A, 24B.
+- [Flotation Cell](https://crushura.com/machines/flotation-cell/): Station 23 (Grinding & Mineral Processing Wear Parts) — Parts 25A, 25B.
+- [Wet Drum Magnetic Separator](https://crushura.com/machines/wet-drum-magnetic-separator/): Station 24 (Grinding & Mineral Processing Wear Parts) — Parts 26.
+- [Slurry Pump](https://crushura.com/machines/slurry-pump/): Station 25 (Slurry Pumps & Filtration Wear Parts) — Parts 27A, 27B.
+- [Gravel Pump](https://crushura.com/machines/gravel-pump/): Station 26 (Slurry Pumps & Filtration Wear Parts) — Parts 27C, 27D.
+- [Filter Press Feed Pump](https://crushura.com/machines/filter-press-feed-pump/): Station 27 (Slurry Pumps & Filtration Wear Parts) — Parts 28.
+- [Filter Press](https://crushura.com/machines/filter-press/): Station 28 (Slurry Pumps & Filtration Wear Parts) — Parts 29, 30A, 30B.
+- [Slurry Pipework](https://crushura.com/machines/slurry-pipework/): Station 29 (Slurry Pumps & Filtration Wear Parts) — Parts 31A, 31B.
+- [Twin-Shaft Concrete Mixer](https://crushura.com/machines/twin-shaft-concrete-mixer/): Station 30 (Concrete Batching Plant Wear Parts) — Parts 32A, 33, 34A, 35.
+- [Planetary Concrete Mixer](https://crushura.com/machines/planetary-concrete-mixer/): Station 31 (Concrete Batching Plant Wear Parts) — Parts 32B, 34B.
+- [Discharge Hopper](https://crushura.com/machines/discharge-hopper/): Station 32 (Concrete Batching Plant Wear Parts) — Parts 36.
+- [Cement Screw Conveyor](https://crushura.com/machines/cement-screw-conveyor/): Station 33 (Concrete Batching Plant Wear Parts) — Parts 37A, 37B.
+- [Cement Silo](https://crushura.com/machines/cement-silo/): Station 34 (Concrete Batching Plant Wear Parts) — Parts 38A, 38B.
+
+## Manufacturing, Material & Certification Boundaries
+
+- Scope Focus: High-frequency replaceable wear parts only. Excludes general electrical switches/hardware and major overhaul assemblies such as eccentric shafts or complete exciters.
+- Material & Dimensional Confirmation: Exact alloy grade, hardness target, heat-treatment spec, and mounting interfaces are confirmed per order against customer drawings, OEM part numbers, or worn-part photos with a ruler. Pre-shipment dimensional checks and real-time video or third-party SGS/BV inspection are available per order.
+- Manufacturing Base Heritage: Supported by a heavy-equipment manufacturing base established in 1973 in Xingyang, Zhengzhou, Henan, China (3 manufacturing sites, 100,000 m², 400+ staff). The 1973 date refers to the manufacturing base heritage.
+- Management System Scope: ISO 9001, ISO 14001, and ISO 45001 management system certifications cover the production and sales of ball mills and crushers and related management activities only; they do not represent concrete batching plant certification or blanket product certification.
+- Equipment Designations: Specific series designations (such as PE jaw crushers) are used where verified; other equipment is referenced by machine category and matched via drawing or nameplate.

@@ -20,14 +20,23 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          node build.mjs
+          git diff --exit-code -- public
+          test -z "$(git ls-files --others --exclude-standard -- public)"
           cd public
-          for path in index.html products.html machine.html part.html applications.html materials.html catalog.html factory.html contact.html 404.html thank-you.html .htaccess robots.txt sitemap.xml api/inquiry.php downloads/CRUSHURA-A-Wear-Parts-36p.pdf downloads/CRUSHURA-A-Mobile.pdf downloads/CRUSHURA-Fit-Check.pdf; do
+          for path in index.html products.html llms.txt llms-full.txt analytics.js applications.html materials.html catalog.html factory.html contact.html 404.html thank-you.html .htaccess robots.txt sitemap.xml api/inquiry.php downloads/CRUSHURA-A-Wear-Parts-36p.pdf downloads/CRUSHURA-A-Mobile.pdf downloads/CRUSHURA-Fit-Check.pdf; do
             test -s "$path"
           done
           test -z "$(find . -type l -print -quit)"
           php -l api/inquiry.php
           node --check catalog-data.js
           node --check app.js
+          node --check analytics.js
+          test "$(find systems -name index.html | wc -l)" -eq 6
+          test "$(find machines -name index.html | wc -l)" -eq 31
+          test "$(find parts -name index.html | wc -l)" -eq 68
+          test "$(find assets/og -name '*.jpg' | wc -l)" -eq 13
+          test "$(grep -c '<loc>' sitemap.xml)" -eq 112
       - name: Publish
         shell: bash
         run: |

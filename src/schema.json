@@ -1,0 +1,134 @@
+{
+  "Organization": {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://crushura.com/#organization",
+    "name": "CRUSHURA",
+    "alternateName": "Crushura Heavy Industrial Wear Parts",
+    "url": "https://crushura.com/",
+    "logo": "https://crushura.com/assets/Crushura.png",
+    "email": "sales@crushura.com",
+    "telephone": "+86 175 0399 6333",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Xingyang, Zhengzhou",
+      "addressRegion": "Henan",
+      "addressCountry": "CN"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "sales",
+      "email": "sales@crushura.com",
+      "telephone": "+86 175 0399 6333",
+      "availableLanguage": [
+        "English"
+      ]
+    },
+    "knowsAbout": [
+      "Crusher Wear Parts",
+      "PE Jaw Crusher Jaw Plates and Side Guards",
+      "Cone Crusher Mantles and Bowl Liners",
+      "Impact Crusher Blow Bars and Liners",
+      "Vibrating Screen Mesh and Polyurethane Screen Panels",
+      "Belt Conveyor Wear Parts and Ceramic Chute Liners",
+      "Ball Mill and Rod Mill Liners and Grinding Media",
+      "Slurry Pump Wet-End Parts and Filter Press Consumables",
+      "Concrete Batching Plant Mixer Blades, Arms and Liners"
+    ]
+  },
+  "WebSite": {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://crushura.com/#website",
+    "name": "CRUSHURA",
+    "url": "https://crushura.com/",
+    "publisher": {
+      "@id": "https://crushura.com/#organization"
+    }
+  },
+  "ContactPage": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Request a Parts Fit-Check & Quote",
+    "url": "https://crushura.com/contact.html",
+    "mainEntity": {
+      "@id": "https://crushura.com/#organization"
+    }
+  },
+  "FAQPage_home_and_contact": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What industrial plants and wear parts does Crushura supply?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Crushura supplies high-frequency replaceable wear parts across three plant types—aggregate crushing and screening lines, mineral processing plants, and concrete batching plants—plus shared belt conveying transfer points, covering 31 equipment stations and 68 representative parts."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I confirm part fitment if I do not have a CAD drawing?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Measure overall length, width, and thickness at the least-worn edge, record bolt hole count, diameter, and center-to-center spacing, and send straight-on photos of the wear face, mounting back face, and equipment nameplate with a ruler via email or WhatsApp."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How are wear-part material grades and hardness confirmed?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Exact alloy grade, hardness target, elastomer compound, and plate thickness are confirmed per order against your part drawing, OEM reference number, and operating conditions such as rock hardness, impact load, and wet or dry service."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can buyers inspect parts before export shipment?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Three-stage dimensional and pre-shipment checks are carried out before packing, and real-time video inspection or on-site third-party inspection by SGS or BV can be arranged on request prior to dispatch."
+        }
+      }
+    ]
+  },
+  "FAQPage_factory_and_materials": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the manufacturing background behind Crushura?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Crushura wear parts are supported by a heavy-equipment manufacturing base established in 1973 in Xingyang, Zhengzhou, Henan, China, operating across three sites covering 100,000 square meters with more than 400 production, engineering, and quality-control staff."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What scope do the ISO 9001, ISO 14001, and ISO 45001 certificates cover?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The ISO 9001, ISO 14001, and ISO 45001 management system certifications cover the production and sales of ball mills and crushers and related management activities only. They do not apply to concrete batching plants or represent blanket product certification."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How are wear parts packed for ocean freight?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Small and medium parts are packed in ISPM-15 non-fumigation plywood crates with rust-preventive oil and moisture-barrier wrapping, while heavy liners and components use reinforced steel frames with timber dunnage and supervised 20GP or 40HQ container lashing."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Crushura supply electrical switches or major overhaul shafts?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Crushura focuses on high-frequency replaceable wear parts such as liners, jaw plates, mantles, blow bars, screens, mixer blades, pump wet-end parts, filter cloths, and conveyor consumables, excluding general electrical hardware and major overhaul assemblies like eccentric shafts or exciters."
+        }
+      }
+    ]
+  }
+}

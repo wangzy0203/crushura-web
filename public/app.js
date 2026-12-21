@@ -1,213 +1,5 @@
 'use strict';
 (()=>{
-const COPY = [
-  [
-    "Products",
-    "By Machine",
-    "Materials",
-    "Applications",
-    "Factory",
-    "Catalog",
-    "Request Quote",
-    "Request Quote (2)",
-    "Request Quote",
-    "Replacement wear parts for mining, aggregate & concrete plants · Zhengzhou, Henan, China",
-    "Categories",
-    "Feeding & Crushing",
-    "Screening & Sand Washing",
-    "Belt Conveying",
-    "Grinding & Mineral Processing",
-    "Pumps & Filtration",
-    "Concrete Batching Plant",
-    "Lines",
-    "Aggregate Crushing",
-    "Mineral Processing",
-    "Concrete Batching",
-    "Belt Conveying",
-    "Resources",
-    "36-Page Catalog",
-    "Materials Guide",
-    "Fit-Check Form",
-    "Company",
-    "Factory & QC",
-    "Contact",
-    "© Crushura. Final dimensions and fitment confirmed per order."
-  ],
-  [
-    "index.html",
-    "",
-    "WEAR & REPLACEMENT PARTS",
-    "Wear Parts Built for Heavy Crushing & Mixing",
-    "04B Mantle",
-    "Hydraulic Cone Crusher",
-    "Select Line",
-    "Select Machine",
-    "View Parts →",
-    "FIND BY MACHINE",
-    "Start from Your Equipment",
-    "Aggregate Crushing",
-    "Mineral Processing",
-    "Concrete Batching",
-    "p. 06",
-    "View Parts →",
-    "PRODUCT RANGE",
-    "Six Core Wear-Part Categories",
-    "Browse All 38 Groups →",
-    "01",
-    "Feeding & Crushing",
-    "8 Groups",
-    "Jaw plate · Mantle · Blow bar",
-    "02",
-    "Screening & Sand Washing",
-    "6 Groups",
-    "Screen mesh · PU panel · Wear shoes",
-    "03",
-    "Belt Conveying",
-    "6 Groups",
-    "Conveyor belt · Idler · Belt cleaner blade",
-    "04",
-    "Grinding & Mineral Processing",
-    "6 Groups",
-    "Mill shell liner · Grinding balls · Rotor",
-    "05",
-    "Pumps & Filtration",
-    "5 Groups",
-    "Slurry pump impeller · Filter cloth · Plate",
-    "06",
-    "Concrete Batching Plant",
-    "7 Groups",
-    "Mixer blade · Mixing arm · Shaft seal",
-    "MATERIALS & WEAR LIFE",
-    "Matched to Impact, Abrasion & Wet Duty",
-    "Materials & Fit-Check Guide →",
-    "High-Manganese Steel",
-    "High impact · Jaw plate, mantle, bowl liner",
-    "High-Chrome & Alloy Steel",
-    "High abrasion · Mixer blade, impeller, blow bar",
-    "Wear Plate & Ceramic",
-    "Sliding chutes · Pan liner, skirt liner, ceramic liner",
-    "Polyurethane & Rubber",
-    "Screening & belts · PU panel, belt cleaner, skirt rubber",
-    "MANUFACTURING BASE",
-    "FAC-077",
-    "Manufacturing facility overview",
-    "FAC-012",
-    "Structural fabrication bay",
-    "1973",
-    "Manufacturing heritage",
-    "100,000 m²",
-    "3 manufacturing sites",
-    "400+",
-    "Production & QC staff",
-    "Fabrication, CNC machining, three-stage inspection, live video audit & export crating in Zhengzhou, China.",
-    "FAC-039/035/037/041/042",
-    "ISO 9001 / 14001 / 45001 scope: ball mills & crushers production and sales. Reference badges only.",
-    "Tour Factory & Quality →",
-    "Send a Drawing or Worn-Part Photo",
-    "Get fitment confirmation, material recommendation, and export quote.",
-    "Start Fit-Check RFQ",
-    "Download 36-Page Catalog (PDF)",
-    "Belt Conveyor & Transfer"
-  ],
-  [
-    "products.html",
-    "COMPLETE SPARE-PARTS DIRECTORY",
-    "All 68 Representative Wear Parts",
-    "6 categories, 38 part groups, and 31 equipment positions across crushing, mineral processing, and concrete batching lines.",
-    "Search by part name, equipment, or catalog code (e.g. 03A, Jaw plate, Ball Mill)...",
-    "All (68)",
-    "All Lines",
-    "Aggregate Crushing",
-    "Mineral Processing",
-    "Concrete Batching",
-    "Belt Conveying",
-    "Showing <N> of 68 representative parts",
-    "No matching part code or name. Clear filters or send a worn-part photo for manual matching.",
-    "03A",
-    "Jaw plate",
-    "PE Jaw Crusher · p. 06",
-    "View Spec",
-    "+ Fit-Check",
-    "Added ✓",
-    "Need a size or part not shown here? Send your drawing or worn-part dimensions for custom fit verification."
-  ],
-  [
-    "machine.html",
-    "By Machine (31 Positions)",
-    "By Category (6 Categories)",
-    "EQUIPMENT POSITION · CATALOG p. <XX>",
-    "<Equipment Name>",
-    "PE Jaw Crusher",
-    "Common replaceable wear parts at this station. Confirmed series and dimensions are verified against drawings or worn samples before production.",
-    "3:2",
-    "Category: <Category>",
-    "Line: <Production Line>",
-    "Representative Parts: <N>",
-    "Replaceable Wear Parts for This Station",
-    "03A",
-    "Jaw plate",
-    "View Part Sheet →",
-    "+ Add to Fit-Check",
-    "14A",
-    "Machine model compatibility confirmed per drawing or worn sample.",
-    "28",
-    "Impeller stage and pump model confirmed per drawing or nameplate.",
-    "35",
-    "Seal assembly structure confirmed per mixer model or worn sample.",
-    "Back to All 68 Parts",
-    "Open Full 36-Page Catalog (PDF)"
-  ],
-  [
-    "part.html",
-    "Home / Products / <Category> / <Equipment> / <Code> <Part Name>",
-    "Catalog A · p. 06",
-    "Fits: <Equipment Name>",
-    "View all parts for this machine →",
-    "CATALOG CODE <XX>",
-    "<Part Name>",
-    "Jaw plate",
-    "Replaceable wear part for <Equipment Name>. Final dimensions, mounting hole layout, and alloy grade are verified before production.",
-    "Part Category",
-    "<Category Name>",
-    "Equipment Position",
-    "<Equipment Name> (Catalog p. <XX>)",
-    "Production Line",
-    "<Line(s)>",
-    "Typical Material Family",
-    "<Material Family> · Exact alloy grade and hardness range confirmed per order against your drawing and operating duty.",
-    "Fitment Verification",
-    "By customer drawing, OEM reference number, or worn-part measurement",
-    "Export Packing",
-    "ISPM-15 plywood crate with rust-preventive protection (or reinforced steel frame for heavy parts)",
-    "Request Fit-Check Quote",
-    "contact.html",
-    "+ Add to Inquiry List",
-    "What to Share for Accurate Fitment",
-    "01 / Equipment Series",
-    "Machine model or nameplate photo (e.g., PE series jaw crusher)",
-    "02 / Key Dimensions",
-    "Overall length, width, thickness, and bolt-hole center distances",
-    "03 / Worn-Part Photos",
-    "Front, back, and mounting-face photos next to a ruler or tape",
-    "04 / Duty & Quantity",
-    "Rock, ore, or concrete mix type, quantity, and destination port",
-    "Other Wear Parts on This Machine",
-    "03B Side guard",
-    "03A Jaw plate"
-  ],
-  [],
-  [],
-  [],
-  [],
-  [
-    "contact.html",
-    "",
-    "",
-    "",
-    "",
-    "No parts added yet. Browse the catalog or enter part names directly in the form."
-  ]
-];
 const seq=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
 const svg=(box,content,cls='')=>`<svg preserveAspectRatio="xMidYMid ${cls==='plant'||cls==='shop'?'slice':'meet'}" viewBox="${box}" class="${cls}" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${content}</svg>`;
 const path=d=>`<path d="${d}"/>`;
@@ -226,116 +18,38 @@ chute:path('M16 9H112L97 50H78V60H52V50H30ZM22 17H106M28 32H102M29 18L34 32L43 4
 }[k];
 return svg('0 0 130 84',d,'tech');
 }
-function sample(i){
-return svg('0 0 70 40',[
-seq(7,j=>path(`M${4+j*8} 34l11-28`)),
-seq(6,j=>path(`M${2+j*9} 34l10-28M${2+j*9} 6l10 28`)),
-seq(5,j=>path(`M${4+j*12} 6v28`))+path('M4 6h48M4 20h48M4 34h48'),
-seq(4,j=>path(`M3 ${7+8*j}q7 -6 14 0t14 0t14 0t14 0`))
-][i],'sample')
-}
-
-const {categories:cats, lines, groups, machines, parts, pdfs}=CATALOG;
-const [nav,home,prod,mach,spec,mat,apps,fact,book,form]=COPY;
+const {categories:cats, lines, groups, machines, parts}=CATALOG;
 const pad=n=>String(n).padStart(2,'0');
 const join=(a,fn)=>a.map(fn).join('');
 const partBy=c=>parts.find(x=>x.code===c);
 const machineBy=n=>machines.find(x=>x.pos===n);
 const atStation=n=>parts.filter(x=>x.pos===n);
 const groupOf=p=>groups[Number(p.group)-1];
-const lineNames=p=>groupOf(p).lines.filter(x=>x!==3).map(x=>lines[x]).join(' · ');
-const partURL=c=>'/part.html?code='+c;
-const machineURL=n=>'/machine.html?pos='+n;
-const catURL=c=>'/machine.html?cat='+pad(c+1);
-const dirURL=(key,i)=>'products.html?'+key+'='+pad(i+1);
-const pdf=i=>'/downloads/'+pdfs[i];
-const img=(url,alt,attr='')=>`<img src="/assets/${url}" alt="${alt}" ${attr}>`;
-const cutout=(obj,alt=obj.name)=>img('catalog/'+(obj.code?'p'+obj.code:'m'+obj.pos)+'.webp',alt,'width="768" height="512"');
+const partURL=c=>'/parts/'+partBy(c).slug+'/';
+const machineURL=n=>'/machines/'+machineBy(n).slug+'/';
+const cutout=(obj,alt='')=>'<img src="/assets/catalog/'+(obj.code?'p'+obj.code:'m'+obj.pos)+'.webp" alt="'+alt+'" width="'+obj.width+'" height="'+obj.height+'" loading="lazy" decoding="async">';
 const go=(url,label,cl='',attr='')=>`<a href="${url}" class="${cl}" ${url.endsWith(".pdf")?'target="_blank" rel="noopener"':""} ${attr}>${label}</a>`;
 const action=(label,attr,cl='')=>`<button type="button" class="${cl}" ${attr}>${label}</button>`;
 const eyebrow=s=>`<div class="eye">${s}</div>`;
 const heading=(label,title)=>`<div class="head">${eyebrow(label)}<h2>${title}</h2></div>`;
 const coded=p=>`<span class="code">${p.code}</span> <b>${p.name}</b>`;
 const option=(value,label)=>({value:String(value),label});
-const opts=(items,val)=>join(items,o=>`<option value="${o.value}" ${o.value===val?'selected':''}>${o.label}</option>`);
-function picker(id,label,items,value='',prefix=''){
- const active=items.find(o=>o.value===value)||items[0];
- return `<label class="pick">${prefix}<span>${active.label}</span>${icon('chev')}<select id="${id}" aria-label="${label}">${opts(items,value)}</select></label>`;
-}
-const addButton=(p,s=prod[17],cl='add')=>action(s,`data-add="${p.code}" data-label="${s}" aria-pressed="false"`,cl);
+const opts=(items,val)=>join(items,o=>'<option value="'+o.value+'" '+(o.value===val?'selected':'')+'>'+o.label+'</option>');
+const addButton=(p,s="+ Fit-Check",cl='add')=>action(s,`data-add="${p.code}" data-label="${s}" aria-pressed="false"`,cl);
 const stationLinks=[[6,7,13,16],[6,7,16,19],[16,17,18,30]];
 const drawings={6:'jaw',7:'cone',13:'screen',16:'belt',17:'pulley',18:'chute',19:'mill',30:'mix'};
 const stationsForLine=i=>machines.filter(m=>i<0||atStation(m.pos).some(p=>groupOf(p).lines.includes(i)));
-const stationOptions=i=>[option('',home[7]),...stationsForLine(i).map(m=>option(m.pos,m.name))];
-const stationName=(i,n)=>n===16&&i!==2?home[73]:machineBy(pad(n)).name;
+const stationOptions=i=>[option('',"Select Machine"),...stationsForLine(i).map(m=>option(m.pos,m.name))];
+const stationName=(i,n)=>n===16&&i!==2?"Belt Conveyor & Transfer":machineBy(pad(n)).name;
 function flow(i=0,num=6){
  const pos=pad(num),name=stationName(i,num),belt=(num===16&&i!==2);
  const list=belt?['15B','16A','18','19B'].map(partBy):atStation(pos);
- return `<div class="row">${heading(home[9],home[10])}<div class="tabs">${join(lines.slice(0,3),(t,j)=>action(t,`data-line="${j}" aria-pressed="${j===i}"`,'tab'))}</div></div>
+ return `<div class="row">${heading("FIND BY MACHINE","Start from Your Equipment")}<div class="tabs">${join(lines.slice(0,3),(t,j)=>action(t,`data-line="${j}" aria-pressed="${j===i}"`,'tab'))}</div></div>
  <div class="pipeline blueprint">${join(stationLinks[i],(n,j)=>action(`<span class="mono">${pad(j+1)}</span>${machineLine(drawings[n])}<strong>${stationName(i,n)}</strong>${j<3?'<i>'+icon()+'</i>':''}`,`data-station="${n}" aria-pressed="${n===num}"`,'node'))}</div>
- <div class="outcome" aria-live="polite"><div class="caption"><span class="mono">p. ${belt?'16–18':pos}</span>${go(machineURL(pos),`<h3>${name}</h3><span class="link">${home[15]}</span>`)}</div>
+ <div class="outcome" aria-live="polite"><div class="caption"><span class="mono">p. ${belt?'16–18':pos}</span>${go(machineURL(pos),`<h3>${name}</h3><span class="link">${"View Parts →"}</span>`)}</div>
  <div class="quick-parts n${list.length}">${join(list,p=>go(partURL(p.code),`<div class="shot">${cutout(p,'')}</div><div class="keytxt">${coded(p)}</div>`,'part'))}</div></div>`;
 }
-function filterBar(key,labels,active){
- return `<div class="filters">${join(labels,(s,i)=>action(s,`data-filter="${key}" data-id="${i-1}" aria-pressed="${i-1===active}"`,'filter'))}</div>`;
-}
-const notice=p=>({'14A':mach[17],'28':mach[19],'35':mach[21]})[p.code]||'';
-
-function partPanel(p,isDirectory=false,includeMachine=false){
- const m=machineBy(p.pos),link=partURL(p.code),meta=go(machineURL(p.pos),m.name+' · p. '+p.pos,'meta');
- return `<article class="product" data-code="${p.code}">
- ${go(link,cutout(p,''),'shot',`aria-label="${p.name}"`)}
- <div class="info">${go(link,coded(p),'part-title')}
- ${isDirectory||includeMachine?meta:''}
- <span class="tag">${isDirectory?cats[m.category]:p.material||''}</span>
- ${!isDirectory&&notice(p)?'<p class="notice">'+notice(p)+'</p>':''}</div>
- <div class="product-actions">${go(link,isDirectory?prod[16]:mach[14],'view')}${addButton(p,isDirectory?prod[17]:mach[15])}</div></article>`;
-}
-const resultCount=n=>prod[11].replace('<N>',n);
-const browseParts=(list,dir=false,m=false)=>join(list,p=>partPanel(p,dir,m));
-const switchLink=(url,label,on)=>go(url,label,'tab',`aria-current="${on?'page':'false'}"`);
-const fitNote=s=>s?`<div class="notice">${s}</div>`:'';
-function machinePage(pos='06',category=-1){
- const byCat=category!==-1;
- const m=byCat?machines.find(x=>x.category===category):machineBy(pos);
- const index=m.category,list=byCat?parts.filter(x=>groupOf(x).category===index):atStation(pos);
- const options=byCat?cats.map((n,i)=>option(catURL(i),pad(i+1)+' · '+n)):machines.map(x=>option(machineURL(x.pos),'p. '+x.pos+' · '+x.name));
- const selected=byCat?catURL(index):machineURL(pos);
- const control=`<div class="switch row"><div class="tabs">${switchLink(machineURL(m.pos),mach[1],!byCat)}${switchLink(catURL(index),mach[2],byCat)}</div>${picker('switch-machine',mach[byCat?2:1],options,selected)}</div>`;
- const hero=byCat?`<div class="category-head">${eyebrow(home[16]+' · '+pad(index+1))}<h1>${cats[index]}</h1>
- <div class="station-list">${join(machines.filter(x=>x.category===index),x=>go(machineURL(x.pos),cutout(x,'')+`<span><span class="mono">p. ${x.pos}</span> ${x.name}</span>`))}</div></div>`:
- `<div class="machine-hero"><div>${eyebrow(mach[3].replace('<XX>',pos))}<h1>${m.name}</h1><p>${mach[6]}</p></div>
- <div class="machine-art blueprint">${cutout(m)}</div>
- <div class="meta-row"><span>${mach[8].replace('<Category>',go(catURL(index),cats[index]))}</span><span>${mach[9].replace('<Production Line>',lineNames(list[0]))}</span><span>${mach[10].replace('<N>',list.length)}</span></div></div>`;
- return `<div class="wrap">${control}${hero}
- <section class="station-parts"><h2>${byCat?mach[10].replace('<N>',list.length):mach[11]}</h2>
- <div class="product-grid ${byCat?'category-grid':'station-grid count-'+list.length}">${browseParts(list,false,byCat)}</div></section>
- <div class="row back-links">${go(prod[0],icon('prev')+mach[22],'link')}${go(pdf(0),mach[23]+icon('out'),'link')}</div></div>`;
-}
-function steps(text,start,count,draw=false){
- return `<div class="steps cols-${count}">${seq(count,i=>{
- const [num,label]=text[start+i*2].split(' / ');
- return `<div>${draw?diagram(i):''}<h3><span class="code">${num} /</span> ${label}</h3><p>${text[start+i*2+1]}</p></div>`;
- })}</div>`;
-}
-function partPage(code='03A'){
- const p=partBy(code),m=machineBy(p.pos),other=atStation(p.pos).filter(x=>x!==p);
- const crumb=[go('/','Home'),go(prod[0],nav[0]),go(dirURL('cat',m.category),cats[m.category]),go(machineURL(m.pos),m.name),code+' '+p.name];
- const name=`<div class="sheet-title">${eyebrow(spec[5].replace('<XX>',code))}<h1>${p.name}</h1><p>${spec[8].replace('<Equipment Name>',m.name)}</p></div>`;
- const rows=[go(catURL(m.category),cats[m.category]),go(machineURL(m.pos),spec[12].replace('<Equipment Name>',m.name).replace('<XX>',m.pos)),lineNames(p),
- spec[16].replace('<Material Family> · ',p.material?p.material+' · ':''),spec[18],spec[20]];
- const table=`<dl class="spec-table">${join(rows,(value,i)=>`<div><dt>${spec[9+i*2]}</dt><dd>${value}</dd></div>`)}</dl>`;
- return `<div class="wrap"><div class="crumb-row"><div class="crumb">${crumb.join(' <span>/</span> ')}</div>${picker('switch-part',spec[5].replace('<XX>',code),parts.map(x=>option(partURL(x.code),x.code+' · '+x.name)),partURL(code))}</div>
- <div class="sheet">${name}
- <div class="sheet-image"><div class="part-visual"><span class="mono">${spec[2].replace('06',m.pos)}</span>${cutout(p)}</div>
- ${go(machineURL(m.pos),cutout(m,'')+`<div><b>${spec[3].replace('<Equipment Name>',m.name)}</b><span>${spec[4]}</span></div>`,'fits')}</div>
- <div class="sheet-spec">${table}${fitNote(notice(p))}
- <div class="actions">${go(form[0],spec[21]+icon('out'),'btn primary',`data-order="${code}"`)}${addButton(p,spec[23],'btn plain')}</div></div></div></div>
- <section class="band pale"><div class="wrap"><h2>${spec[24]}</h2>${steps(spec,25,4)}</div></section>
- ${other.length?`<section class="band wrap related"><h2>${spec[33]}</h2><div class="product-grid">${browseParts(other)}</div></section>`:''}`;
-}
-
-
+const resultCount=n=>"Showing <N> of 68 representative parts".replace('<N>',n);
 const $=(s,root=document)=>root.querySelector(s), all=(s,root=document)=>Array.from(root.querySelectorAll(s));
 const page=document.body.dataset.page, params=new URLSearchParams(location.search);
 let cat=Number(params.get('cat'))-1,line=Number(params.get('line'))-1;
@@ -352,11 +66,14 @@ function filterProducts(){
  const hits=parts.filter(p=>(cat<0||groupOf(p).category===cat)&&(line<0||groupOf(p).lines.includes(line))&&matchPart(p,q));
  for(const b of all('[data-filter]')) b.setAttribute('aria-pressed',String(Number(b.dataset.id)===(b.dataset.filter==='cat'?cat:line)));
  $('#result-count').textContent=resultCount(hits.length);
- $('.directory').innerHTML=hits.length?browseParts(hits,true):go(form[0],prod[12],'empty');
+ const visible=new Set(hits.map(p=>p.code));
+ for(const card of all('.directory [data-code]'))card.hidden=!visible.has(card.dataset.code);
+ $('#no-results').hidden=hits.length!==0;
  syncButtons();
  const u=new URL(location.href);
- for(const [k,v] of [['cat',cat+1],['line',line+1],['q',$('#product-search').value.trim()]]) v?u.searchParams.set(k,k==='q'?v:pad(v)):u.searchParams.delete(k);
- try{history.replaceState(null,'',u.href)}catch{}
+ u.searchParams.delete('q');
+ for(const [k,v] of [['cat',cat+1],['line',line+1]]) v?u.searchParams.set(k,pad(v)):u.searchParams.delete(k);
+ if(u.href!==location.href)try{history.replaceState(null,'',u.href)}catch{}
 }
 const storageKey='crushura.fit-check.v1';
 function loadCart(){
@@ -367,17 +84,17 @@ function loadCart(){
 }
 let cart=loadCart(),autoText=[],autoModel='';
 function syncButtons(){
- for(const n of all('.req span')) n.textContent=nav[6]+(cart.length?' ('+cart.length+')':'');
+ for(const n of all('.req span')) n.textContent="Request Quote"+(cart.length?' ('+cart.length+')':'');
  for(const b of all('[data-add]')){
  const chosen=cart.includes(b.dataset.add);
- b.setAttribute('aria-pressed',String(chosen)); b.textContent=chosen?prod[18]:b.dataset.label;
+ b.setAttribute('aria-pressed',String(chosen)); b.textContent=chosen?"Added ✓":b.dataset.label;
  }
 }
 function renderCart(){
  syncButtons();
  if(!$('#cart'))return;
  const items=cart.map(partBy);
- $('#cart').innerHTML=items.length?join(items,p=>`<div class="cart-row">${go(partURL(p.code),cutout(p,'')+'<span>'+coded(p)+'</span>')}${action(icon('close'),`data-remove="${p.code}" aria-label="× ${p.code} ${p.name}"`,'ico-btn')}</div>`):'<p>'+form[5]+'</p>';
+ $('#cart').innerHTML=items.length?join(items,p=>`<div class="cart-row">${go(partURL(p.code),cutout(p,'')+'<span>'+coded(p)+'</span>')}${action(icon('close'),`data-remove="${p.code}" aria-label="× ${p.code} ${p.name}"`,'ico-btn')}</div>`):'<p>'+"No parts added yet. Browse the catalog or enter part names directly in the form."+'</p>';
  const codeField=$('#codes'),model=$('#model');
  const custom=codeField.value.split('\n').filter(s=>s.trim()&&!autoText.includes(s.trim()));
  autoText=items.map(p=>p.code+' '+p.name);
@@ -407,7 +124,15 @@ function fitFields(){
 function changeCart(code,remove=false){
  if(!partBy(code))return;
  if(remove)cart=cart.filter(c=>c!==code);
- else if(!cart.includes(code))cart.push(code);
+ else if(!cart.includes(code)){
+  cart.push(code);
+  const part=partBy(code);
+  if(['products','machine','part','system'].includes(page)){
+   if(location.hostname==='crushura.com' && location.protocol==='https:')window.gtag?.('event','part_add_to_inquiry',{
+    part_code:part.code,station_pos:part.pos,system_slug:CATALOG.systems[machineBy(part.pos).category]
+   });
+  }
+ }
  try{localStorage.setItem(storageKey,JSON.stringify(cart))}catch{}
  renderCart();
 }
@@ -421,7 +146,7 @@ function suggestions(){
  const matches=parts.filter(p=>matchPart(p,q)).sort((a,b)=>Number(norm(b.code)===q)-Number(norm(a.code)===q));
  const ms=q&&!adding?machines.filter(m=>norm(m.name).includes(q)):[];
  results.innerHTML=join(ms,m=>go(machineURL(m.pos),cutout(m,'')+'<b>'+m.name+'</b><span class="mono">p. '+m.pos+'</span>','hit'))+
- join(matches,p=>`<div class="hit">${go(partURL(p.code),cutout(p,'')+'<span>'+coded(p)+'</span>')}${addButton(p)}</div>`)||go(form[0],prod[12],'empty');
+ join(matches,p=>`<div class="hit">${go(partURL(p.code),cutout(p,'')+'<span>'+coded(p)+'</span>')}${addButton(p)}</div>`)||go("contact.html","No matching part code or name. Clear filters or send a worn-part photo for manual matching.",'empty');
  syncButtons();
 }
 function openSearch(menu=false,fromCart=false){
@@ -466,10 +191,11 @@ document.addEventListener('change',e=>{
  if(el.id==='quick-line'){
  const select=$('#quick-machine');
  select.innerHTML=opts(stationOptions(el.value===''?-1:Number(el.value)),'');
- select.closest('.pick').querySelector('span').textContent=home[7];
+ select.closest('.pick').querySelector('span').textContent="Select Machine";
  }else if(el.id.startsWith('switch-'))location.assign(el.value);
 });
 if(page==='index'){
+ $('.quick [type=submit]').disabled=false;
  $('.quick').onsubmit=e=>{
  e.preventDefault();const pos=$('#quick-machine').value;
  const i=Number($('#quick-line').value);
@@ -482,18 +208,6 @@ if(page==='products'){
  q.value=params.get('q')||'';
  q.oninput=()=>{q.closest('.search').classList.toggle('filled',!!q.value);filterProducts()};
  q.oninput();
-}
-if(page==='machine'){
- const pos=pad(params.get('pos')||6),m=machineBy(pos)||machineBy('06');
- if(cat>=0||m.pos!=='06')$('link[rel=canonical]').href='https://crushura.com'+(cat>=0?catURL(cat):machineURL(m.pos));
- if(cat>=0||m.pos!=='06')$('main').innerHTML=machinePage(m.pos,cat);
- document.title=(cats[cat]||m.name)+' · Crushura';
-}
-if(page==='part'){
- const p=partBy((params.get('code')||'03A').toUpperCase())||partBy('03A');
- if(p.code!=='03A')$('link[rel=canonical]').href='https://crushura.com'+partURL(p.code);
- if(p.code!=='03A')$('main').innerHTML=partPage(p.code);
- document.title=p.code+' '+p.name+' · Crushura';
 }
 if(page==='applications'){
  const mark=()=>all('.line-tabs a').forEach(a=>a.setAttribute('aria-current',a.hash===(location.hash||'#line-1')?'page':'false'));
@@ -537,14 +251,38 @@ if(page==='contact'){
   const timer=setTimeout(()=>controller.abort(),20000);
   try{
    if(!/^https?:$/.test(location.protocol))throw new Error();
+   const lineValue=$('#line').value.trim().toLowerCase();
+   const productionLine=/^aggregate\b/.test(lineValue)?'aggregate':
+    /^mineral\b/.test(lineValue)?'mineral':/^concrete\b/.test(lineValue)?'concrete':'other';
+   const selected=new Set(cart);
+   for(const entry of $('#codes').value.toUpperCase().split(/[^A-Z0-9]+/)){
+    if(partBy(entry))selected.add(entry);
+   }
+   const lead={form_location:'contact_page',production_line:productionLine,
+    parts_count:selected.size,has_part_code:selected.size?'yes':'no'};
    const response=await fetch(rfq.action,{
     method:'POST',headers:{Accept:'application/json'},
     body:new URLSearchParams(new FormData(rfq)),
     mode:'same-origin',redirect:'error',cache:'no-store',signal:controller.signal
    });
-   if(!response.ok||!(await response.json()).ok)throw new Error();
+   if(response.status!==200||(await response.json()).ok!==true)throw new Error();
    notice.hidden=false;
    notice.focus();
+   // Keep the success path independent of tag availability and callback timing.
+   let redirected=false;
+   const finish=()=>{
+    if(redirected)return;
+    redirected=true;
+    clearTimeout(backup);
+    location.assign('/thank-you.html');
+   };
+   const backup=setTimeout(finish,400);
+   if(location.hostname!=='crushura.com'||location.protocol!=='https:'||typeof window.gtag!=='function'){finish();return}
+   try{
+    window.gtag('event','generate_lead',{
+     ...lead,event_timeout:400,event_callback:finish
+    });
+   }catch{finish()}
   }catch{
    updateDetails();
    fallback.hidden=false;

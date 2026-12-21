@@ -1,0 +1,965 @@
+{
+  "/": {
+    "title": "Wear Parts for Crushing, Mining & Mixing | Crushura",
+    "description": "Replaceable wear parts across aggregate crushing, mineral processing, concrete batching, and belt conveying. Match 68 representative parts by drawing.",
+    "h1": "Wear Parts Built for Heavy Crushing & Mixing",
+    "ogImage": "/assets/og/home-crushura.jpg",
+    "robots": null
+  },
+  "/404.html": {
+    "title": "Page Not Found (404) | Crushura",
+    "description": "The requested Crushura page could not be found. Browse wear parts by equipment station, download the 36-page catalog, or request a parts fit-check.",
+    "h1": "Page Not Found",
+    "robots": "noindex, nofollow"
+  },
+  "/applications.html": {
+    "title": "Wear Parts for Aggregate, Mining & Concrete | Crushura",
+    "description": "Explore replaceable wear parts mapped station by station across aggregate crushing lines, mineral processing plants, concrete batching, and conveyors.",
+    "h1": "Wear Parts Mapped Across Three Plant Types",
+    "ogImage": "/assets/og/applications-plants.jpg",
+    "robots": null
+  },
+  "/catalog.html": {
+    "title": "Download 36-Page Wear Parts Catalog PDF | Crushura",
+    "description": "Download the 36-page Crushura English wear-parts catalog (full or mobile PDF) and 1-page fillable Fit-Check form with worn-part measurement instructions.",
+    "h1": "Download the 36-Page Crushura Catalog",
+    "ogImage": "/assets/og/catalog-downloads.jpg",
+    "robots": null
+  },
+  "/contact.html": {
+    "title": "Request a Wear Parts Fit-Check & Quote | Crushura",
+    "description": "Send your equipment series, catalog codes, engineering drawings, or worn-part photos with a ruler for dimensional fit-check and FOB or CIF quotation.",
+    "h1": "Request a Parts Fit-Check & Quote",
+    "ogImage": "/assets/og/contact-fitcheck.jpg",
+    "robots": null
+  },
+  "/factory.html": {
+    "title": "Manufacturing Base Since 1973 & QC Checks | Crushura",
+    "description": "Heavy machinery manufacturing base established in 1973 across 3 sites (100,000 m²) and 400+ staff in Zhengzhou, China. Video and SGS/BV inspection ready.",
+    "h1": "Heavy-Machinery Manufacturing Backing Since 1973",
+    "ogImage": "/assets/og/factory-campuses.jpg",
+    "robots": null
+  },
+  "/machines/apron-feeder/": {
+    "title": "Apron Feeder Wear Parts | Crushura",
+    "description": "Apron Feeder wear parts: apron feeder pan and skirt liner. Confirm dimensions, fitment, and material grade per order against your drawing or worn sample.",
+    "h1": "Apron Feeder Wear Parts",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Apron Feeder (station 05) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/ball-mill/": {
+    "title": "Ball Mill Wear Parts | Crushura",
+    "description": "Replaceable wear parts for Ball Mill (21A, 22A, 22B). Confirm dimensions, mounting fit, and material grade by drawing or sample.",
+    "h1": "Ball Mill Wear Parts",
+    "ogImage": "/assets/og/system-grinding-mineral-processing.jpg",
+    "imageAlt": "Ball Mill (station 19) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/belt-conveyor/": {
+    "title": "Belt Conveyor Wear Parts | Crushura",
+    "description": "Replaceable wear parts for Belt Conveyor (15A, 15B, 16A, 16B). Confirm dimensions, mounting fit, and material grade by drawing or sample.",
+    "h1": "Belt Conveyor Wear Parts",
+    "ogImage": "/assets/og/system-belt-conveying.jpg",
+    "imageAlt": "Belt Conveyor (station 16) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/bucket-wheel-sand-washer/": {
+    "title": "Bucket Wheel Sand Washer Wear Parts | Crushura",
+    "description": "Replaceable wear parts for Bucket Wheel Sand Washer (13A, 13B). Confirm dimensions, mounting fit, and material grade by drawing or sample.",
+    "h1": "Bucket Wheel Sand Washer Wear Parts",
+    "ogImage": "/assets/og/system-screening-sand-washing.jpg",
+    "imageAlt": "Bucket Wheel Sand Washer (station 14) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/cement-screw-conveyor/": {
+    "title": "Cement Screw Conveyor Wear Parts | Crushura",
+    "description": "Cement Screw Conveyor wear parts (37A, 37B): screw flights and shaft seal kit. Confirm dimensions and material grade per order by drawing or sample.",
+    "h1": "Cement Screw Conveyor Wear Parts",
+    "ogImage": "/assets/og/system-concrete-batching-plant.jpg",
+    "imageAlt": "Cement Screw Conveyor (station 33) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/cement-silo/": {
+    "title": "Cement Silo Wear Parts | Crushura",
+    "description": "Cement Silo wear parts: filter cartridges and filter bag. Confirm dimensions, fitment, and material grade per order against your drawing or worn sample.",
+    "h1": "Cement Silo Wear Parts",
+    "ogImage": "/assets/og/system-concrete-batching-plant.jpg",
+    "imageAlt": "Cement Silo (station 34) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/composite-sand-making-machine/": {
+    "title": "Composite Sand-Making Machine Wear Parts | Crushura",
+    "description": "Composite Sand-Making Machine wear parts (06C, 06D): hammer block and curved liner. Confirm dimensions and material grade per order by drawing or sample.",
+    "h1": "Composite Sand-Making Machine Wear Parts",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Composite Sand-Making Machine (station 10) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/conveyor-head-pulley/": {
+    "title": "Conveyor Head Pulley Wear Parts | Crushura",
+    "description": "Conveyor Head Pulley wear parts (17, 18): lagged pulley and belt cleaner blade. Confirm dimensions and material grade per order by drawing or sample.",
+    "h1": "Conveyor Head Pulley Wear Parts",
+    "ogImage": "/assets/og/system-belt-conveying.jpg",
+    "imageAlt": "Conveyor Head Pulley (station 17) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/conveyor-transfer-point/": {
+    "title": "Conveyor Transfer Point Wear Parts | Crushura",
+    "description": "Replaceable wear parts for Conveyor Transfer Point (19A, 19B, 20). Confirm dimensions, mounting fit, and material grade by drawing or sample.",
+    "h1": "Conveyor Transfer Point Wear Parts",
+    "ogImage": "/assets/og/system-belt-conveying.jpg",
+    "imageAlt": "Conveyor Transfer Point (station 18) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/discharge-hopper/": {
+    "title": "Discharge Hopper Wear Parts | Crushura",
+    "description": "Replaceable Discharge Hopper wear parts: rubber discharge sleeve (36). Confirm dimensions and material grade per order against your drawing or worn sample.",
+    "h1": "Discharge Hopper Wear Parts",
+    "ogImage": "/assets/og/system-concrete-batching-plant.jpg",
+    "imageAlt": "Discharge Hopper (station 32) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/double-roll-crusher/": {
+    "title": "Double Roll Crusher Wear Parts | Crushura",
+    "description": "Double Roll Crusher wear parts: toothed roll segment and toothed roll ring. Confirm dimensions and material grade per order by drawing or worn-part photos.",
+    "h1": "Double Roll Crusher Wear Parts",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Double Roll Crusher (station 11) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/filter-press-feed-pump/": {
+    "title": "Filter Press Feed Pump Wear Parts | Crushura",
+    "description": "Filter Press Feed Pump wear parts (station 27): feed pump impeller (28). Confirm dimensions and material grade per order by drawing or worn-part photos.",
+    "h1": "Filter Press Feed Pump Wear Parts",
+    "ogImage": "/assets/og/system-pumps-filtration.jpg",
+    "imageAlt": "Filter Press Feed Pump (station 27) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/filter-press/": {
+    "title": "Filter Press Wear Parts | Crushura",
+    "description": "Replaceable wear parts for Filter Press (29, 30A, 30B). Confirm dimensions, mounting fit, and material grade by drawing or sample.",
+    "h1": "Filter Press Wear Parts",
+    "ogImage": "/assets/og/system-pumps-filtration.jpg",
+    "imageAlt": "Filter Press (station 28) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/flotation-cell/": {
+    "title": "Flotation Cell Wear Parts | Crushura",
+    "description": "Replaceable Flotation Cell wear parts: stator (25A) and rotor (25B). Confirm dimensions and material grade per order against your drawing or worn sample.",
+    "h1": "Flotation Cell Wear Parts",
+    "ogImage": "/assets/og/system-grinding-mineral-processing.jpg",
+    "imageAlt": "Flotation Cell (station 23) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/gravel-pump/": {
+    "title": "Gravel Pump Wear Parts | Crushura",
+    "description": "Gravel Pump wear parts: gravel pump impeller and back liner. Confirm dimensions, fitment, and material grade per order against your drawing or worn sample.",
+    "h1": "Gravel Pump Wear Parts",
+    "ogImage": "/assets/og/system-pumps-filtration.jpg",
+    "imageAlt": "Gravel Pump (station 26) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/hammer-crusher/": {
+    "title": "Hammer Crusher Wear Parts | Crushura",
+    "description": "Hammer Crusher wear parts: crusher hammer and grate bar. Confirm dimensions, fitment, and material grade per order against your drawing or worn sample.",
+    "h1": "Hammer Crusher Wear Parts",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Hammer Crusher (station 09) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/hydraulic-cone-crusher/": {
+    "title": "Hydraulic Cone Crusher Wear Parts | Crushura",
+    "description": "Hydraulic Cone Crusher wear parts: bowl liner and mantle. Confirm dimensions, fitment, and material grade per order against your drawing or worn sample.",
+    "h1": "Hydraulic Cone Crusher Wear Parts",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Hydraulic Cone Crusher (station 07) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/hydrocyclone/": {
+    "title": "Hydrocyclone Wear Parts | Crushura",
+    "description": "Hydrocyclone wear parts (station 21): spigot (23A) and vortex finder (23B). Confirm dimensions and material grade per order by drawing or worn-part photos.",
+    "h1": "Hydrocyclone Wear Parts",
+    "ogImage": "/assets/og/system-grinding-mineral-processing.jpg",
+    "imageAlt": "Hydrocyclone (station 21) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/impact-crusher/": {
+    "title": "Impact Crusher Wear Parts | Crushura",
+    "description": "Impact Crusher wear parts: blow bar (05A) and impact liner (05B). Confirm dimensions and material grade per order against your drawing or worn-part photos.",
+    "h1": "Impact Crusher Wear Parts",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Impact Crusher (station 08) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/pe-jaw-crusher/": {
+    "title": "PE Jaw Crusher Wear Parts | Crushura",
+    "description": "PE Jaw Crusher wear parts: jaw plate (03A) and side guard (03B). Confirm dimensions and material grade per order against your drawing or worn-part photos.",
+    "h1": "PE Jaw Crusher Wear Parts",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "PE Jaw Crusher (station 06) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/planetary-concrete-mixer/": {
+    "title": "Planetary Concrete Mixer Wear Parts | Crushura",
+    "description": "Planetary Concrete Mixer wear parts: planetary mixer blade and floor liner. Confirm dimensions and material grade per order by drawing or worn-part photos.",
+    "h1": "Planetary Concrete Mixer Wear Parts",
+    "ogImage": "/assets/og/system-concrete-batching-plant.jpg",
+    "imageAlt": "Planetary Concrete Mixer (station 31) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/rod-mill/": {
+    "title": "Rod Mill Wear Parts | Crushura",
+    "description": "Rod Mill wear parts (station 20): wave liner (21B) and grinding rods (22C). Confirm dimensions and material grade per order by drawing or worn-part photos.",
+    "h1": "Rod Mill Wear Parts",
+    "ogImage": "/assets/og/system-grinding-mineral-processing.jpg",
+    "imageAlt": "Rod Mill (station 20) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/screw-sand-washer/": {
+    "title": "Screw Sand Washer Wear Parts | Crushura",
+    "description": "Screw Sand Washer wear parts (14A, 14B): wear shoes and screw flight segment. Confirm dimensions and material grade per order by drawing or sample.",
+    "h1": "Screw Sand Washer Wear Parts",
+    "ogImage": "/assets/og/system-screening-sand-washing.jpg",
+    "imageAlt": "Screw Sand Washer (station 15) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/slurry-pipework/": {
+    "title": "Slurry Pipework Wear Parts | Crushura",
+    "description": "Slurry Pipework wear parts (31A, 31B): wear-resistant elbow and ceramic-lined hose. Confirm dimensions and material grade per order by drawing or sample.",
+    "h1": "Slurry Pipework Wear Parts",
+    "ogImage": "/assets/og/system-pumps-filtration.jpg",
+    "imageAlt": "Slurry Pipework (station 29) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/slurry-pump/": {
+    "title": "Slurry Pump Wear Parts | Crushura",
+    "description": "Slurry Pump wear parts (27A, 27B): volute liner and slurry pump impeller. Confirm dimensions and material grade per order by drawing or sample.",
+    "h1": "Slurry Pump Wear Parts",
+    "ogImage": "/assets/og/system-pumps-filtration.jpg",
+    "imageAlt": "Slurry Pump (station 25) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/spiral-classifier/": {
+    "title": "Spiral Classifier Wear Parts | Crushura",
+    "description": "Spiral Classifier wear parts (24A, 24B): classifier shoes and classifier flight. Confirm dimensions and material grade per order by drawing or sample.",
+    "h1": "Spiral Classifier Wear Parts",
+    "ogImage": "/assets/og/system-grinding-mineral-processing.jpg",
+    "imageAlt": "Spiral Classifier (station 22) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/twin-shaft-concrete-mixer/": {
+    "title": "Twin-Shaft Concrete Mixer Wear Parts | Crushura",
+    "description": "Replaceable wear parts for Twin-Shaft Concrete Mixer (32A, 33, 34A, 35). Confirm dimensions, mounting fit, and material grade by drawing or sample.",
+    "h1": "Twin-Shaft Concrete Mixer Wear Parts",
+    "ogImage": "/assets/og/system-concrete-batching-plant.jpg",
+    "imageAlt": "Twin-Shaft Concrete Mixer (station 30) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/vertical-shaft-impact-crusher/": {
+    "title": "Vertical Shaft Impact Crusher Wear Parts | Crushura",
+    "description": "Vertical Shaft Impact Crusher wear parts (08A, 08B): rotor tip and distributor plate. Confirm dimensions and material grade per order by drawing or sample.",
+    "h1": "Vertical Shaft Impact Crusher Wear Parts",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Vertical Shaft Impact Crusher (station 12) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/vibrating-grizzly-feeder/": {
+    "title": "Vibrating Grizzly Feeder Wear Parts | Crushura",
+    "description": "Vibrating Grizzly Feeder wear parts (01A, 01B): grizzly bars and pan liner. Confirm dimensions and material grade per order by drawing or sample.",
+    "h1": "Vibrating Grizzly Feeder Wear Parts",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Vibrating Grizzly Feeder (station 04) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/vibrating-screen/": {
+    "title": "Vibrating Screen Wear Parts | Crushura",
+    "description": "Replaceable wear parts for Vibrating Screen (09, 10, 11, 12). Confirm dimensions, mounting fit, and material grade by drawing or sample.",
+    "h1": "Vibrating Screen Wear Parts",
+    "ogImage": "/assets/og/system-screening-sand-washing.jpg",
+    "imageAlt": "Vibrating Screen (station 13) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/machines/wet-drum-magnetic-separator/": {
+    "title": "Wet Drum Magnetic Separator Wear Parts | Crushura",
+    "description": "Replaceable Wet Drum Magnetic Separator wear parts: drum shell (26). Confirm dimensions and material grade per order against your drawing or worn sample.",
+    "h1": "Wet Drum Magnetic Separator Wear Parts",
+    "ogImage": "/assets/og/system-grinding-mineral-processing.jpg",
+    "imageAlt": "Wet Drum Magnetic Separator (station 24) showing replaceable wear-part zones — Crushura",
+    "robots": null
+  },
+  "/materials.html": {
+    "title": "Wear Material Selection by Operating Duty | Crushura",
+    "description": "Compare high-manganese steel, high-chrome iron, ceramic wear plate, polyurethane, and conveyor belting. Exact grades confirmed per drawing and duty.",
+    "h1": "Selecting Wear Materials by Operating Condition",
+    "ogImage": "/assets/og/materials-selection.jpg",
+    "robots": null
+  },
+  "/parts/apron-feeder-pan-02a/": {
+    "title": "Apron feeder pan (02A) for Apron Feeder | Crushura",
+    "description": "Replaceable apron feeder pan (02A) for Apron Feeder. Confirm chain pitch, pan width, mounting fit, and material grade per order by drawing or worn photos.",
+    "h1": "Apron feeder pan (02A) — Apron Feeder",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Apron feeder pan (02A) replaceable wear part for Apron Feeder — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/back-liner-27d/": {
+    "title": "Back liner (27D) for Gravel Pump | Crushura",
+    "description": "Replaceable back liner (27D) for Gravel Pump. Confirm pump model, part number, mounting fit, and material grade per order against your drawing or sample.",
+    "h1": "Back liner (27D) — Gravel Pump",
+    "ogImage": "/assets/og/system-pumps-filtration.jpg",
+    "imageAlt": "Back liner (27D) replaceable wear part for Gravel Pump — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/belt-cleaner-blade-18/": {
+    "title": "Belt cleaner blade (18) for Conveyor Head Pulley | Crushura",
+    "description": "Belt cleaner blade (18) for Head Pulley (Polyurethane & Elastomer). Confirm belt width, blade profile and exact compound per order against your drawing.",
+    "h1": "Belt cleaner blade (18) — Conveyor Head Pulley",
+    "ogImage": "/assets/og/system-belt-conveying.jpg",
+    "imageAlt": "Belt cleaner blade (18) for Conveyor Head Pulley — Polyurethane & Elastomer wear part by Crushura",
+    "materialNote": "Common material family: Polyurethane & Elastomer; exact compound, Shore hardness, and dimensions confirmed per order against drawing or worn sample.",
+    "robots": null
+  },
+  "/parts/blow-bar-05a/": {
+    "title": "Blow bar (05A) for Impact Crusher | Crushura",
+    "description": "Blow bar (05A) for Impact Crusher (High-Chrome & Alloy Steel). Confirm bar profile, mounting type and exact alloy grade per order against your drawing.",
+    "h1": "Blow bar (05A) — Impact Crusher",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Blow bar (05A) for Impact Crusher — High-Chrome Iron & Alloy Steel wear part by Crushura",
+    "materialNote": "Common material family: High-Chrome Iron & Alloy Steel; exact alloy grade and hardness confirmed per order against drawing and operating duty.",
+    "robots": null
+  },
+  "/parts/bowl-liner-04a/": {
+    "title": "Bowl liner (04A) for Hydraulic Cone Crusher | Crushura",
+    "description": "Bowl liner (04A) for Cone Crusher (High-Manganese Steel). Confirm chamber profile, part number and exact alloy grade per order against your drawing.",
+    "h1": "Bowl liner (04A) — Hydraulic Cone Crusher",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Bowl liner (04A) for Hydraulic Cone Crusher — High-Manganese Steel wear part by Crushura",
+    "materialNote": "Common material family: High-Manganese Steel; exact alloy grade and hardness confirmed per order against drawing and operating duty.",
+    "robots": null
+  },
+  "/parts/capping-rubber-12/": {
+    "title": "Capping rubber (12) for Vibrating Screen | Crushura",
+    "description": "Crushura capping rubber (12) for Vibrating Screen. Family: Polyurethane & Elastomer. Confirm profile, length, and compound per order against your drawing.",
+    "h1": "Capping rubber (12) — Vibrating Screen",
+    "ogImage": "/assets/og/system-screening-sand-washing.jpg",
+    "imageAlt": "Capping rubber (12) for Vibrating Screen — Polyurethane & Elastomer wear part by Crushura",
+    "materialNote": "Common material family: Polyurethane & Elastomer; exact compound, Shore hardness, and dimensions confirmed per order against drawing or worn sample.",
+    "robots": null
+  },
+  "/parts/carrying-idler-16b/": {
+    "title": "Carrying idler (16B) for Belt Conveyor | Crushura",
+    "description": "Replaceable carrying idler (16B) for Belt Conveyor. Confirm face length, shaft ends, mounting fit, and material grade per order by drawing or worn photos.",
+    "h1": "Carrying idler (16B) — Belt Conveyor",
+    "ogImage": "/assets/og/system-belt-conveying.jpg",
+    "imageAlt": "Carrying idler (16B) replaceable wear part for Belt Conveyor — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/ceramic-lined-hose-31b/": {
+    "title": "Ceramic-lined hose (31B) for Slurry Pipework | Crushura",
+    "description": "Ceramic-lined hose (31B) for Slurry Pipework. Confirm bore, pressure rating and material grade per order against your part drawing or worn-part photos.",
+    "h1": "Ceramic-lined hose (31B) — Slurry Pipework",
+    "ogImage": "/assets/og/system-pumps-filtration.jpg",
+    "imageAlt": "Ceramic-lined hose (31B) replaceable wear part for Slurry Pipework — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/ceramic-wear-liner-20/": {
+    "title": "Ceramic wear liner (20) for Transfer Point | Crushura",
+    "description": "Ceramic wear liner (20) for Transfer Point (Ceramic & Wear Steel). Confirm thickness, bolt pattern and exact liner spec per order against your drawing.",
+    "h1": "Ceramic wear liner (20) — Conveyor Transfer Point",
+    "ogImage": "/assets/og/system-belt-conveying.jpg",
+    "imageAlt": "Ceramic wear liner (20) for Conveyor Transfer Point — Wear-Resistant Steel Plate & Ceramic wear part by Crushura",
+    "materialNote": "Common material family: Wear-Resistant Steel Plate & Ceramic; exact ceramic tile layout, backing plate thickness, and steel grade confirmed per order against drawing.",
+    "robots": null
+  },
+  "/parts/chevron-belt-15a/": {
+    "title": "Chevron belt (15A) for Belt Conveyor | Crushura",
+    "description": "Chevron belt (15A) for Belt Conveyor. Family: Heavy-Duty Rubber Belting. Confirm belt width, profile, and exact belt grade per order by drawing or sample.",
+    "h1": "Chevron belt (15A) — Belt Conveyor",
+    "ogImage": "/assets/og/system-belt-conveying.jpg",
+    "imageAlt": "Chevron belt (15A) for Belt Conveyor — Heavy-Duty Rubber Belting & Media wear part by Crushura",
+    "materialNote": "Common material family: Heavy-Duty Rubber Belting & Media; exact belt grade, ply rating, and dimensions confirmed per order against drawing or conveyor spec.",
+    "robots": null
+  },
+  "/parts/classifier-flight-24b/": {
+    "title": "Classifier flight (24B) for Spiral Classifier | Crushura",
+    "description": "Replaceable classifier flight (24B) for Spiral Classifier. Confirm pitch, rotation, mounting fit, and material grade per order by drawing or worn photos.",
+    "h1": "Classifier flight (24B) — Spiral Classifier",
+    "ogImage": "/assets/og/system-grinding-mineral-processing.jpg",
+    "imageAlt": "Classifier flight (24B) replaceable wear part for Spiral Classifier — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/classifier-shoes-24a/": {
+    "title": "Classifier shoes (24A) for Spiral Classifier | Crushura",
+    "description": "Classifier shoes (24A) for Spiral Classifier. Confirm screw diameter, bolt pattern and material grade per order by drawing or worn-part photos.",
+    "h1": "Classifier shoes (24A) — Spiral Classifier",
+    "ogImage": "/assets/og/system-grinding-mineral-processing.jpg",
+    "imageAlt": "Classifier shoes (24A) replaceable wear parts for Spiral Classifier — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/crusher-hammer-06a/": {
+    "title": "Crusher hammer (06A) for Hammer Crusher | Crushura",
+    "description": "Crusher hammer (06A) for Hammer Crusher. Family: High-Chrome & Alloy Steel. Confirm weight, pin bore, and exact alloy grade per order by drawing or sample.",
+    "h1": "Crusher hammer (06A) — Hammer Crusher",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Crusher hammer (06A) for Hammer Crusher — High-Chrome Iron & Alloy Steel wear part by Crushura",
+    "materialNote": "Common material family: High-Chrome Iron & Alloy Steel; exact alloy grade and hardness confirmed per order against drawing and operating duty.",
+    "robots": null
+  },
+  "/parts/curved-liner-06d/": {
+    "title": "Curved liner (06D) for Composite Crusher | Crushura",
+    "description": "Replaceable curved liner (06D) for Composite Crusher. Confirm radius, bolt pattern, mounting fit, and material grade per order by drawing or worn photos.",
+    "h1": "Curved liner (06D) — Composite Sand-Making Machine",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Curved liner (06D) replaceable wear part for Composite Sand-Making Machine — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/dewatering-screen-panel-13a/": {
+    "title": "Dewatering screen panel (13A) Wear Part | Crushura",
+    "description": "Dewatering screen panel (13A) for Bucket Sand Washer. Confirm slot width, bolt pattern and material grade per order by drawing or worn-part photos.",
+    "h1": "Dewatering screen panel (13A) — Bucket Wheel Sand Washer",
+    "ogImage": "/assets/og/system-screening-sand-washing.jpg",
+    "imageAlt": "Dewatering screen panel (13A) replaceable wear part for Bucket Wheel Sand Washer — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/distributor-plate-08b/": {
+    "title": "Distributor plate (08B) for VSI Crusher | Crushura",
+    "description": "Distributor plate (08B) for VSI Crusher. Confirm rotor model, bore diameter and material grade per order against your part drawing or worn-part photos.",
+    "h1": "Distributor plate (08B) — Vertical Shaft Impact Crusher",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Distributor plate (08B) replaceable wear part for Vertical Shaft Impact Crusher — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/drum-shell-26/": {
+    "title": "Drum shell (26) for Wet Drum Magnetic Separator | Crushura",
+    "description": "Drum shell (26) for Magnetic Separator. Confirm drum diameter, length, thickness and material grade per order by drawing, OEM number, or worn-part photos.",
+    "h1": "Drum shell (26) — Wet Drum Magnetic Separator",
+    "ogImage": "/assets/og/system-grinding-mineral-processing.jpg",
+    "imageAlt": "Drum shell (26) replaceable wear part for Wet Drum Magnetic Separator — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/feed-pump-impeller-28/": {
+    "title": "Feed pump impeller (28) for Filter Feed Pump | Crushura",
+    "description": "Feed pump impeller (28) for Filter Feed Pump. Confirm pump model, number of stages, part number and material grade per order by drawing or sample.",
+    "h1": "Feed pump impeller (28) — Filter Press Feed Pump",
+    "ogImage": "/assets/og/system-pumps-filtration.jpg",
+    "imageAlt": "Feed pump impeller (28) replaceable wear part for Filter Press Feed Pump — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/filter-bag-38b/": {
+    "title": "Filter bag (38B) for Cement Silo | Crushura",
+    "description": "Replaceable filter bag (38B) for Cement Silo. Confirm bag dimensions, cuff type, operating duty, and material grade per order against your spec or sample.",
+    "h1": "Filter bag (38B) — Cement Silo",
+    "ogImage": "/assets/og/system-concrete-batching-plant.jpg",
+    "imageAlt": "Filter bag (38B) replaceable wear part for Cement Silo — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/filter-cartridges-38a/": {
+    "title": "Filter cartridges (38A) for Cement Silo | Crushura",
+    "description": "Filter cartridges (38A) for Cement Silo. Confirm filter model, end fitting and material grade per order by drawing, OEM number, or worn-part photos.",
+    "h1": "Filter cartridges (38A) — Cement Silo",
+    "ogImage": "/assets/og/system-concrete-batching-plant.jpg",
+    "imageAlt": "Filter cartridges (38A) replaceable wear parts for Cement Silo — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/filter-cloth-29/": {
+    "title": "Filter cloth (29) for Filter Press | Crushura",
+    "description": "Filter cloth (29) for Filter Press. Confirm feed hole, fastening method and material grade per order by drawing, OEM number, or worn-part photos.",
+    "h1": "Filter cloth (29) — Filter Press",
+    "ogImage": "/assets/og/system-pumps-filtration.jpg",
+    "imageAlt": "Filter cloth (29) replaceable wear part for Filter Press — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/flat-conveyor-belt-15b/": {
+    "title": "Flat conveyor belt (15B) for Belt Conveyor | Crushura",
+    "description": "Flat conveyor belt (15B) for Belt Conveyor (Heavy-Duty Rubber Belting). Confirm belt width, cover thickness and belt grade per order by drawing or sample.",
+    "h1": "Flat conveyor belt (15B) — Belt Conveyor",
+    "ogImage": "/assets/og/system-belt-conveying.jpg",
+    "imageAlt": "Flat conveyor belt (15B) for Belt Conveyor — Heavy-Duty Rubber Belting & Media wear part by Crushura",
+    "materialNote": "Common material family: Heavy-Duty Rubber Belting & Media; exact belt grade, ply rating, and dimensions confirmed per order against drawing or conveyor spec.",
+    "robots": null
+  },
+  "/parts/floor-liner-34b/": {
+    "title": "Floor liner (34B) for Planetary Concrete Mixer | Crushura",
+    "description": "Floor liner (34B) for Planetary Mixer. Confirm liner layout, bolt pattern, mounting fit, and material grade per order against your drawing or worn sample.",
+    "h1": "Floor liner (34B) — Planetary Concrete Mixer",
+    "ogImage": "/assets/og/system-concrete-batching-plant.jpg",
+    "imageAlt": "Floor liner (34B) replaceable wear part for Planetary Concrete Mixer — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/grate-bar-06b/": {
+    "title": "Grate bar (06B) for Hammer Crusher | Crushura",
+    "description": "Replaceable grate bar (06B) for Hammer Crusher. Confirm bar spacing, length, mounting fit, and material grade per order against your drawing or sample.",
+    "h1": "Grate bar (06B) — Hammer Crusher",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Grate bar (06B) replaceable wear part for Hammer Crusher — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/gravel-pump-impeller-27c/": {
+    "title": "Gravel pump impeller (27C) for Gravel Pump | Crushura",
+    "description": "Gravel pump impeller (27C) for Gravel Pump. Confirm pump model, part number and material grade per order against your part drawing or worn-part photos.",
+    "h1": "Gravel pump impeller (27C) — Gravel Pump",
+    "ogImage": "/assets/og/system-pumps-filtration.jpg",
+    "imageAlt": "Gravel pump impeller (27C) replaceable wear part for Gravel Pump — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/grinding-balls-22a/": {
+    "title": "Grinding balls (22A) for Ball Mill | Crushura",
+    "description": "Replaceable grinding balls (22A) for Ball Mill. Confirm diameter, hardness, operating duty, and material grade per order against your spec or sample.",
+    "h1": "Grinding balls (22A) — Ball Mill",
+    "ogImage": "/assets/og/system-grinding-mineral-processing.jpg",
+    "imageAlt": "Grinding balls (22A) for Ball Mill — Crushura grinding media",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/grinding-cylpebs-22b/": {
+    "title": "Grinding cylpebs (22B) for Ball Mill | Crushura",
+    "description": "Replaceable grinding cylpebs (22B) for Ball Mill. Confirm diameter, length, operating duty, and material grade per order against your spec or sample.",
+    "h1": "Grinding cylpebs (22B) — Ball Mill",
+    "ogImage": "/assets/og/system-grinding-mineral-processing.jpg",
+    "imageAlt": "Grinding cylpebs (22B) for Ball Mill — Crushura grinding media",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/grinding-rods-22c/": {
+    "title": "Grinding rods (22C) for Rod Mill | Crushura",
+    "description": "Replaceable grinding rods (22C) for Rod Mill. Confirm diameter, length, operating duty, and material grade per order against your spec or sample.",
+    "h1": "Grinding rods (22C) — Rod Mill",
+    "ogImage": "/assets/og/system-grinding-mineral-processing.jpg",
+    "imageAlt": "Grinding rods (22C) for Rod Mill — Crushura grinding media",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/grizzly-bars-01a/": {
+    "title": "Grizzly bars (01A) for Vibrating Grizzly Feeder | Crushura",
+    "description": "Replaceable grizzly bars (01A) for Grizzly Feeder. Confirm bar spacing, mounting fit, and material grade per order by drawing or worn photos.",
+    "h1": "Grizzly bars (01A) — Vibrating Grizzly Feeder",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Grizzly bars (01A) replaceable wear parts for Vibrating Grizzly Feeder — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/hammer-block-06c/": {
+    "title": "Hammer block (06C) for Composite Crusher | Crushura",
+    "description": "Replaceable hammer block (06C) for Composite Crusher. Confirm mounting holes, weight, mounting fit, and material grade per order by drawing or worn photos.",
+    "h1": "Hammer block (06C) — Composite Sand-Making Machine",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Hammer block (06C) replaceable wear part for Composite Sand-Making Machine — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/impact-bars-19b/": {
+    "title": "Impact bars (19B) for Conveyor Transfer Point | Crushura",
+    "description": "Crushura impact bars (19B) for Transfer Point. Family: Conveyor Wear Media. Confirm length, mounting type, and pad spec per order against your drawing.",
+    "h1": "Impact bars (19B) — Conveyor Transfer Point",
+    "ogImage": "/assets/og/system-belt-conveying.jpg",
+    "imageAlt": "Impact bars (19B) for Conveyor Transfer Point — Crushura conveyor wear parts",
+    "materialNote": "Common catalog family: Heavy-Duty Rubber Belting & Media; exact elastomer or lagging specification and dimensions confirmed per order against drawing or sample.",
+    "robots": null
+  },
+  "/parts/impact-idler-16a/": {
+    "title": "Impact idler (16A) for Belt Conveyor | Crushura",
+    "description": "Impact idler (16A) for Belt Conveyor (Conveyor Wear Media). Confirm roll diameter, shaft ends and exact rubber ring grade per order against your drawing.",
+    "h1": "Impact idler (16A) — Belt Conveyor",
+    "ogImage": "/assets/og/system-belt-conveying.jpg",
+    "imageAlt": "Impact idler (16A) for Belt Conveyor — Crushura conveyor wear part",
+    "materialNote": "Common catalog family: Heavy-Duty Rubber Belting & Media; exact elastomer or lagging specification and dimensions confirmed per order against drawing or sample.",
+    "robots": null
+  },
+  "/parts/impact-liner-05b/": {
+    "title": "Impact liner (05B) for Impact Crusher | Crushura",
+    "description": "Impact liner (05B) for Impact Crusher (High-Manganese Steel). Confirm liner position, bolt pattern and exact alloy grade per order against your drawing.",
+    "h1": "Impact liner (05B) — Impact Crusher",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Impact liner (05B) for Impact Crusher — High-Manganese Steel wear part by Crushura",
+    "materialNote": "Common material family: High-Manganese Steel; exact alloy grade and hardness confirmed per order against drawing and operating duty.",
+    "robots": null
+  },
+  "/parts/jaw-plate-03a/": {
+    "title": "Jaw plate (03A) for PE Jaw Crusher | Crushura",
+    "description": "Crushura jaw plate (03A) for PE Jaw Crusher. Family: High-Manganese Steel. Confirm dimensions, part number, and alloy grade per order against your drawing.",
+    "h1": "Jaw plate (03A) — PE Jaw Crusher",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Jaw plate (03A) for PE Jaw Crusher — High-Manganese Steel wear part by Crushura",
+    "materialNote": "Common material family: High-Manganese Steel; exact alloy grade and hardness confirmed per order against drawing and operating duty.",
+    "robots": null
+  },
+  "/parts/lagged-pulley-17/": {
+    "title": "Lagged pulley (17) for Conveyor Head Pulley | Crushura",
+    "description": "Crushura lagged pulley (17) for Head Pulley. Family: Conveyor Wear Media. Confirm diameter, face width, and lagging spec per order against your drawing.",
+    "h1": "Lagged pulley (17) — Conveyor Head Pulley",
+    "ogImage": "/assets/og/system-belt-conveying.jpg",
+    "imageAlt": "Lagged pulley (17) for Conveyor Head Pulley — Crushura conveyor wear part",
+    "materialNote": "Common catalog family: Heavy-Duty Rubber Belting & Media; exact elastomer or lagging specification and dimensions confirmed per order against drawing or sample.",
+    "robots": null
+  },
+  "/parts/mantle-04b/": {
+    "title": "Mantle (04B) for Hydraulic Cone Crusher | Crushura",
+    "description": "Crushura mantle (04B) for Cone Crusher. Family: High-Manganese Steel. Confirm chamber profile, part number, and alloy grade per order against your drawing.",
+    "h1": "Mantle (04B) — Hydraulic Cone Crusher",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Mantle (04B) for Hydraulic Cone Crusher — High-Manganese Steel wear part by Crushura",
+    "materialNote": "Common material family: High-Manganese Steel; exact alloy grade and hardness confirmed per order against drawing and operating duty.",
+    "robots": null
+  },
+  "/parts/membrane-plate-30b/": {
+    "title": "Membrane plate (30B) for Filter Press | Crushura",
+    "description": "Membrane plate (30B) for Filter Press. Confirm plate size, filtrate outlet, mounting fit, and material grade per order against your drawing or worn sample.",
+    "h1": "Membrane plate (30B) — Filter Press",
+    "ogImage": "/assets/og/system-pumps-filtration.jpg",
+    "imageAlt": "Membrane plate (30B) replaceable wear part for Filter Press — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/mill-shell-liner-21a/": {
+    "title": "Mill shell liner (21A) for Ball Mill | Crushura",
+    "description": "Mill shell liner (21A) for Ball Mill (Wear Steel Plate & Ceramic). Confirm mill size, liner layout and exact steel grade per order against your drawing.",
+    "h1": "Mill shell liner (21A) — Ball Mill",
+    "ogImage": "/assets/og/system-grinding-mineral-processing.jpg",
+    "imageAlt": "Mill shell liner (21A) for Ball Mill — Wear-Resistant Steel Plate & Ceramic wear part by Crushura",
+    "materialNote": "Common material family: Wear-Resistant Steel Plate & Ceramic; exact steel grade, plate thickness, and ceramic layout confirmed per order against drawing and duty.",
+    "robots": null
+  },
+  "/parts/mixer-blade-32a/": {
+    "title": "Mixer blade (32A) for Twin-Shaft Concrete Mixer | Crushura",
+    "description": "Mixer blade (32A) for Twin-Shaft Mixer (High-Chrome & Alloy Steel). Confirm position, bolt spacing and exact alloy grade per order against your drawing.",
+    "h1": "Mixer blade (32A) — Twin-Shaft Concrete Mixer",
+    "ogImage": "/assets/og/system-concrete-batching-plant.jpg",
+    "imageAlt": "Mixer blade (32A) for Twin-Shaft Concrete Mixer — High-Chrome Iron & Alloy Steel wear part by Crushura",
+    "materialNote": "Common material family: High-Chrome Iron & Alloy Steel; exact alloy grade and hardness confirmed per order against drawing and operating duty.",
+    "robots": null
+  },
+  "/parts/mixing-arm-33/": {
+    "title": "Mixing arm (33) for Twin-Shaft Concrete Mixer | Crushura",
+    "description": "Mixing arm (33) for Twin-Shaft Mixer (High-Chrome & Alloy Steel). Confirm arm position, mounting interface and alloy grade per order by drawing or sample.",
+    "h1": "Mixing arm (33) — Twin-Shaft Concrete Mixer",
+    "ogImage": "/assets/og/system-concrete-batching-plant.jpg",
+    "imageAlt": "Mixing arm (33) for Twin-Shaft Concrete Mixer — High-Chrome Iron & Alloy Steel wear part by Crushura",
+    "materialNote": "Common material family: High-Chrome Iron & Alloy Steel; exact alloy grade and hardness confirmed per order against drawing and operating duty.",
+    "robots": null
+  },
+  "/parts/pan-liner-01b/": {
+    "title": "Pan liner (01B) for Vibrating Grizzly Feeder | Crushura",
+    "description": "Crushura pan liner (01B) for Grizzly Feeder. Family: Wear Steel Plate & Ceramic. Confirm bolt pattern and steel grade per order against your drawing.",
+    "h1": "Pan liner (01B) — Vibrating Grizzly Feeder",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Pan liner (01B) for Vibrating Grizzly Feeder — Wear-Resistant Steel Plate & Ceramic wear part by Crushura",
+    "materialNote": "Common material family: Wear-Resistant Steel Plate & Ceramic; exact steel grade, plate thickness, and ceramic layout confirmed per order against drawing and duty.",
+    "robots": null
+  },
+  "/parts/perforated-screen-plate-11/": {
+    "title": "Perforated screen plate (11) for Vibrating Screen | Crushura",
+    "description": "Perforated screen plate (11) for Vibrating Screen. Confirm hole diameter, thickness and material grade per order by drawing or worn-part photos.",
+    "h1": "Perforated screen plate (11) — Vibrating Screen",
+    "ogImage": "/assets/og/system-screening-sand-washing.jpg",
+    "imageAlt": "Perforated screen plate (11) replaceable wear part for Vibrating Screen — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/planetary-mixer-blade-32b/": {
+    "title": "Planetary mixer blade (32B) for Planetary Mixer | Crushura",
+    "description": "Planetary mixer blade (32B) for Planetary Mixer. Confirm position, bolt spacing and material grade per order against your part drawing or worn-part photos.",
+    "h1": "Planetary mixer blade (32B) — Planetary Concrete Mixer",
+    "ogImage": "/assets/og/system-concrete-batching-plant.jpg",
+    "imageAlt": "Planetary mixer blade (32B) replaceable wear part for Planetary Concrete Mixer — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/polyurethane-screen-panel-10/": {
+    "title": "Polyurethane screen panel (10) — Vibrating Screen | Crushura",
+    "description": "Polyurethane screen panel (10) for Vibrating Screen (Polyurethane & Elastomer). Confirm aperture, module size and compound per order by drawing or sample.",
+    "h1": "Polyurethane screen panel (10) — Vibrating Screen",
+    "ogImage": "/assets/og/system-screening-sand-washing.jpg",
+    "imageAlt": "Polyurethane screen panel (10) for Vibrating Screen — Polyurethane & Elastomer wear part by Crushura",
+    "materialNote": "Common material family: Polyurethane & Elastomer; exact compound, Shore hardness, and dimensions confirmed per order against drawing or worn sample.",
+    "robots": null
+  },
+  "/parts/recessed-chamber-plate-30a/": {
+    "title": "Recessed chamber plate (30A) for Filter Press | Crushura",
+    "description": "Recessed chamber plate (30A) for Filter Press. Confirm plate size, chamber depth and material grade per order by drawing, OEM number, or worn-part photos.",
+    "h1": "Recessed chamber plate (30A) — Filter Press",
+    "ogImage": "/assets/og/system-pumps-filtration.jpg",
+    "imageAlt": "Recessed chamber plate (30A) replaceable wear part for Filter Press — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/rotor-25b/": {
+    "title": "Rotor (25B) for Flotation Cell | Crushura",
+    "description": "Replaceable rotor (25B) for Flotation Cell. Confirm cell volume, rotor diameter, mounting fit, and material grade per order against your drawing or sample.",
+    "h1": "Rotor (25B) — Flotation Cell",
+    "ogImage": "/assets/og/system-grinding-mineral-processing.jpg",
+    "imageAlt": "Rotor (25B) replaceable wear part for Flotation Cell — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/rotor-tip-08a/": {
+    "title": "Rotor tip (08A) for Vertical Shaft Impact Crusher | Crushura",
+    "description": "Replaceable rotor tip (08A) for VSI Crusher. Confirm rotor type, rotation, mounting fit, and material grade per order by drawing or worn photos.",
+    "h1": "Rotor tip (08A) — Vertical Shaft Impact Crusher",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Rotor tip (08A) replaceable wear part for Vertical Shaft Impact Crusher — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/rubber-discharge-sleeve-36/": {
+    "title": "Rubber discharge sleeve (36) for Discharge Hopper | Crushura",
+    "description": "Rubber discharge sleeve (36) for Discharge Hopper (Polyurethane & Elastomer). Confirm outlet dimensions, sleeve length and compound per order by drawing.",
+    "h1": "Rubber discharge sleeve (36) — Discharge Hopper",
+    "ogImage": "/assets/og/system-concrete-batching-plant.jpg",
+    "imageAlt": "Rubber discharge sleeve (36) for Discharge Hopper — Polyurethane & Elastomer wear part by Crushura",
+    "materialNote": "Common material family: Polyurethane & Elastomer; exact compound, Shore hardness, and dimensions confirmed per order against drawing or worn sample.",
+    "robots": null
+  },
+  "/parts/sand-washer-bucket-13b/": {
+    "title": "Sand washer bucket (13B) for Bucket Sand Washer | Crushura",
+    "description": "Sand washer bucket (13B) for Bucket Sand Washer. Confirm wheel diameter, bucket width and material grade per order by drawing or worn-part photos.",
+    "h1": "Sand washer bucket (13B) — Bucket Wheel Sand Washer",
+    "ogImage": "/assets/og/system-screening-sand-washing.jpg",
+    "imageAlt": "Sand washer bucket (13B) replaceable wear part for Bucket Wheel Sand Washer — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/screw-flight-segment-14b/": {
+    "title": "Screw flight segment (14B) for Screw Sand Washer | Crushura",
+    "description": "Screw flight segment (14B) for Screw Sand Washer. Confirm pitch, rotation, mounting fit, and material grade per order against your drawing or worn sample.",
+    "h1": "Screw flight segment (14B) — Screw Sand Washer",
+    "ogImage": "/assets/og/system-screening-sand-washing.jpg",
+    "imageAlt": "Screw flight segment (14B) replaceable wear part for Screw Sand Washer — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/screw-flights-37a/": {
+    "title": "Screw flights (37A) for Cement Screw Conveyor | Crushura",
+    "description": "Replaceable screw flights (37A) for Cement Screw. Confirm diameter, pitch, rotation, mounting fit, and material grade per order by drawing or worn photos.",
+    "h1": "Screw flights (37A) — Cement Screw Conveyor",
+    "ogImage": "/assets/og/system-concrete-batching-plant.jpg",
+    "imageAlt": "Screw flights (37A) replaceable wear parts for Cement Screw Conveyor — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/self-cleaning-screen-09/": {
+    "title": "Self-cleaning screen (09) for Vibrating Screen | Crushura",
+    "description": "Self-cleaning screen (09) for Vibrating Screen. Confirm aperture, wire diameter and material grade per order against your part drawing or worn-part photos.",
+    "h1": "Self-cleaning screen (09) — Vibrating Screen",
+    "ogImage": "/assets/og/system-screening-sand-washing.jpg",
+    "imageAlt": "Self-cleaning screen (09) replaceable wear part for Vibrating Screen — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/shaft-seal-assembly-35/": {
+    "title": "Shaft seal assembly (35) for Twin-Shaft Mixer | Crushura",
+    "description": "Shaft seal assembly (35) for Twin-Shaft Mixer. Confirm shaft diameter, seal type and material grade per order by drawing, OEM number, or worn-part photos.",
+    "h1": "Shaft seal assembly (35) — Twin-Shaft Concrete Mixer",
+    "ogImage": "/assets/og/system-concrete-batching-plant.jpg",
+    "imageAlt": "Shaft seal assembly (35) replaceable wear part for Twin-Shaft Concrete Mixer — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/shaft-seal-kit-37b/": {
+    "title": "Shaft seal kit (37B) for Cement Screw Conveyor | Crushura",
+    "description": "Replaceable shaft seal kit (37B) for Cement Screw. Confirm shaft diameter, seal type, mounting fit, and material grade per order by drawing or worn photos.",
+    "h1": "Shaft seal kit (37B) — Cement Screw Conveyor",
+    "ogImage": "/assets/og/system-concrete-batching-plant.jpg",
+    "imageAlt": "Shaft seal kit (37B) replaceable wear part for Cement Screw Conveyor — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/side-guard-03b/": {
+    "title": "Side guard (03B) for PE Jaw Crusher | Crushura",
+    "description": "Side guard (03B) for PE Jaw Crusher. Family: High-Manganese Steel. Confirm dimensions, part number, and exact alloy grade per order by drawing or sample.",
+    "h1": "Side guard (03B) — PE Jaw Crusher",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Side guard (03B) for PE Jaw Crusher — High-Manganese Steel wear part by Crushura",
+    "materialNote": "Common material family: High-Manganese Steel; exact alloy grade and hardness confirmed per order against drawing and operating duty.",
+    "robots": null
+  },
+  "/parts/side-liner-34a/": {
+    "title": "Side liner (34A) for Twin-Shaft Concrete Mixer | Crushura",
+    "description": "Side liner (34A) for Twin-Shaft Mixer (Wear Steel Plate & Ceramic). Confirm liner layout, bolt pattern and steel grade per order by drawing or sample.",
+    "h1": "Side liner (34A) — Twin-Shaft Concrete Mixer",
+    "ogImage": "/assets/og/system-concrete-batching-plant.jpg",
+    "imageAlt": "Side liner (34A) for Twin-Shaft Concrete Mixer — Wear-Resistant Steel Plate & Ceramic wear part by Crushura",
+    "materialNote": "Common material family: Wear-Resistant Steel Plate & Ceramic; exact steel grade, plate thickness, and ceramic layout confirmed per order against drawing and duty.",
+    "robots": null
+  },
+  "/parts/skirt-liner-02b/": {
+    "title": "Skirt liner (02B) for Apron Feeder | Crushura",
+    "description": "Skirt liner (02B) for Apron Feeder (Wear Steel Plate & Ceramic). Confirm plate width, hole spacing and exact steel grade per order against your drawing.",
+    "h1": "Skirt liner (02B) — Apron Feeder",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Skirt liner (02B) for Apron Feeder — Wear-Resistant Steel Plate & Ceramic wear part by Crushura",
+    "materialNote": "Common material family: Wear-Resistant Steel Plate & Ceramic; exact steel grade, plate thickness, and ceramic layout confirmed per order against drawing and duty.",
+    "robots": null
+  },
+  "/parts/skirt-rubber-19a/": {
+    "title": "Skirt rubber (19A) for Conveyor Transfer Point | Crushura",
+    "description": "Crushura skirt rubber (19A) for Transfer Point. Family: Polyurethane & Elastomer. Confirm profile, length, and compound per order against your drawing.",
+    "h1": "Skirt rubber (19A) — Conveyor Transfer Point",
+    "ogImage": "/assets/og/system-belt-conveying.jpg",
+    "imageAlt": "Skirt rubber (19A) for Conveyor Transfer Point — Polyurethane & Elastomer wear part by Crushura",
+    "materialNote": "Common material family: Polyurethane & Elastomer; exact compound, Shore hardness, and dimensions confirmed per order against drawing or worn sample.",
+    "robots": null
+  },
+  "/parts/slurry-pump-impeller-27b/": {
+    "title": "Slurry pump impeller (27B) for Slurry Pump | Crushura",
+    "description": "Slurry pump impeller (27B) for Slurry Pump (High-Chrome & Alloy Steel). Confirm diameter, part number and exact alloy grade per order against your drawing.",
+    "h1": "Slurry pump impeller (27B) — Slurry Pump",
+    "ogImage": "/assets/og/system-pumps-filtration.jpg",
+    "imageAlt": "Slurry pump impeller (27B) for Slurry Pump — High-Chrome Iron & Alloy Steel wear part by Crushura",
+    "materialNote": "Common material family: High-Chrome Iron & Alloy Steel; exact alloy grade and hardness confirmed per order against drawing and operating duty.",
+    "robots": null
+  },
+  "/parts/spigot-23a/": {
+    "title": "Spigot (23A) for Hydrocyclone | Crushura",
+    "description": "Replaceable spigot (23A) for Hydrocyclone. Confirm cyclone size, outlet diameter, mounting fit, and material grade per order by drawing or worn photos.",
+    "h1": "Spigot (23A) — Hydrocyclone",
+    "ogImage": "/assets/og/system-grinding-mineral-processing.jpg",
+    "imageAlt": "Spigot (23A) replaceable wear part for Hydrocyclone — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/stator-25a/": {
+    "title": "Stator (25A) for Flotation Cell | Crushura",
+    "description": "Replaceable stator (25A) for Flotation Cell. Confirm cell volume, diameter, mounting fit, and material grade per order against your drawing or sample.",
+    "h1": "Stator (25A) — Flotation Cell",
+    "ogImage": "/assets/og/system-grinding-mineral-processing.jpg",
+    "imageAlt": "Stator (25A) replaceable wear part for Flotation Cell — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/toothed-roll-ring-07b/": {
+    "title": "Toothed roll ring (07B) for Double Roll Crusher | Crushura",
+    "description": "Toothed roll ring (07B) for Double Roll Crusher. Confirm roll width, mounting type and material grade per order by drawing or worn-part photos.",
+    "h1": "Toothed roll ring (07B) — Double Roll Crusher",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Toothed roll ring (07B) replaceable wear part for Double Roll Crusher — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/toothed-roll-segment-07a/": {
+    "title": "Toothed roll segment (07A) — Double Roll Crusher | Crushura",
+    "description": "Toothed roll segment (07A) for Double Roll Crusher. Confirm roll diameter, tooth profile and material grade per order by drawing or worn-part photos.",
+    "h1": "Toothed roll segment (07A) — Double Roll Crusher",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "imageAlt": "Toothed roll segment (07A) replaceable wear part for Double Roll Crusher — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/volute-liner-27a/": {
+    "title": "Volute liner (27A) for Slurry Pump | Crushura",
+    "description": "Replaceable volute liner (27A) for Slurry Pump. Confirm pump model, part number, mounting fit, and material grade per order against your drawing or sample.",
+    "h1": "Volute liner (27A) — Slurry Pump",
+    "ogImage": "/assets/og/system-pumps-filtration.jpg",
+    "imageAlt": "Volute liner (27A) replaceable wear part for Slurry Pump — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/vortex-finder-23b/": {
+    "title": "Vortex finder (23B) for Hydrocyclone | Crushura",
+    "description": "Replaceable vortex finder (23B) for Hydrocyclone. Confirm bore diameter, length, mounting fit, and material grade per order against your drawing or sample.",
+    "h1": "Vortex finder (23B) — Hydrocyclone",
+    "ogImage": "/assets/og/system-grinding-mineral-processing.jpg",
+    "imageAlt": "Vortex finder (23B) replaceable wear part for Hydrocyclone — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/wave-liner-21b/": {
+    "title": "Wave liner (21B) for Rod Mill | Crushura",
+    "description": "Replaceable wave liner (21B) for Rod Mill. Confirm mill size, liner layout, mounting fit, and material grade per order against your drawing or sample.",
+    "h1": "Wave liner (21B) — Rod Mill",
+    "ogImage": "/assets/og/system-grinding-mineral-processing.jpg",
+    "imageAlt": "Wave liner (21B) replaceable wear part for Rod Mill — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/wear-resistant-elbow-31a/": {
+    "title": "Wear-resistant elbow (31A) for Slurry Pipework | Crushura",
+    "description": "Wear-resistant elbow (31A) for Slurry Pipework. Confirm bore, bend radius, mounting fit, and material grade per order against your drawing or worn sample.",
+    "h1": "Wear-resistant elbow (31A) — Slurry Pipework",
+    "ogImage": "/assets/og/system-pumps-filtration.jpg",
+    "imageAlt": "Wear-resistant elbow (31A) replaceable wear part for Slurry Pipework — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/parts/wear-shoes-14a/": {
+    "title": "Wear shoes (14A) for Screw Sand Washer | Crushura",
+    "description": "Wear shoes (14A) for Screw Sand Washer. Confirm outer diameter, bolt spacing and material grade per order against your part drawing or worn-part photos.",
+    "h1": "Wear shoes (14A) — Screw Sand Washer",
+    "ogImage": "/assets/og/system-screening-sand-washing.jpg",
+    "imageAlt": "Wear shoes (14A) replaceable wear parts for Screw Sand Washer — Crushura",
+    "materialNote": "Material grade, hardness, and dimensional fit confirmed per order against your drawing, OEM reference number, or worn-part sample.",
+    "robots": null
+  },
+  "/products.html": {
+    "title": "68 Wear Parts for Crushers, Mills & Mixers | Crushura",
+    "description": "Browse 68 representative wear parts across 6 equipment categories and 31 plant stations. Filter by production line, check fit items, and request a quote.",
+    "h1": "All 68 Representative Wear Parts",
+    "ogImage": "/assets/og/products-catalog.jpg",
+    "robots": null
+  },
+  "/systems/belt-conveying/": {
+    "title": "Belt Conveying & Transfer Wear Parts | Crushura",
+    "description": "Chevron and flat conveyor belts, carrying and impact idlers, lagged pulleys, belt cleaner blades, skirt rubber, impact bars, and ceramic chute liners.",
+    "h1": "Belt Conveying & Transfer Wear Parts",
+    "ogImage": "/assets/og/system-belt-conveying.jpg",
+    "summary": "Covers 3 shared transfer stations (pos 16–18: Belt Conveyor, Conveyor Head Pulley, Conveyor Transfer Point) and 9 representative wear parts shared across aggregate, mineral, and concrete plants."
+  },
+  "/systems/concrete-batching-plant/": {
+    "title": "Concrete Batching Plant Wear Parts | Crushura",
+    "description": "Twin-shaft and planetary concrete mixer blades, mixing arms, floor and side liners, shaft seals, discharge sleeves, screw flights, and silo filters.",
+    "h1": "Concrete Batching Plant Wear Parts",
+    "ogImage": "/assets/og/system-concrete-batching-plant.jpg",
+    "summary": "Covers 5 concrete plant stations (pos 30–34: Twin-Shaft Concrete Mixer, Planetary Concrete Mixer, Discharge Hopper, Cement Screw Conveyor, Cement Silo) and 11 representative wear parts."
+  },
+  "/systems/feeding-crushing/": {
+    "title": "Feeding & Crushing Wear Parts | Crushura",
+    "description": "Replaceable wear parts for vibrating feeders, apron feeders, PE jaw, cone, impact, hammer, roll, and VSI crushers. Dimensions confirmed per drawing.",
+    "h1": "Feeding & Crushing Wear Parts",
+    "ogImage": "/assets/og/system-feeding-crushing.jpg",
+    "summary": "Covers 9 primary and secondary feeding and crushing stations (pos 04–12) and 18 representative wear parts from grizzly bars and jaw plates to mantles, blow bars, hammers, roll segments, and VSI rotor tips."
+  },
+  "/systems/grinding-mineral-processing/": {
+    "title": "Grinding & Mineral Processing Wear Parts | Crushura",
+    "description": "Ball and rod mill liners, grinding balls, cylpebs, rods, hydrocyclone spigots, classifier shoes, flotation rotors, and magnetic separator drum shells.",
+    "h1": "Grinding & Mineral Processing Wear Parts",
+    "ogImage": "/assets/og/system-grinding-mineral-processing.jpg",
+    "summary": "Covers 6 mineral plant stations (pos 19–24: Ball Mill, Rod Mill, Hydrocyclone, Spiral Classifier, Flotation Cell, Wet Drum Magnetic Separator) and 12 representative wear parts."
+  },
+  "/systems/pumps-filtration/": {
+    "title": "Slurry Pump & Filter Press Wear Parts | Crushura",
+    "description": "Slurry, gravel, and filter-press feed pump impellers and liners, filter cloths, chamber and membrane plates, and wear-resistant elbows and hoses.",
+    "h1": "Slurry Pumps & Filtration Wear Parts",
+    "ogImage": "/assets/og/system-pumps-filtration.jpg",
+    "summary": "Covers 5 slurry handling and dewatering stations (pos 25–29: Slurry Pump, Gravel Pump, Filter Press Feed Pump, Filter Press, Slurry Pipework) and 10 representative wear parts."
+  },
+  "/systems/screening-sand-washing/": {
+    "title": "Screening & Sand Washing Wear Parts | Crushura",
+    "description": "Woven self-cleaning screens, polyurethane panels, perforated plates, capping rubber, dewatering decks, and sand washer wear shoes matched to your deck.",
+    "h1": "Screening & Sand Washing Wear Parts",
+    "ogImage": "/assets/og/system-screening-sand-washing.jpg",
+    "summary": "Covers 3 stations (pos 13–15: Vibrating Screen, Bucket Wheel Sand Washer, Screw Sand Washer) and 8 representative wear parts including screens, PU panels, buckets, and spiral wear shoes."
+  },
+  "/thank-you.html": {
+    "title": "Fit-Check Inquiry Received | Crushura",
+    "description": "Your Crushura wear-parts fit-check inquiry has been submitted. Email drawings or worn-part photos to sales@crushura.com or WhatsApp +86 175 0399 6333.",
+    "h1": "Fit-Check Inquiry Received",
+    "robots": "noindex, nofollow"
+  }
+}
