@@ -1,0 +1,46 @@
+name: hostinger-dist
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: hostinger-dist
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Verify
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd public
+          for path in index.html products.html machine.html part.html applications.html materials.html catalog.html factory.html contact.html 404.html thank-you.html .htaccess robots.txt sitemap.xml api/inquiry.php downloads/CRUSHURA-A-Wear-Parts-36p.pdf downloads/CRUSHURA-A-Mobile.pdf downloads/CRUSHURA-Fit-Check.pdf; do
+            test -s "$path"
+          done
+          test -z "$(find . -type l -print -quit)"
+          php -l api/inquiry.php
+          node --check catalog-data.js
+          node --check app.js
+      - name: Publish
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "$GITHUB_SHA" || exit 0
+          tree=$(git rev-parse HEAD:public)
+          parent=()
+          if git show-ref --verify --quiet refs/remotes/origin/hostinger-dist; then
+            test "$tree" != "$(git rev-parse 'origin/hostinger-dist^{tree}')" || exit 0
+            parent=(-p origin/hostinger-dist)
+          fi
+          commit=$(git commit-tree "$tree" "${parent[@]}" -m "hostinger-dist $GITHUB_SHA")
+          git push origin "$commit:refs/heads/hostinger-dist"
