@@ -7,8 +7,11 @@ ErrorDocument 404 /404.html
   Header always set X-Frame-Options "SAMEORIGIN"
   Header always set Referrer-Policy "strict-origin"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
-  <FilesMatch "\.(?:css|js|webp|png|ico|svg|jpe?g)$">
+  <FilesMatch "\.(?:css|js|webp|png|ico|svg)$">
     Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+  <FilesMatch "\.jpe?g$">
+    Header set Cache-Control "public, max-age=604800, no-transform"
   </FilesMatch>
   <FilesMatch "\.pdf$">
     Header set Cache-Control "public, max-age=86400"
