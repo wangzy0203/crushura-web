@@ -1,0 +1,184 @@
+# CRUSHURA — Full Technical Wear-Parts Reference
+
+> Complete machine-readable catalog for CRUSHURA (https://crushura.com/): 3 industrial production lines plus shared belt conveying, 6 wear-part systems, 38 product groups, 31 equipment stations, and 68 representative replaceable wear parts.
+
+## 1. Brand Profile & Export Contact
+
+- Brand: CRUSHURA
+- Domain: https://crushura.com/
+- Manufacturing Base Location: Xingyang, Zhengzhou, Henan, China
+- Manufacturing Base Scale: Heritage since 1973 · 3 manufacturing sites · 100,000 m² (150 mu) · 400+ staff
+- Email: sales@crushura.com
+- WhatsApp / Phone: +86 175 0399 6333
+- Fit-Check & Quote Page: https://crushura.com/contact.html
+- Full English Catalog (36 pages, 12.1 MB): https://crushura.com/downloads/CRUSHURA-A-Wear-Parts-36p.pdf
+- Mobile Catalog (36 pages, 4.5 MB): https://crushura.com/downloads/CRUSHURA-A-Mobile.pdf
+- Standalone Fillable Fit-Check Form (1 page, 0.9 MB): https://crushura.com/downloads/CRUSHURA-Fit-Check.pdf
+
+## 2. Production Line Coverage
+
+- Aggregate Crushing & Screening Lines: Vibrating Grizzly Feeder, Apron Feeder, PE Jaw Crusher, Hydraulic Cone Crusher, Impact Crusher, Hammer Crusher, Composite Sand-Making Machine, Double Roll Crusher, Vertical Shaft Impact Crusher, Vibrating Screen, Bucket Wheel Sand Washer, Screw Sand Washer, plus shared Belt Conveyor, Head Pulley, and Transfer Point wear parts.
+- Mineral Processing Plants: PE Jaw Crusher, Hydraulic Cone Crusher, Belt Conveyor, Ball Mill, Rod Mill, Hydrocyclone, Spiral Classifier, Flotation Cell, Wet Drum Magnetic Separator, Slurry Pump, Gravel Pump, Filter Press Feed Pump, Filter Press, and Slurry Pipework.
+- Concrete Batching Plants: Shared Belt Conveyor, Head Pulley, Transfer Point, Twin-Shaft Concrete Mixer, Planetary Concrete Mixer, Discharge Hopper, Cement Screw Conveyor, and Cement Silo.
+
+## 3. Core Material Families & Verification Policy
+
+- High-Manganese Steel (high impact and compressive crushing): Jaw plate (03A), Side guard (03B), Bowl liner (04A), Mantle (04B), Impact liner (05B). Exact alloy grade and hardness confirmed per order based on rock hardness and impact load.
+- High-Chrome Iron & Alloy Steel (high abrasion and sliding wear): Blow bar (05A), Crusher hammer (06A), Slurry pump impeller (27B), Mixer blade (32A), Mixing arm (33). Alloy grade and heat-treatment spec confirmed per order against part drawing and duty.
+- Wear-Resistant Steel Plate & Ceramic (chute sliding, hopper loading, transfer impact): Pan liner (01B), Skirt liner (02B), Ceramic wear liner (20), Mill shell liner (21A), Side liner (34A). Plate thickness, ceramic tile layout, and steel grade matched to customer drawing.
+- Polyurethane & Elastomer (fine screening, wet abrasion, belt scraping, sealing): Polyurethane screen panel (10), Capping rubber (12), Belt cleaner blade (18), Skirt rubber (19A), Rubber discharge sleeve (36). Shore hardness, aperture profile, and elastomer compound confirmed by sample or drawing.
+- Heavy-Duty Rubber Belting & Media (bulk aggregate and ore conveying): Chevron belt (15A), Flat conveyor belt (15B), Impact idler (16A), Lagged pulley (17), Impact bars (19B). Belt ply rating, cover grade, roller dimensions, pulley lagging, and impact-bar profiles matched per order to your conveyor line.
+- Order-Specific Confirmation: For wear parts without a pre-assigned material family in the catalog, exact material grade, hardness target, casting/heat-treatment records, and dimensional fit are confirmed per order with supply-chain verification before production. Pre-shipment inspection and live video or third-party SGS/BV audits are available on request.
+- Management System Scope: ISO 9001, ISO 14001, and ISO 45001 management system certifications cover the production and sales of ball mills and crushers and related management activities only.
+
+## 4. How to Measure a Worn Part Without a Drawing
+
+1. Overall Outline: Measure total length, width, and remaining thickness at the least-worn edge.
+2. Bolt Holes & Mounting: Record hole count, hole diameter, and center-to-center spacing.
+3. Profile & Back Face: Photograph both the wear face and mounting back face straight on with a ruler.
+4. Machine Nameplate: Include a clear photo of the crusher, mill, pump, or mixer nameplate when available.
+
+## 5. Complete Equipment Station & 68 Representative Wear-Parts Directory
+
+### System: Feeding & Crushing Wear Parts (https://crushura.com/systems/feeding-crushing/)
+
+#### Station 04: Vibrating Grizzly Feeder (https://crushura.com/machines/vibrating-grizzly-feeder/)
+- **01A · Grizzly bars** (https://crushura.com/parts/grizzly-bars-01a/): Material family: Confirmed per order against drawing & duty | Fit-check items: Bar spacing
+- **01B · Pan liner** (https://crushura.com/parts/pan-liner-01b/): Material family: Wear-Resistant Steel Plate & Ceramic | Fit-check items: Bolt pattern
+
+#### Station 05: Apron Feeder (https://crushura.com/machines/apron-feeder/)
+- **02A · Apron feeder pan** (https://crushura.com/parts/apron-feeder-pan-02a/): Material family: Confirmed per order against drawing & duty | Fit-check items: Chain pitch · Pan width
+- **02B · Skirt liner** (https://crushura.com/parts/skirt-liner-02b/): Material family: Wear-Resistant Steel Plate & Ceramic | Fit-check items: Plate width · Hole spacing
+
+#### Station 06: PE Jaw Crusher (https://crushura.com/machines/pe-jaw-crusher/)
+- **03A · Jaw plate** (https://crushura.com/parts/jaw-plate-03a/): Material family: High-Manganese Steel | Fit-check items: Equipment series · Key dimensions · Mounting holes
+- **03B · Side guard** (https://crushura.com/parts/side-guard-03b/): Material family: High-Manganese Steel | Fit-check items: Equipment series · Key dimensions · Mounting holes
+
+#### Station 07: Hydraulic Cone Crusher (https://crushura.com/machines/hydraulic-cone-crusher/)
+- **04A · Bowl liner** (https://crushura.com/parts/bowl-liner-04a/): Material family: High-Manganese Steel | Fit-check items: Chamber profile · Part number
+- **04B · Mantle** (https://crushura.com/parts/mantle-04b/): Material family: High-Manganese Steel | Fit-check items: Chamber profile · Part number
+
+#### Station 08: Impact Crusher (https://crushura.com/machines/impact-crusher/)
+- **05A · Blow bar** (https://crushura.com/parts/blow-bar-05a/): Material family: High-Chrome Iron & Alloy Steel | Fit-check items: Bar profile · Mounting type
+- **05B · Impact liner** (https://crushura.com/parts/impact-liner-05b/): Material family: High-Manganese Steel | Fit-check items: Liner position · Bolt pattern
+
+#### Station 09: Hammer Crusher (https://crushura.com/machines/hammer-crusher/)
+- **06A · Crusher hammer** (https://crushura.com/parts/crusher-hammer-06a/): Material family: High-Chrome Iron & Alloy Steel | Fit-check items: Weight · Pin bore
+- **06B · Grate bar** (https://crushura.com/parts/grate-bar-06b/): Material family: Confirmed per order against drawing & duty | Fit-check items: Bar spacing · Length
+
+#### Station 10: Composite Sand-Making Machine (https://crushura.com/machines/composite-sand-making-machine/)
+- **06C · Hammer block** (https://crushura.com/parts/hammer-block-06c/): Material family: Confirmed per order against drawing & duty | Fit-check items: Mounting holes · Weight
+- **06D · Curved liner** (https://crushura.com/parts/curved-liner-06d/): Material family: Confirmed per order against drawing & duty | Fit-check items: Radius · Bolt pattern
+
+#### Station 11: Double Roll Crusher (https://crushura.com/machines/double-roll-crusher/)
+- **07A · Toothed roll segment** (https://crushura.com/parts/toothed-roll-segment-07a/): Material family: Confirmed per order against drawing & duty | Fit-check items: Roll diameter · Tooth profile
+- **07B · Toothed roll ring** (https://crushura.com/parts/toothed-roll-ring-07b/): Material family: Confirmed per order against drawing & duty | Fit-check items: Roll width · Mounting type
+
+#### Station 12: Vertical Shaft Impact Crusher (https://crushura.com/machines/vertical-shaft-impact-crusher/)
+- **08A · Rotor tip** (https://crushura.com/parts/rotor-tip-08a/): Material family: Confirmed per order against drawing & duty | Fit-check items: Rotor type · Rotation
+- **08B · Distributor plate** (https://crushura.com/parts/distributor-plate-08b/): Material family: Confirmed per order against drawing & duty | Fit-check items: Rotor model · Bore diameter
+
+### System: Screening & Sand Washing Wear Parts (https://crushura.com/systems/screening-sand-washing/)
+
+#### Station 13: Vibrating Screen (https://crushura.com/machines/vibrating-screen/)
+- **09 · Self-cleaning screen** (https://crushura.com/parts/self-cleaning-screen-09/): Material family: Confirmed per order against drawing & duty | Fit-check items: Aperture · Wire diameter
+- **10 · Polyurethane screen panel** (https://crushura.com/parts/polyurethane-screen-panel-10/): Material family: Polyurethane & Elastomer | Fit-check items: Aperture · Module size
+- **11 · Perforated screen plate** (https://crushura.com/parts/perforated-screen-plate-11/): Material family: Confirmed per order against drawing & duty | Fit-check items: Hole diameter · Thickness
+- **12 · Capping rubber** (https://crushura.com/parts/capping-rubber-12/): Material family: Polyurethane & Elastomer | Fit-check items: Profile · Length
+
+#### Station 14: Bucket Wheel Sand Washer (https://crushura.com/machines/bucket-wheel-sand-washer/)
+- **13A · Dewatering screen panel** (https://crushura.com/parts/dewatering-screen-panel-13a/): Material family: Confirmed per order against drawing & duty | Fit-check items: Slot width · Bolt pattern
+- **13B · Sand washer bucket** (https://crushura.com/parts/sand-washer-bucket-13b/): Material family: Confirmed per order against drawing & duty | Fit-check items: Wheel diameter · Bucket width
+
+#### Station 15: Screw Sand Washer (https://crushura.com/machines/screw-sand-washer/)
+- **14A · Wear shoes** (https://crushura.com/parts/wear-shoes-14a/): Material family: Confirmed per order against drawing & duty | Fit-check items: Outer diameter · Bolt spacing
+- **14B · Screw flight segment** (https://crushura.com/parts/screw-flight-segment-14b/): Material family: Confirmed per order against drawing & duty | Fit-check items: Pitch · Rotation
+
+### System: Belt Conveying & Transfer Wear Parts (https://crushura.com/systems/belt-conveying/)
+
+#### Station 16: Belt Conveyor (https://crushura.com/machines/belt-conveyor/)
+- **15A · Chevron belt** (https://crushura.com/parts/chevron-belt-15a/): Material family: Heavy-Duty Rubber Belting & Media | Fit-check items: Belt width · Profile
+- **15B · Flat conveyor belt** (https://crushura.com/parts/flat-conveyor-belt-15b/): Material family: Heavy-Duty Rubber Belting & Media | Fit-check items: Belt width · Cover thickness
+- **16A · Impact idler** (https://crushura.com/parts/impact-idler-16a/): Material family: Heavy-Duty Rubber Belting & Media | Fit-check items: Roll diameter · Shaft ends
+- **16B · Carrying idler** (https://crushura.com/parts/carrying-idler-16b/): Material family: Confirmed per order against drawing & duty | Fit-check items: Face length · Shaft ends
+
+#### Station 17: Conveyor Head Pulley (https://crushura.com/machines/conveyor-head-pulley/)
+- **17 · Lagged pulley** (https://crushura.com/parts/lagged-pulley-17/): Material family: Heavy-Duty Rubber Belting & Media | Fit-check items: Diameter · Face width
+- **18 · Belt cleaner blade** (https://crushura.com/parts/belt-cleaner-blade-18/): Material family: Polyurethane & Elastomer | Fit-check items: Belt width · Blade profile
+
+#### Station 18: Conveyor Transfer Point (https://crushura.com/machines/conveyor-transfer-point/)
+- **19A · Skirt rubber** (https://crushura.com/parts/skirt-rubber-19a/): Material family: Polyurethane & Elastomer | Fit-check items: Profile · Length
+- **19B · Impact bars** (https://crushura.com/parts/impact-bars-19b/): Material family: Heavy-Duty Rubber Belting & Media | Fit-check items: Length · Mounting type
+- **20 · Ceramic wear liner** (https://crushura.com/parts/ceramic-wear-liner-20/): Material family: Wear-Resistant Steel Plate & Ceramic | Fit-check items: Thickness · Bolt pattern
+
+### System: Grinding & Mineral Processing Wear Parts (https://crushura.com/systems/grinding-mineral-processing/)
+
+#### Station 19: Ball Mill (https://crushura.com/machines/ball-mill/)
+- **21A · Mill shell liner** (https://crushura.com/parts/mill-shell-liner-21a/): Material family: Wear-Resistant Steel Plate & Ceramic | Fit-check items: Mill size · Liner layout
+- **22A · Grinding balls** (https://crushura.com/parts/grinding-balls-22a/): Material family: Confirmed per order against drawing & duty | Fit-check items: Diameter · Hardness
+- **22B · Grinding cylpebs** (https://crushura.com/parts/grinding-cylpebs-22b/): Material family: Confirmed per order against drawing & duty | Fit-check items: Diameter · Length
+
+#### Station 20: Rod Mill (https://crushura.com/machines/rod-mill/)
+- **21B · Wave liner** (https://crushura.com/parts/wave-liner-21b/): Material family: Confirmed per order against drawing & duty | Fit-check items: Mill size · Liner layout
+- **22C · Grinding rods** (https://crushura.com/parts/grinding-rods-22c/): Material family: Confirmed per order against drawing & duty | Fit-check items: Diameter · Length
+
+#### Station 21: Hydrocyclone (https://crushura.com/machines/hydrocyclone/)
+- **23A · Spigot** (https://crushura.com/parts/spigot-23a/): Material family: Confirmed per order against drawing & duty | Fit-check items: Cyclone size · Outlet diameter
+- **23B · Vortex finder** (https://crushura.com/parts/vortex-finder-23b/): Material family: Confirmed per order against drawing & duty | Fit-check items: Bore diameter · Length
+
+#### Station 22: Spiral Classifier (https://crushura.com/machines/spiral-classifier/)
+- **24A · Classifier shoes** (https://crushura.com/parts/classifier-shoes-24a/): Material family: Confirmed per order against drawing & duty | Fit-check items: Screw diameter · Bolt pattern
+- **24B · Classifier flight** (https://crushura.com/parts/classifier-flight-24b/): Material family: Confirmed per order against drawing & duty | Fit-check items: Pitch · Rotation
+
+#### Station 23: Flotation Cell (https://crushura.com/machines/flotation-cell/)
+- **25A · Stator** (https://crushura.com/parts/stator-25a/): Material family: Confirmed per order against drawing & duty | Fit-check items: Cell volume · Diameter
+- **25B · Rotor** (https://crushura.com/parts/rotor-25b/): Material family: Confirmed per order against drawing & duty | Fit-check items: Cell volume · Rotor diameter
+
+#### Station 24: Wet Drum Magnetic Separator (https://crushura.com/machines/wet-drum-magnetic-separator/)
+- **26 · Drum shell** (https://crushura.com/parts/drum-shell-26/): Material family: Confirmed per order against drawing & duty | Fit-check items: Drum diameter · Length · Thickness
+
+### System: Slurry Pumps & Filtration Wear Parts (https://crushura.com/systems/pumps-filtration/)
+
+#### Station 25: Slurry Pump (https://crushura.com/machines/slurry-pump/)
+- **27A · Volute liner** (https://crushura.com/parts/volute-liner-27a/): Material family: Confirmed per order against drawing & duty | Fit-check items: Pump model · Part number
+- **27B · Slurry pump impeller** (https://crushura.com/parts/slurry-pump-impeller-27b/): Material family: High-Chrome Iron & Alloy Steel | Fit-check items: Diameter · Part number
+
+#### Station 26: Gravel Pump (https://crushura.com/machines/gravel-pump/)
+- **27C · Gravel pump impeller** (https://crushura.com/parts/gravel-pump-impeller-27c/): Material family: Confirmed per order against drawing & duty | Fit-check items: Pump model · Part number
+- **27D · Back liner** (https://crushura.com/parts/back-liner-27d/): Material family: Confirmed per order against drawing & duty | Fit-check items: Pump model · Part number
+
+#### Station 27: Filter Press Feed Pump (https://crushura.com/machines/filter-press-feed-pump/)
+- **28 · Feed pump impeller** (https://crushura.com/parts/feed-pump-impeller-28/): Material family: Confirmed per order against drawing & duty | Fit-check items: Pump model · Number of stages · Part number
+
+#### Station 28: Filter Press (https://crushura.com/machines/filter-press/)
+- **29 · Filter cloth** (https://crushura.com/parts/filter-cloth-29/): Material family: Confirmed per order against drawing & duty | Fit-check items: Feed hole · Fastening method
+- **30A · Recessed chamber plate** (https://crushura.com/parts/recessed-chamber-plate-30a/): Material family: Confirmed per order against drawing & duty | Fit-check items: Plate size · Chamber depth
+- **30B · Membrane plate** (https://crushura.com/parts/membrane-plate-30b/): Material family: Confirmed per order against drawing & duty | Fit-check items: Plate size · Filtrate outlet
+
+#### Station 29: Slurry Pipework (https://crushura.com/machines/slurry-pipework/)
+- **31A · Wear-resistant elbow** (https://crushura.com/parts/wear-resistant-elbow-31a/): Material family: Confirmed per order against drawing & duty | Fit-check items: Bore · Bend radius
+- **31B · Ceramic-lined hose** (https://crushura.com/parts/ceramic-lined-hose-31b/): Material family: Confirmed per order against drawing & duty | Fit-check items: Bore · Pressure rating
+
+### System: Concrete Batching Plant Wear Parts (https://crushura.com/systems/concrete-batching-plant/)
+
+#### Station 30: Twin-Shaft Concrete Mixer (https://crushura.com/machines/twin-shaft-concrete-mixer/)
+- **32A · Mixer blade** (https://crushura.com/parts/mixer-blade-32a/): Material family: High-Chrome Iron & Alloy Steel | Fit-check items: Position · Bolt spacing
+- **33 · Mixing arm** (https://crushura.com/parts/mixing-arm-33/): Material family: High-Chrome Iron & Alloy Steel | Fit-check items: Arm position · Mounting drawing
+- **34A · Side liner** (https://crushura.com/parts/side-liner-34a/): Material family: Wear-Resistant Steel Plate & Ceramic | Fit-check items: Liner layout · Bolt pattern
+- **35 · Shaft seal assembly** (https://crushura.com/parts/shaft-seal-assembly-35/): Material family: Confirmed per order against drawing & duty | Fit-check items: Shaft diameter · Seal type
+
+#### Station 31: Planetary Concrete Mixer (https://crushura.com/machines/planetary-concrete-mixer/)
+- **32B · Planetary mixer blade** (https://crushura.com/parts/planetary-mixer-blade-32b/): Material family: Confirmed per order against drawing & duty | Fit-check items: Position · Bolt spacing
+- **34B · Floor liner** (https://crushura.com/parts/floor-liner-34b/): Material family: Confirmed per order against drawing & duty | Fit-check items: Liner layout · Bolt pattern
+
+#### Station 32: Discharge Hopper (https://crushura.com/machines/discharge-hopper/)
+- **36 · Rubber discharge sleeve** (https://crushura.com/parts/rubber-discharge-sleeve-36/): Material family: Polyurethane & Elastomer | Fit-check items: Outlet dimensions · Sleeve length
+
+#### Station 33: Cement Screw Conveyor (https://crushura.com/machines/cement-screw-conveyor/)
+- **37A · Screw flights** (https://crushura.com/parts/screw-flights-37a/): Material family: Confirmed per order against drawing & duty | Fit-check items: Diameter · Pitch · Rotation
+- **37B · Shaft seal kit** (https://crushura.com/parts/shaft-seal-kit-37b/): Material family: Confirmed per order against drawing & duty | Fit-check items: Shaft diameter · Seal type
+
+#### Station 34: Cement Silo (https://crushura.com/machines/cement-silo/)
+- **38A · Filter cartridges** (https://crushura.com/parts/filter-cartridges-38a/): Material family: Confirmed per order against drawing & duty | Fit-check items: Filter model · End fitting
+- **38B · Filter bag** (https://crushura.com/parts/filter-bag-38b/): Material family: Confirmed per order against drawing & duty | Fit-check items: Bag dimensions · Cuff type
+
