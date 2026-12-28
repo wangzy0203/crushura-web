@@ -136,7 +136,7 @@ for (const path of Object.keys(pages)) {
     main = main.replace('</main>',`<div class="wrap faq">\n${answers.join('\n')}\n</div>\n</main>`);
   }
   const body = sizeImages([nav, main, footer].join('\n'),name)
-    .replace(/<(form|input|select|textarea)(?=[\s>])/g, '<$1 data-clarity-mask="true"')
+    .replace(/<(form|input|select|textarea|button)(?=[\s>])/g, '<$1 data-clarity-mask="true"')
     .replace(/[ \t]+$/gm, '');
   assert(!/\/(?:machine|part)\.html|\{\{/.test(body),path);
   emit(html(path), `${head(path,entries)}\n<body id="top" data-page="${name}">\n${body}\n</body></html>\n`);

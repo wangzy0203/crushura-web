@@ -29,7 +29,7 @@ const partURL=c=>'/parts/'+partBy(c).slug+'/';
 const machineURL=n=>'/machines/'+machineBy(n).slug+'/';
 const cutout=(obj,alt='')=>'<img src="/assets/catalog/'+(obj.code?'p'+obj.code:'m'+obj.pos)+'.webp" alt="'+alt+'" width="'+obj.width+'" height="'+obj.height+'" loading="lazy" decoding="async">';
 const go=(url,label,cl='',attr='')=>`<a href="${url}" class="${cl}" ${url.endsWith(".pdf")?'target="_blank" rel="noopener"':""} ${attr}>${label}</a>`;
-const action=(label,attr,cl='')=>`<button type="button" class="${cl}" ${attr}>${label}</button>`;
+const action=(label,attr,cl='')=>`<button data-clarity-mask="true" type="button" class="${cl}" ${attr}>${label}</button>`;
 const eyebrow=s=>`<div class="eye">${s}</div>`;
 const heading=(label,title)=>`<div class="head">${eyebrow(label)}<h2>${title}</h2></div>`;
 const coded=p=>`<span class="code">${p.code}</span> <b>${p.name}</b>`;
@@ -82,7 +82,11 @@ function loadCart(){
  return Array.isArray(saved)?Array.from(new Set(saved.filter(c=>partBy(c)))):[];
  }catch{return []}
 }
-let cart=loadCart(),autoText=[],autoModel='';
+const production=location.protocol==='https:'&&['crushura.com','www.crushura.com'].includes(location.hostname);
+const fromPage=['model','part','code'].map(key=>
+ (params.get(key)||'').replace(/[\s\x00-\x1f\x7f]+/g,' ').trim().slice(0,240)
+).filter(Boolean);
+let cart=loadCart();
 function syncButtons(){
  for(const n of all('.req span')) n.textContent="Request Quote"+(cart.length?' ('+cart.length+')':'');
  for(const b of all('[data-add]')){
@@ -95,32 +99,11 @@ function renderCart(){
  if(!$('#cart'))return;
  const items=cart.map(partBy);
  $('#cart').innerHTML=items.length?join(items,p=>`<div class="cart-row">${go(partURL(p.code),cutout(p,'')+'<span>'+coded(p)+'</span>')}${action(icon('close'),`data-remove="${p.code}" aria-label="× ${p.code} ${p.name}"`,'ico-btn')}</div>`):'<p>'+"No parts added yet. Browse the catalog or enter part names directly in the form."+'</p>';
- const codeField=$('#codes'),model=$('#model');
- const custom=codeField.value.split('\n').filter(s=>s.trim()&&!autoText.includes(s.trim()));
- autoText=items.map(p=>p.code+' '+p.name);
- codeField.value=[...new Set([...autoText,...custom])].join('\n');
- codeField.rows=Math.min(6,Math.max(2,items.length+custom.length));
- if(!model.value||model.value===autoModel){
- autoModel=[...new Set(items.map(p=>machineBy(p.pos).name))].join(', ');
- model.value=autoModel;
- }
- fitFields();
- if(!$('#fallback').hidden)$('#rfq').dispatchEvent(new Event('input'));
-}
-function fitFields(){
- let model=$('#model');
- if(model.tagName==='INPUT'&&model.scrollWidth>model.clientWidth+1){
-  const expanded=document.createElement('textarea');
-  expanded.setAttribute('data-clarity-mask','true');
-  expanded.id=model.id;expanded.maxLength=model.maxLength;expanded.name=model.name;expanded.required=model.required;
-  expanded.value=model.value;expanded.rows=1;
-  model.replaceWith(expanded);model=expanded;
- }
- for(const field of [model,$('#codes')]){
-  if(field.tagName!=='TEXTAREA')continue;
-  field.style.height='';
-  if(field.scrollHeight>field.clientHeight+1)field.style.height=(field.scrollHeight+2)+'px';
- }
+ const context=$('#page-context');
+ context.textContent=fromPage.join(' · ');
+ context.hidden=!fromPage.length;
+ const selected=items.map(p=>p.code+' '+p.name+' ('+machineBy(p.pos).name+')');
+ $('#rfq').elements.inferred_product.value=[...new Set([...fromPage,...selected])].join(' · ').slice(0,5000);
 }
 function changeCart(code,remove=false){
  if(!partBy(code))return;
@@ -129,7 +112,7 @@ function changeCart(code,remove=false){
   cart.push(code);
   const part=partBy(code);
   if(['products','machine','part','system'].includes(page)){
-   if(location.hostname==='crushura.com' && location.protocol==='https:')window.gtag?.('event','part_add_to_inquiry',{
+   if(production)window.gtag?.('event','part_add_to_inquiry',{
     part_code:part.code,station_pos:part.pos,system_slug:CATALOG.systems[machineBy(part.pos).category]
    });
   }
@@ -215,60 +198,83 @@ if(page==='applications'){
  addEventListener('hashchange',mark);mark();
 }
 if(page==='contact'){
- addEventListener('resize',fitFields);
- $('#rfq').addEventListener('input',e=>{if(e.target.matches('#model,#codes')&&e.target.tagName==='TEXTAREA')fitFields()});
  $('#add-part').onclick=()=>openSearch(false,true);
- const rfq=$('#rfq'),submit=$('[type=submit]',rfq),fallback=$('#fallback'),notice=$('#receipt');
- const copy=$('#copy-inquiry'),details=$('#details');
- function inquiryText(){
-  return all('.field',rfq).map(label=>{
-   const control=$('input,textarea,select',label);
-   const key=label.firstChild.textContent.trim().replace(/ \*$/,'');
-   return control.value.trim()?key+': '+control.value.trim():'';
-  }).filter(Boolean).join('\n');
+ const rfq=$('#rfq'),submit=$('[type=submit]',rfq),label=$('span',submit),send=label.textContent;
+ const feedback=$('#feedback'),fallback=$('#fallback'),copy=$('#copy-inquiry');
+ const {email,whatsapp,form_loaded_at,page_url}=rfq.elements;
+ page_url.value=$('meta[property="og:url"]').content;
+ form_loaded_at.value=Date.now();
+ let sent=false;
+ addEventListener('pageshow',e=>{if(e.persisted){sent=false;submit.disabled=false}});
+ const invalid='Please enter a valid Email or a WhatsApp / Phone number so we can reply.';
+ const failed='We could not submit the form right now. Please email sales@crushura.com or message us on WhatsApp at +86 175 0399 6333.';
+ function show(message,direct=false){
+  feedback.textContent=message;
+  feedback.hidden=false;
+  fallback.hidden=!direct;
+  (direct?fallback:feedback).scrollIntoView({block:'nearest'});
  }
- function updateDetails(){
-  details.value=inquiryText();
+ rfq.addEventListener('input',()=>{
+  email.removeAttribute('aria-invalid');
+  whatsapp.removeAttribute('aria-invalid');
   copy.setAttribute('aria-pressed','false');
- }
- rfq.addEventListener('input',()=>{ if(!fallback.hidden)updateDetails(); });
+  feedback.hidden=fallback.hidden=true;
+ });
  copy.onclick=async()=>{
-  updateDetails();
-  let copied=false;
-  try{await navigator.clipboard.writeText(details.value);copied=true;}
-  catch{
-   details.focus();details.select();
-   try{copied=document.execCommand('copy');}catch{}
-  }
-  copy.setAttribute('aria-pressed',String(copied));
+  const text=all('.field',rfq).map(label=>{
+   const value=$('input,textarea',label).value.trim();
+   return value?label.firstChild.textContent+': '+value:'';
+  }).filter(Boolean).join('\n');
+  try{await navigator.clipboard.writeText(text);copy.setAttribute('aria-pressed','true')}
+  catch{copy.setAttribute('aria-pressed','false')}
  };
  rfq.onsubmit=async e=>{
   e.preventDefault();
-  if(submit.disabled)return;
+  if(sent||submit.disabled)return;
+  const address=email.value.trim(),phone=whatsapp.value.trim(),local=address.split('@')[0];
+  const missing=!address&&!phone;
+  const badEmail=address&&(!email.validity.valid||!/@[^@]+\.[a-z][a-z0-9-]*$/i.test(address)||
+   local.length>64||local.startsWith('.')||local.endsWith('.')||local.includes('..'));
+  const badPhone=phone&&(!/^\+?[0-9 ()./-]+$/.test(phone)||phone.replace(/\D/g,'').length<6);
+  if(missing||badEmail||badPhone){
+   if(missing||badEmail)email.setAttribute('aria-invalid','true');
+   if(missing||badPhone)whatsapp.setAttribute('aria-invalid','true');
+   show(invalid);
+   (missing||badEmail?email:whatsapp).focus();
+   return;
+  }
   submit.disabled=true;
+  label.textContent=submit.dataset.busy;
   rfq.setAttribute('aria-busy','true');
-  fallback.hidden=true;
+  feedback.hidden=fallback.hidden=true;
   const controller=new AbortController();
   const timer=setTimeout(()=>controller.abort(),20000);
   try{
    if(!/^https?:$/.test(location.protocol))throw new Error();
-   const lineValue=$('#line').value.trim().toLowerCase();
-   const productionLine=/^aggregate\b/.test(lineValue)?'aggregate':
-    /^mineral\b/.test(lineValue)?'mineral':/^concrete\b/.test(lineValue)?'concrete':'other';
    const selected=new Set(cart);
-   for(const entry of $('#codes').value.toUpperCase().split(/[^A-Z0-9]+/)){
-    if(partBy(entry))selected.add(entry);
-   }
-   const lead={form_location:'contact_page',production_line:productionLine,
+   for(const value of fromPage)if(partBy(value.toUpperCase()))selected.add(value.toUpperCase());
+   const selectedLines=new Set([...selected].flatMap(code=>groupOf(partBy(code)).lines));
+   const [first]=selectedLines;
+   const productionLine=selectedLines.size===1?['aggregate','mineral','concrete'][first]:'other';
+   const lead={form_location:'contact_page',production_line:productionLine||'other',
     parts_count:selected.size,has_part_code:selected.size?'yes':'no'};
    const response=await fetch(rfq.action,{
     method:'POST',headers:{Accept:'application/json'},
     body:new URLSearchParams(new FormData(rfq)),
     mode:'same-origin',redirect:'error',cache:'no-store',signal:controller.signal
    });
-   if(response.status!==200||(await response.json()).ok!==true)throw new Error();
-   notice.hidden=false;
-   notice.focus();
+   const result=await response.json();
+   if(response.status!==200||result.ok!==true){
+    if(response.status===422||response.status===429){
+     // Let a buyer with a skewed device clock retry against the server's time.
+     if(result.error==='fast_submit_retry'&&Number.isSafeInteger(result.server_ms))form_loaded_at.value=result.server_ms;
+     show(result.message||invalid,response.status===429);
+     return;
+    }
+    throw new Error();
+   }
+   sent=true;
+   show(result.message);
    // Keep the success path independent of tag availability and callback timing.
    let redirected=false;
    const finish=()=>{
@@ -278,20 +284,19 @@ if(page==='contact'){
     location.assign('/thank-you.html');
    };
    const backup=setTimeout(finish,400);
-   if(location.hostname!=='crushura.com'||location.protocol!=='https:'||typeof window.gtag!=='function'){finish();return}
+   if(!production||typeof window.gtag!=='function'){finish();return}
    try{
     window.gtag('event','generate_lead',{
      ...lead,event_timeout:400,event_callback:finish
     });
    }catch{finish()}
   }catch{
-   updateDetails();
-   fallback.hidden=false;
-   fallback.focus();
-   submit.disabled=false;
+   show(failed,true);
   }finally{
    clearTimeout(timer);
    rfq.removeAttribute('aria-busy');
+   label.textContent=send;
+   submit.disabled=sent;
   }
  };
 }

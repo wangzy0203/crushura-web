@@ -313,7 +313,8 @@ figcaption{font:13px/1.45 var(--mono);color:var(--grey);padding-top:12px}
 .editions p{flex:1}
 .editions .link{margin-top:24px;color:var(--hot)}
 .editions .link:hover{color:var(--ink)}
-.contact{display:grid;grid-template-columns: .84fr 1.35fr;gap:8%;padding-bottom:92px}
+[data-page=contact] .intro{padding:clamp(40px,4.5vw,72px) 0 44px}
+.contact{display:grid;grid-template-columns:1.35fr .84fr;gap:8%;padding-bottom:50px}
 .contact-main{border-top:var(--rule)}
 .contact-main section,.contact dl{padding:27px 0;border-bottom:var(--rule)}
 .contact-main section:first-child{padding-top:15px}
@@ -329,14 +330,19 @@ figcaption{font:13px/1.45 var(--mono);color:var(--grey);padding-top:12px}
 .contact dl>div+div{margin-top:15px}
 .contact dt{color:var(--ink)}
 .fields{display:grid;grid-template-columns:1fr 1fr;gap:22px 20px}
-.field{font-size:15px;font-weight:500;line-height:1.5;display:flex;flex-direction:column;justify-content:space-between;gap:8px}
-.field input,.field select,.field textarea{border:1px solid #c8d1d5;background:white;min-height:49px;padding:12px;font-size:16px;font-weight:400;width:100%}
-.field select{appearance:auto}
-.field textarea{resize:vertical}
-.field-model,.field-codes{grid-column:1/-1}
-#rfq .btn{margin-top:28px}
-.offline{font-size:14px;margin-top:18px}
-.offline.active{padding:14px 16px;background:var(--fog);border-left:2px solid var(--hot);outline:none}
+.field{font-size:15px;font-weight:500;line-height:1.45;display:flex;flex-direction:column;gap:8px}
+.field input,.field textarea{border:1px solid #b4bfc2;background:white;min-height:50px;padding:12px 14px;font-size:16px;font-weight:400;width:100%}
+.field textarea{resize:vertical;line-height:1.5}
+.field :is(input,textarea):focus{border-color:var(--ink);outline:1px solid var(--ink);outline-offset:0}
+.field input[aria-invalid=true]{border-color:#bd390a;outline-color:#bd390a}
+.field-name,.field-message,#contact-hint{grid-column:1/-1}
+#contact-hint,.send-row p,#feedback,#page-context{font-size:14px;line-height:1.5}
+#contact-hint{margin-top:-12px}
+.send-row{display:flex;align-items:center;gap:22px;margin-top:24px}
+.send-row button{flex:none;min-width:186px}
+#page-context,#feedback{padding:12px 16px;color:var(--ink);background:var(--fog);overflow-wrap:anywhere;border-left:3px solid var(--hot)}
+#page-context{margin-bottom:18px}
+#feedback{margin-top:16px}
 
 .nowrap{white-space:nowrap}
 @media(min-width:901px){
@@ -402,6 +408,8 @@ figcaption{font:13px/1.45 var(--mono);color:var(--grey);padding-top:12px}
  .cols-4{grid-template-columns:1fr 1fr}
  .sheet-title p,.spec-table>div{font-size:15px}
  .fields{gap:16px}
+ #contact-hint{margin-top:-8px}
+ .send-row{align-items:flex-start;flex-direction:column;gap:12px}
 }
 @media(max-width:980px){
  :root{--space:66px}
@@ -650,15 +658,20 @@ figcaption{font:13px/1.45 var(--mono);color:var(--grey);padding-top:12px}
  .editions .link{margin-top:12px}
  .diagram{height:72px;margin-bottom:18px}
  .contact{display:flex;flex-direction:column;gap:40px;padding-bottom:58px}
- .contact-main{display:contents}
- .contact-main section:first-child{order:-2;border-top:var(--rule)}
- #rfq{order:-1}
+ [data-page=contact] .intro{padding:30px 0 26px}
+ [data-page=contact] .intro h1{margin-top:12px}
+ .contact-main{display:grid;gap:25px}
+ .send-row{margin-top:18px;gap:10px}
+ .send-row p{font-size:13px;text-align:center;width:100%}
  #rfq .btn{width:100%}
  #cart p,.contact-main li,.contact dl{font-size:15px}
  .contact-main section,.contact dl{padding:0 0 25px}
  .contact dl{padding-bottom:0}
- .fields{gap:20px}
- .field{font-size:15px}
+ .fields{gap:14px}
+ .field{gap:5px}
+ .field input,.field textarea{padding:10px 12px;min-height:46px}
+ .field textarea{height:108px}
+ #contact-hint{margin-top:-6px}
 }
 @media(max-width:359px){
  :root{--gx:16px}
@@ -684,12 +697,10 @@ figcaption{font:13px/1.45 var(--mono);color:var(--grey);padding-top:12px}
 .direct a,.contact-main dl a,#fallback a,#copy-inquiry{text-decoration:underline;text-decoration-color:var(--hot);text-underline-offset:4px}
 .direct a:hover,.contact-main dl a:hover,#fallback a:hover,#copy-inquiry:hover{color:var(--hot)}
 #rfq,.field,.contact-main{min-width:0}
-.drawing-note{font-size:15px;color:var(--grey);line-height:1.5;margin-top:22px;max-width:68ch}
-#details{width:100%;margin:14px 0;padding:12px;background:white;font:inherit;border:var(--rule);resize:vertical}
-#fallback .actions{gap:12px 24px}
+#fallback{gap:12px 24px;margin-top:8px}
 #copy-inquiry{text-transform:capitalize}
 #copy-inquiry[aria-pressed=true]::after{content:' ✓'}
-#rfq button:disabled{opacity:.6;cursor:default}
+#rfq button:disabled{background:var(--grey);transition:none;cursor:wait}
 .outcome-page{min-height:56vh}
 .outcome-page .actions{margin:36px 0}
 .outcome-page h1{max-width:24ch}
@@ -699,7 +710,6 @@ figcaption{font:13px/1.45 var(--mono);color:var(--grey);padding-top:12px}
  .direct{font-size:13px;flex-direction:column}
  .direct span{overflow-wrap:anywhere}
  .field input,.field textarea{max-width:100%}
- #fallback{padding:14px}
 }
 
 /* Static catalog and expandable answers */
