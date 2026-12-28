@@ -111,6 +111,7 @@ function fitFields(){
  let model=$('#model');
  if(model.tagName==='INPUT'&&model.scrollWidth>model.clientWidth+1){
   const expanded=document.createElement('textarea');
+  expanded.setAttribute('data-clarity-mask','true');
   expanded.id=model.id;expanded.maxLength=model.maxLength;expanded.name=model.name;expanded.required=model.required;
   expanded.value=model.value;expanded.rows=1;
   model.replaceWith(expanded);model=expanded;
