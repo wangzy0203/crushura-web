@@ -1,8 +1,8 @@
 'use strict';
 (() => {
-  if (location.hostname !== 'crushura.com' || location.protocol !== 'https:') return;
+  if (location.protocol !== 'https:' || !['crushura.com', 'www.crushura.com'].includes(location.hostname)) return;
 
-  const id = document.currentScript.dataset.measurementId;
+  const id = document.currentScript.dataset.measurementId || 'G-M94BRSNWEL';
   const page = document.body.dataset.page;
   const url = new URL(document.querySelector('meta[property="og:url"]').content);
   const source = url.pathname;
@@ -71,4 +71,12 @@
   script.async = true;
   script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
   document.head.append(script);
+
+  window.clarity = window.clarity || function () {
+    (window.clarity.q = window.clarity.q || []).push(arguments);
+  };
+  const clarityScript = document.createElement('script');
+  clarityScript.async = true;
+  clarityScript.src = 'https://www.clarity.ms/tag/zxcpbuqcka';
+  document.head.append(clarityScript);
 })();

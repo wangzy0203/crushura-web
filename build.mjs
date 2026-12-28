@@ -28,10 +28,11 @@ assert.deepEqual([paths.length,systems.length,machines.length,parts.length,detai
 for (const field of ['title','description','h1']) {
   assert.equal(new Set(paths.map(path => pages[path][field])).size,112,field);
 }
+const claritySources = 'https://www.clarity.ms https://*.clarity.ms';
 const csp = [
-  "default-src 'self'", "script-src 'self' https://www.googletagmanager.com",
-  "img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com",
-  "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com",
+  "default-src 'self'", "script-src 'self' https://www.googletagmanager.com " + claritySources,
+  "img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com " + claritySources + " https://c.bing.com",
+  "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com " + claritySources,
   "object-src 'none'", "form-action 'self'", "base-uri 'none'"
 ].join('; ');
 
@@ -134,7 +135,9 @@ for (const path of Object.keys(pages)) {
       `<details><summary>${esc(q.name)}</summary><p>${esc(q.acceptedAnswer.text)}</p></details>`);
     main = main.replace('</main>',`<div class="wrap faq">\n${answers.join('\n')}\n</div>\n</main>`);
   }
-  const body = sizeImages([nav, main, footer].join('\n'),name).replace(/[ \t]+$/gm, '');
+  const body = sizeImages([nav, main, footer].join('\n'),name)
+    .replace(/<(form|input|select|textarea)(?=[\s>])/g, '<$1 data-clarity-mask="true"')
+    .replace(/[ \t]+$/gm, '');
   assert(!/\/(?:machine|part)\.html|\{\{/.test(body),path);
   emit(html(path), `${head(path,entries)}\n<body id="top" data-page="${name}">\n${body}\n</body></html>\n`);
 }
@@ -143,6 +146,6 @@ emit('/sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.join('\n')}
 </urlset>\n`);
-emit('/.htaccess', redirects(site));
+emit('/.htaccess', redirects(site, csp));
 assert.equal(readdirSync(root,{recursive:true}).filter(f=>f.endsWith('.html')).length,114);
 console.log('HTML 114 · sitemap',paths.length);

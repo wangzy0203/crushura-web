@@ -1,6 +1,6 @@
 import { systems, machines, parts, byPos, read } from './catalog.mjs';
 
-export function redirects(origin) {
+export function redirects(origin, csp) {
   const rules = [];
   const send = (pattern, path) => rules.push(`RewriteRule ^${pattern}$ ${origin}${path} [R=301,L,NC,QSD]`);
   function redirectQuery(file, key, value, path) {
@@ -22,6 +22,7 @@ DirectoryIndex index.html
 ErrorDocument 404 /404.html
 
 <IfModule mod_headers.c>
+  Header always set Content-Security-Policy "${csp}; upgrade-insecure-requests"
   Header always set X-Content-Type-Options "nosniff"
   Header always set X-Frame-Options "SAMEORIGIN"
   Header always set Referrer-Policy "strict-origin"
