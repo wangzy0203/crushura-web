@@ -961,5 +961,155 @@
     "description": "Your Crushura wear-parts fit-check inquiry has been submitted. Email drawings or worn-part photos to sales@crushura.com or WhatsApp +86 175 0399 6333.",
     "h1": "Fit-Check Inquiry Received",
     "robots": "noindex, nofollow"
+  },
+  "/about/": {
+    "title": "About Crushura | Wear Parts Supply, Machining & QC",
+    "description": "Crushura supplies fast-swap wear parts for compact crushing, screening, recycling, mineral, and batching lines, backed by a 100,000 m² base in China.",
+    "h1": "Built Around Fast-Swap Wear Parts & Dimensional Fit",
+    "ogImage": "/assets/og/about-crushura.jpg",
+    "lang": "en",
+    "template": "about",
+    "dataPage": "about",
+    "robots": null
+  },
+  "/cases/": {
+    "title": "Field Duty Scenarios & Wear-Part Kits | Crushura",
+    "description": "Wear-part replacement kits mapped for C&D concrete recycling, mobile highway crushing stations, hard-rock quarries, and concrete batching plants.",
+    "h1": "Field Duty Scenarios & Fast-Swap Wear-Part Kits",
+    "ogImage": "/assets/og/cases-field-duty.jpg",
+    "lang": "en",
+    "template": "cases",
+    "dataPage": "cases",
+    "robots": null
+  },
+  "/service/": {
+    "title": "Fit-Check Support, Spare Kits & Export Service | Crushura",
+    "description": "Drawing-free wear-part fitment checks, fast-swap spare kits, remote clearance guidance, pre-shipment inspection, and export packing from Crushura.",
+    "h1": "Fit-Check Support, Fast-Swap Kits & Export Packing",
+    "ogImage": "/assets/og/service-spare-kits.jpg",
+    "lang": "en",
+    "template": "service",
+    "dataPage": "service",
+    "robots": null
+  },
+  "/dealers/": {
+    "title": "Distributors & Wear-Parts Stockist Program | Crushura",
+    "description": "Partner with Crushura as a regional wear-parts distributor or quarry service stockist across crushing, screening, conveying, mineral, and batching lines.",
+    "h1": "Regional Distributor & Wear-Parts Stockist Program",
+    "ogImage": "/assets/og/dealers-distribution.jpg",
+    "lang": "en",
+    "template": "dealers",
+    "dataPage": "dealers",
+    "robots": null
+  },
+  "/guides/": {
+    "title": "Wear-Parts Selection & Maintenance Guides | Crushura",
+    "description": "Engineering guides on C&D concrete recycling, Mn13/Mn18/Mn22 manganese liner selection, modular crushing station relocation kits, and wear cost per ton.",
+    "h1": "Engineering Guides for Wear-Part Selection & Uptime",
+    "ogImage": "/assets/og/guides-technical.jpg",
+    "lang": "en",
+    "template": "guides",
+    "dataPage": "guides",
+    "robots": null
+  },
+  "/guides/cd-concrete-recycling-crushing-rebar-separation/": {
+    "title": "C&D Concrete Recycling Crushing & Rebar Guide | Crushura",
+    "description": "Configure compact jaw and impact crushers for C&D concrete recycling, separate embedded rebar safely, and protect belts, chutes, and screens.",
+    "h1": "C&D Concrete Recycling: Crushing Setup & Rebar Separation",
+    "ogImage": "/assets/og/guides-technical.jpg",
+    "lang": "en",
+    "template": "guide-cd-recycling",
+    "dataPage": "guide",
+    "robots": null
+  },
+  "/guides/mn13-mn18-mn22-high-manganese-jaw-cone-liner-selection/": {
+    "title": "Mn13 vs Mn18 vs Mn22 Jaw & Cone Liners | Crushura",
+    "description": "Compare Mn13, Mn18, and Mn22 high-manganese steel grades for PE jaw plates and hydraulic cone crusher mantles and bowl liners by rock hardness.",
+    "h1": "Mn13 vs. Mn18 vs. Mn22: Selecting High-Manganese Steel for Jaw & Cone Liners",
+    "ogImage": "/assets/og/guides-technical.jpg",
+    "lang": "en",
+    "template": "guide-mn-steel",
+    "dataPage": "guide",
+    "robots": null
+  },
+  "/guides/modular-skid-crushing-station-relocation-wear-kits/": {
+    "title": "Modular Crushing Stations: Relocation & Wear Kits | Crushura",
+    "description": "Site prep and fast-swap wear-parts kits for skid-mounted and modular crushing-screening stations relocating without heavy concrete foundations.",
+    "h1": "Modular & Skid-Mounted Crushing Stations: Fast Relocation & Wear-Part Kits",
+    "ogImage": "/assets/og/guides-technical.jpg",
+    "lang": "en",
+    "template": "guide-modular-skid",
+    "dataPage": "guide",
+    "robots": null
+  },
+  "/guides/wear-parts-cost-per-ton-annual-spare-kit-planning/": {
+    "title": "Wear-Parts Cost per Ton & Annual Spare Kit Guide | Crushura",
+    "description": "Calculate crusher and screen wear-part cost per ton from rock abrasiveness, downtime cost, and landed freight, and plan a 3-tier annual spare kit.",
+    "h1": "Estimating Wear-Parts Cost per Ton & Planning an Annual Spare-Parts Kit",
+    "ogImage": "/assets/og/guides-technical.jpg",
+    "lang": "en",
+    "template": "guide-cost-per-ton",
+    "dataPage": "guide",
+    "robots": null
+  },
+  "/ru/": {
+    "title": "Изнашиваемые запчасти для дробилок и грохотов | Crushura",
+    "description": "Сменные изнашиваемые запчасти Crushura для модульных и мобильных ДСК, переработки бетона, ГОК и БСУ: 68 позиций, подбор по чертежу и образцу.",
+    "h1": "Изнашиваемые запчасти для дробления, сортировки и БСУ",
+    "ogImage": "/assets/og/ru-crushura.jpg",
+    "lang": "ru",
+    "template": "ru-index",
+    "dataPage": "ru-index",
+    "robots": null
+  },
+  "/ru/products/": {
+    "title": "Каталог запчастей для модульных ДСК и БСУ | Crushura",
+    "description": "Полный обзор 6 групп и ключевых быстросменных запчастей Crushura для щековых, конусных и роторных дробилок, грохотов, конвейеров и БСУ.",
+    "h1": "Каталог изнашиваемых запчастей и комплектов для ДСК",
+    "ogImage": "/assets/og/ru-crushura.jpg",
+    "lang": "ru",
+    "template": "ru-products",
+    "dataPage": "ru-products",
+    "robots": null
+  },
+  "/ru/contact/": {
+    "title": "Запрос подбора и расчёта запчастей (Fit-Check) | Crushura",
+    "description": "Отправьте модель оборудования, коды каталога, чертёж или фото изношенной детали с линейкой для проверки размеров и расчёта FOB/CIF от Crushura.",
+    "h1": "Запрос подбора запчастей и расчёта стоимости",
+    "ogImage": "/assets/og/ru-crushura.jpg",
+    "lang": "ru",
+    "template": "ru-contact",
+    "dataPage": "contact",
+    "robots": null
+  },
+  "/es/": {
+    "title": "Repuestos de Desgaste para Trituración y Mezcla | Crushura",
+    "description": "Repuestos de desgaste Crushura para plantas modulares de trituración, reciclaje de hormigón, minería y dosificadoras: 68 piezas por plano o muestra.",
+    "h1": "Repuestos de Desgaste para Trituración, Cribado y Mezcla",
+    "ogImage": "/assets/og/es-crushura.jpg",
+    "lang": "es",
+    "template": "es-index",
+    "dataPage": "es-index",
+    "robots": null
+  },
+  "/es/products/": {
+    "title": "Catálogo de Repuestos de Desgaste y Kits | Crushura",
+    "description": "Resumen de 6 sistemas y 68 repuestos de desgaste Crushura para trituradoras modulares, cribas, cintas transportadoras, bombas y mezcladoras.",
+    "h1": "Catálogo de Repuestos de Desgaste y Kits de Recambio",
+    "ogImage": "/assets/og/es-crushura.jpg",
+    "lang": "es",
+    "template": "es-products",
+    "dataPage": "es-products",
+    "robots": null
+  },
+  "/es/contact/": {
+    "title": "Solicitar Verificación de Ajuste y Cotización | Crushura",
+    "description": "Envíe la serie de su equipo, códigos del catálogo, planos o fotos de piezas desgastadas con regla para verificación dimensional y cotización FOB/CIF.",
+    "h1": "Solicitar Verificación de Ajuste y Cotización",
+    "ogImage": "/assets/og/es-crushura.jpg",
+    "lang": "es",
+    "template": "es-contact",
+    "dataPage": "contact",
+    "robots": null
   }
 }

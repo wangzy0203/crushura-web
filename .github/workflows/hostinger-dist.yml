@@ -24,10 +24,15 @@ jobs:
           git diff --exit-code -- public
           test -z "$(git ls-files --others --exclude-standard -- public)"
           cd public
-          for path in index.html products.html llms.txt llms-full.txt analytics.js applications.html materials.html catalog.html factory.html contact.html 404.html thank-you.html .htaccess robots.txt sitemap.xml api/inquiry.php downloads/CRUSHURA-A-Wear-Parts-36p.pdf downloads/CRUSHURA-A-Mobile.pdf downloads/CRUSHURA-Fit-Check.pdf; do
+          for path in index.html products.html llms.txt llms-full.txt analytics.js applications.html materials.html catalog.html factory.html contact.html 404.html thank-you.html about/index.html cases/index.html service/index.html dealers/index.html guides/index.html ru/index.html ru/products/index.html ru/contact/index.html es/index.html es/products/index.html es/contact/index.html .htaccess robots.txt sitemap.xml api/inquiry.php downloads/CRUSHURA-A-Wear-Parts-36p.pdf downloads/CRUSHURA-A-Mobile.pdf downloads/CRUSHURA-Fit-Check.pdf; do
             test -s "$path"
           done
           test -z "$(find . -type l -print -quit)"
+          key=a45202732719ee3aa56b34a6dced138b
+          printf '%s' "$key" | cmp - "$key.txt"
+          if grep -Fq "$key" sitemap.xml; then exit 1; fi
+          test "$(find . -name '*.html' | wc -l)" -eq 129
+          test "$(find guides -name index.html | wc -l)" -eq 5
           php -l api/inquiry.php
           node --check catalog-data.js
           node --check app.js
@@ -35,8 +40,8 @@ jobs:
           test "$(find systems -name index.html | wc -l)" -eq 6
           test "$(find machines -name index.html | wc -l)" -eq 31
           test "$(find parts -name index.html | wc -l)" -eq 68
-          test "$(find assets/og -name '*.jpg' | wc -l)" -eq 13
-          test "$(grep -c '<loc>' sitemap.xml)" -eq 112
+          test "$(find assets/og -name '*.jpg' | wc -l)" -eq 20
+          test "$(grep -c '<loc>' sitemap.xml)" -eq 127
       - name: Publish
         shell: bash
         run: |

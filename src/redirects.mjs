@@ -21,6 +21,16 @@ export function redirects(origin, csp) {
 DirectoryIndex index.html
 ErrorDocument 404 /404.html
 
+<FilesMatch "\.(?:log|jsonl)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
 <IfModule mod_headers.c>
   Header always set Content-Security-Policy "${csp}; upgrade-insecure-requests"
   Header always set X-Content-Type-Options "nosniff"
@@ -47,8 +57,8 @@ RewriteRule (^|/)\.(?!well-known(?:/|$)) - [F,L,NC]
 RewriteCond %{THE_REQUEST} \s/+index\.html[?\s] [NC]
 RewriteRule ^index\.html$ ${origin}/ [R=301,L,QSD,NC]
 RewriteCond %{THE_REQUEST} \s/+[^?\s]+/index\.html[?\s] [NC]
-RewriteRule ^((?:systems|machines|parts)/[a-z0-9-]+)/index\.html$ ${origin}/$1/ [R=301,L,QSD,NC]
-RewriteRule ^((?:systems|machines|parts)/[a-z0-9-]+)$ ${origin}/$1/ [R=301,L,NC]
+RewriteRule ^((?:systems|machines|parts|guides)/[a-z0-9-]+|about|cases|service|dealers|guides|ru|ru/products|ru/contact|es|es/products|es/contact)/index\.html$ ${origin}/$1/ [R=301,L,QSD,NC]
+RewriteRule ^((?:systems|machines|parts|guides)/[a-z0-9-]+|about|cases|service|dealers|guides|ru|ru/products|ru/contact|es|es/products|es/contact)$ ${origin}/$1/ [R=301,L,NC]
 
 ${rules.join('\n')}
 

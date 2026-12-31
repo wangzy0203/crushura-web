@@ -1,0 +1,40 @@
+<main>
+<div class="intro wrap"><div class="eye">ПРОВЕРКА ПОСАДКИ И ЗАПРОС ЦЕНЫ</div><h1>{{heading}}</h1><p>Укажите модель оборудования, каталожные коды и условия работы в форме ниже. Крупные чертежи (CAD / PDF) или фотографии изношенных деталей с линейкой отправьте на почту или в WhatsApp сразу после заявки.</p></div>
+<div class="wrap contact">
+ <form id="rfq" action="/api/inquiry.php" method="POST" novalidate>
+ <input type="hidden" name="page_url">
+ <input type="hidden" name="page_lang" value="ru">
+ <input type="hidden" name="inferred_product">
+ <input type="hidden" name="form_loaded_at">
+ <input type="text" name="website" maxlength="200" value="" aria-hidden="true" tabindex="-1" autocomplete="off" hidden>
+ <p id="page-context" data-clarity-mask="true" hidden></p>
+ <div class="fields">
+ <label class="field field-name">Ваше имя<input type="text" id="name" name="name" maxlength="100" autocomplete="name"></label>
+ <label class="field">Рабочий email<input type="email" id="email" name="email" maxlength="254" autocomplete="email" aria-describedby="contact-hint feedback"></label>
+ <label class="field">WhatsApp / Телефон<input type="tel" id="whatsapp" name="whatsapp" maxlength="80" autocomplete="tel" aria-describedby="contact-hint feedback"></label>
+ <p id="contact-hint" lang="en">Enter either Email or WhatsApp / Phone (at least one is required).</p>
+ <label class="field field-message">Текст запроса<textarea id="message" name="message" maxlength="4000" rows="4"></textarea></label>
+ </div>
+ <div class="send-row">
+ <button class="btn primary" type="submit" data-busy="…"><span>Отправить запрос Fit-Check</span><svg preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24" class="ico" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19L19 5M6 5h13v13"/></svg></button>
+ <p lang="en">We use your contact details only to respond to your inquiry.</p>
+ </div>
+ <p id="feedback" role="status" tabindex="-1" hidden></p>
+<section class="offline" id="fallback" hidden tabindex="-1" role="alert">
+<p>Онлайн-отправка сейчас недоступна. Ваши данные сохранены ниже — скопируйте текст и отправьте его на email или в WhatsApp.</p>
+<textarea aria-label="Текст запроса" id="details" readonly rows="6"></textarea>
+<div class="actions"><button type="button" id="copy-inquiry" class="link" aria-pressed="false">Скопировать</button>
+<a class="link" href="mailto:sales@crushura.com">Email</a><a href="https://wa.me/8617503996333">WhatsApp</a></div>
+</section></form>
+ <div class="contact-main">
+<section><div class="row"><h2 class="minor">Выбранные детали</h2><button type="button" class="ico-btn" id="add-part" aria-label="Добавить деталь из каталога"><svg preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24" class="ico" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12H21"/></svg></button></div><div id="cart" data-clarity-mask="true" aria-live="polite" data-empty="Детали ещё не добавлены. Выберите позиции в каталоге или введите названия прямо в форме."><p>Детали ещё не добавлены. Выберите позиции в каталоге или введите названия прямо в форме.</p></div></section>
+<section><h2 class="minor">Что ускорит расчёт стоимости</h2><ol><li>Тип и серия оборудования (например, щековая дробилка PE, конусная дробилка, двухвальный смеситель)</li><li>Название детали или код каталога Crushura (01A–38B)</li><li>Чертёж, номер производителя или фото изношенной детали рядом с линейкой</li><li>Необходимое количество и порт / город доставки</li></ol></section>
+<dl>
+<div><dt>База производства:</dt><dd>Синъян, Чжэнчжоу, провинция Хэнань, Китай</dd></div>
+<div><dt>Электронная почта:</dt><dd><a href="mailto:sales@crushura.com">sales@crushura.com</a></dd></div>
+<div><dt><a href="https://wa.me/8617503996333">WhatsApp</a> / Телефон:</dt><dd><a href="tel:+8617503996333">+86 175 0399 6333</a></dd></div>
+<div><dt>Передача чертежей и фото:</dt><dd>Отправляйте файлы CAD, PDF и фото с замерами на email или в WhatsApp с указанием компании для быстрой проверки посадки.</dd></div>
+<div><dt>Контроль размеров и качества:</dt><dd>Посадочные поверхности, межцентровые расстояния и марка сплава согласуются до запуска производства. Перед отгрузкой доступны проверка размеров, видеоприёмка и инспекция SGS / BV.</dd></div>
+</dl></div>
+</div>
+</main>

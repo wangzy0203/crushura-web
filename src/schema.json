@@ -21,11 +21,14 @@
       "email": "sales@crushura.com",
       "telephone": "+86 175 0399 6333",
       "availableLanguage": [
-        "English"
+        "English",
+        "Russian",
+        "Spanish"
       ]
     },
     "knowsAbout": [
-      "Crusher Wear Parts",
+      "Crusher Wear Parts for Modular & Mobile Crushing Stations",
+      "C&D Concrete Recycling Wear Parts and Blow Bars",
       "PE Jaw Crusher Jaw Plates and Side Guards",
       "Cone Crusher Mantles and Bowl Liners",
       "Impact Crusher Blow Bars and Liners",
@@ -42,6 +45,11 @@
     "@id": "https://crushura.com/#website",
     "name": "CRUSHURA",
     "url": "https://crushura.com/",
+    "inLanguage": [
+      "en",
+      "ru",
+      "es"
+    ],
     "publisher": {
       "@id": "https://crushura.com/#organization"
     }
@@ -54,6 +62,37 @@
     "mainEntity": {
       "@id": "https://crushura.com/#organization"
     }
+  },
+  "AboutPage": {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About Crushura: Wear Parts Supply, Machining & Pre-Shipment QC",
+    "url": "https://crushura.com/about/",
+    "mainEntity": {
+      "@id": "https://crushura.com/#organization"
+    }
+  },
+  "Service_support": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Wear-Parts Fit-Check, Fast-Swap Kit Consolidation & Export Packing",
+    "url": "https://crushura.com/service/",
+    "serviceType": "Industrial wear-part dimensional verification, spare-parts kit consolidation, remote clearance guidance, and export crating",
+    "provider": {
+      "@id": "https://crushura.com/#organization"
+    },
+    "areaServed": "Worldwide"
+  },
+  "Service_dealers": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Regional Wear-Parts Distributor & Stockist Supply Program",
+    "url": "https://crushura.com/dealers/",
+    "serviceType": "Consolidated multi-system wear-parts wholesale and mixed-container replenishment for regional stockists and quarry service depots",
+    "provider": {
+      "@id": "https://crushura.com/#organization"
+    },
+    "areaServed": "Worldwide"
   },
   "FAQPage_home_and_contact": {
     "@context": "https://schema.org",
@@ -127,6 +166,170 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "No. Crushura focuses on high-frequency replaceable wear parts such as liners, jaw plates, mantles, blow bars, screens, mixer blades, pump wet-end parts, filter cloths, and conveyor consumables, excluding general electrical hardware and major overhaul assemblies like eccentric shafts or exciters."
+        }
+      }
+    ]
+  },
+  "FAQPage_service": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can Crushura match wear parts if my machine nameplate or CAD drawing is missing?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Use our 1-page fillable Fit-Check Form (CRUSHURA-Fit-Check.pdf) and send overall length, width, least-worn thickness, bolt hole count and spacing, plus straight-on front and back photos beside a ruler via email or WhatsApp."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I mix parts for crushing, screening, conveying, and concrete mixing in one shipment?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. All 6 wear-part systems and 68 representative parts can be consolidated into a single LCL crate batch or 20GP/40HQ container load with itemized part codes on the packing list."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What inspection options are available before shipment?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Three-stage incoming, in-process, and pre-shipment dimensional checks are standard. Buyers may also request live video verification or appoint SGS or BV for on-site inspection prior to container loading."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do you handle warranty on high-wear parts?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Crushura confirms material specification, workmanship, and mounting dimensions against your approved drawing or sample per order. Because wear rate varies directly with rock abrasiveness, moisture, and operating setup, consumable service life is evaluated per operating condition rather than covered under a fixed non-wear machinery warranty."
+        }
+      }
+    ]
+  },
+  "FAQPage_dealers": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Who is the Crushura dealer program designed for?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Independent aggregate and mining spare-parts distributors, mobile crushing rental and service yards, concrete plant maintenance companies, and regional industrial equipment traders."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need to commit to a full container of one part code?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Dealers routinely mix multiple equipment categories and part codes within a single LCL crated order or 20GP/40HQ container to match local demand."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can Crushura supply neutral crate markings or dealer part numbers?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Export crate stenciling, itemized packing lists, and buyer reference numbers can be coordinated per order so warehouse receiving stays organized."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I request dealer pricing and stockist terms?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Submit your company profile, target region, main customer industries, and initial part list through the Fit-Check & Quote page or email sales@crushura.com directly."
+        }
+      }
+    ]
+  },
+  "FAQPage_guide_cd": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why do high-chrome blow bars fail early in reinforced concrete recycling?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "High-chrome iron offers strong abrasion resistance against fine concrete sand, but has lower impact toughness than martensitic alloy steel. Direct strikes against thick embedded rebar or steel anchor plates can crack or snap brittle bars."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which conveyor parts fail fastest under a C&D recycling crusher?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The main discharge belt (15B), impact bars (19B) under the drop zone, skirt rubber (19A), and primary belt cleaner blade (18) experience the highest tear and abrasion rates from sharp steel ends and damp concrete dust."
+        }
+      }
+    ]
+  },
+  "FAQPage_guide_mn": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is Mn22 always better than Mn18 for jaw plates and cone liners?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Mn22 works best in steady, abrasive high-load chambers such as granite or quartzite cone crushing. In soft limestone or demolition concrete with frequent tramp metal, Mn13 or Mn18Cr2 often delivers safer impact tolerance and lower cost per ton."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Crushura verify manganese alloy specs before production?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Exact alloy grade, heat-treatment spec, dimensional fitment, and required inspection records are confirmed in writing per order against your approved drawing and operating duty before production starts."
+        }
+      }
+    ]
+  },
+  "FAQPage_guide_modular": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why do vibrating screen meshes break faster after relocating a modular screen?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Uneven skid leveling introduces frame twist, and worn or missing capping rubber (12) lets wire mesh hammer directly against bare steel deck bars. Level the skid frame and inspect crowning rubbers every time the screen moves."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can Crushura pack a multi-station spare kit into one consolidated shipment?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Feeding, crushing, screening, and conveyor wear parts can be packed together with station-by-station crate labels for direct site-container storage."
+        }
+      }
+    ]
+  },
+  "FAQPage_guide_cost": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why does combining steel castings with rubber and polyurethane parts lower freight cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Heavy manganese and high-chrome liners reach container payload limits well before filling interior space. Adding lightweight screen panels, belt cleaners, skirt rubber, and dust filter cartridges uses empty cubic volume in the same container."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When should a plant reorder Tier B crusher liners?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Reorder once the active set reaches roughly 50% remaining wear life (or when a jaw plate is flipped for its second wear cycle) so production, inspection, and ocean transit finish well ahead of the next scheduled shutdown."
         }
       }
     ]

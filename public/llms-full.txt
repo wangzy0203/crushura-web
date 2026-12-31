@@ -182,3 +182,28 @@
 - **38A · Filter cartridges** (https://crushura.com/parts/filter-cartridges-38a/): Material family: Confirmed per order against drawing & duty | Fit-check items: Filter model · End fitting
 - **38B · Filter bag** (https://crushura.com/parts/filter-bag-38b/): Material family: Confirmed per order against drawing & duty | Fit-check items: Bag dimensions · Cuff type
 
+## 6. Trust, Field Duty, Service & Distributor Pages
+
+- **About Crushura** (https://crushura.com/about/): Independent wear-parts brand positioning across compact/modular crushing-screening stations, C&D concrete recycling, aggregate quarries, mineral processing, and concrete batching; in-house structural fabrication, CNC machining, and three-stage dimensional inspection paired with qualified alloy casting and elastomer supply partners; Zhengzhou manufacturing base heritage since 1973 (3 sites, 100,000 m², 400+ staff).
+- **Field Duty Scenarios & Wear-Part Kits** (https://crushura.com/cases/): Four engineering reference configurations—C&D Concrete Recycling & Demolition Lines, Mobile & Skid-Mounted Highway Crushing Stations, Hard-Rock Quarry & Manufactured Sand Plants, and Concrete Batching & Precast Mixing Plants—mapped directly to Crushura catalog codes.
+- **Fit-Check Support, Fast-Swap Kits & Export Packing** (https://crushura.com/service/): Four-step technical verification, consolidated station-by-station spare-parts kits, remote clearance checklists, ISPM-15 plywood crating / reinforced steel frames, CI/PL/BL/CO export paperwork, live video or SGS/BV third-party inspection, and order-based wear-part conformity terms.
+- **Regional Distributor & Wear-Parts Stockist Program** (https://crushura.com/dealers/): Multi-system consolidated wholesale supply, mixed-container 20GP/40HQ replenishment, standardized catalog codes (`01A`–`38B`), and regional starter SKU matrix.
+
+## 7. Technical Engineering Guides
+
+- **Technical Guides Hub** (https://crushura.com/guides/)
+- **Guide 01 · C&D Concrete Recycling: Crushing Setup & Rebar Separation** (https://crushura.com/guides/cd-concrete-recycling-crushing-rebar-separation/): Jaw vs. impact crusher selection on reinforced concrete, pre-shearing rebar lengths, discharge clearance and impact beds (`19B`), overband magnetic separation with non-magnetic chute zones, and martensitic vs. high-chrome blow bar trade-offs (`05A`).
+- **Guide 02 · Mn13 vs. Mn18 vs. Mn22: Selecting High-Manganese Steel for Jaw & Cone Liners** (https://crushura.com/guides/mn13-mn18-mn22-high-manganese-jaw-cone-liner-selection/): Austenitic work-hardening mechanism, rock-hardness trade-offs across Mn13 / Mn18Cr2 / Mn22Cr2, jaw tooth profile matching (`03A`), cone cavity pairing (`04A`/`04B`), and choke-feeding discipline.
+- **Guide 03 · Modular & Skid-Mounted Crushing Stations: Fast Relocation & Wear-Part Kits** (https://crushura.com/guides/modular-skid-crushing-station-relocation-wear-kits/): Compacted pad and steel spreader-plate setup without poured foundations, frame-twist checks on screen decks (`09`, `10`, `12`), and station-by-station container spare kits.
+- **Guide 04 · Estimating Wear-Parts Cost per Ton & Planning an Annual Spare-Parts Kit** (https://crushura.com/guides/wear-parts-cost-per-ton-annual-spare-kit-planning/): Cost-per-ton worksheet formula incorporating downtime production loss, four rock and operating consumption drivers, and 3-tier annual sea-freight kit planning (combining heavy steel castings with lightweight rubber/PU consumables).
+
+## 8. Multilingual Core Entry Pages (RU & ES)
+
+- **Russian (RU · `hreflang="ru"`)**:
+  - Home: https://crushura.com/ru/
+  - Catalog & Modular Kits: https://crushura.com/ru/products/
+  - Fit-Check Inquiry & Quote: https://crushura.com/ru/contact/
+- **Spanish (ES · `hreflang="es"`)**:
+  - Home: https://crushura.com/es/
+  - Catalog & Modular Kits: https://crushura.com/es/products/
+  - Fit-Check Inquiry & Quote: https://crushura.com/es/contact/

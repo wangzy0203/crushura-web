@@ -88,19 +88,30 @@ const fromPage=['model','part','code'].map(key=>
 ).filter(Boolean);
 let cart=loadCart();
 function syncButtons(){
- for(const n of all('.req span')) n.textContent="Request Quote"+(cart.length?' ('+cart.length+')':'');
+ for(const n of all('.req span')){const base=n.dataset.label||'Request Quote';n.textContent=base+(cart.length?' ('+cart.length+')':'');}
  for(const b of all('[data-add]')){
  const chosen=cart.includes(b.dataset.add);
- b.setAttribute('aria-pressed',String(chosen)); b.textContent=chosen?"Added ✓":b.dataset.label;
+ b.setAttribute('aria-pressed',String(chosen)); b.textContent=chosen?(b.dataset.added||"Added ✓"):b.dataset.label;
  }
 }
 function renderCart(){
  syncButtons();
  if(!$('#cart'))return;
  const items=cart.map(partBy);
- $('#cart').innerHTML=items.length?join(items,p=>`<div class="cart-row">${go(partURL(p.code),cutout(p,'')+'<span>'+coded(p)+'</span>')}${action(icon('close'),`data-remove="${p.code}" aria-label="× ${p.code} ${p.name}"`,'ico-btn')}</div>`):'<p>'+"No parts added yet. Browse the catalog or enter part names directly in the form."+'</p>';
+ const emptyMsg=$('#cart').dataset.empty||"No parts added yet. Browse the catalog or enter part names directly in the form.";
+ $('#cart').innerHTML=items.length?join(items,p=>`<div class="cart-row">${go(partURL(p.code),cutout(p,'')+'<span>'+coded(p)+'</span>')}${action(icon('close'),`data-remove="${p.code}" aria-label="× ${p.code} ${p.name}"`,'ico-btn')}</div>`):'<p>'+emptyMsg+'</p>';
  const context=$('#page-context');
- context.textContent=fromPage.join(' · ');
+ // Read-only context, never a fifth editable or submitted field.
+ if(fromPage.length && params.get('model')?.trim()){
+  const model=document.createElement('textarea');
+  model.id='model';
+  model.readOnly=true;
+  model.rows=2;
+  model.setAttribute('data-clarity-mask','true');
+  model.setAttribute('aria-label',$('#cart').closest('section').querySelector('h2').textContent);
+  model.value=fromPage.join(' · ');
+  context.replaceChildren(model);
+ }else context.textContent=fromPage.join(' · ');
  context.hidden=!fromPage.length;
  const selected=items.map(p=>p.code+' '+p.name+' ('+machineBy(p.pos).name+')');
  $('#rfq').elements.inferred_product.value=[...new Set([...fromPage,...selected])].join(' · ').slice(0,5000);
@@ -208,9 +219,21 @@ if(page==='contact'){
  addEventListener('pageshow',e=>{if(e.persisted){sent=false;submit.disabled=false}});
  const invalid='Please enter a valid Email or a WhatsApp / Phone number so we can reply.';
  const failed='We could not submit the form right now. Please email sales@crushura.com or message us on WhatsApp at +86 175 0399 6333.';
+ function summary(){
+  const fields=all('.field',rfq).map(label=>{
+   const value=$('input,textarea',label).value.trim();
+   return value?label.firstChild.textContent+': '+value:'';
+  });
+  return [...fields,rfq.elements.inferred_product.value].filter(Boolean).join('\n');
+ }
  function show(message,direct=false){
+  const details=$('#details');
+  if(direct&&details){
+   details.value=summary();
+   if(message===failed)message='';
+  }
   feedback.textContent=message;
-  feedback.hidden=false;
+  feedback.hidden=!message;
   fallback.hidden=!direct;
   (direct?fallback:feedback).scrollIntoView({block:'nearest'});
  }
@@ -221,10 +244,7 @@ if(page==='contact'){
   feedback.hidden=fallback.hidden=true;
  });
  copy.onclick=async()=>{
-  const text=all('.field',rfq).map(label=>{
-   const value=$('input,textarea',label).value.trim();
-   return value?label.firstChild.textContent+': '+value:'';
-  }).filter(Boolean).join('\n');
+  const text=summary();
   try{await navigator.clipboard.writeText(text);copy.setAttribute('aria-pressed','true')}
   catch{copy.setAttribute('aria-pressed','false')}
  };
@@ -275,6 +295,10 @@ if(page==='contact'){
    }
    sent=true;
    show(result.message);
+   if(rfq.elements.page_lang.value!=='en'){
+    if(production)try{window.gtag?.('event','generate_lead',lead)}catch{}
+    return;
+   }
    // Keep the success path independent of tag availability and callback timing.
    let redirected=false;
    const finish=()=>{

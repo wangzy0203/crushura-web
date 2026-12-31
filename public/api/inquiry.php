@@ -12,6 +12,14 @@ const MESSAGES = [
     'rate_limit_error' => 'Too many submissions from this connection. Please wait a few minutes or contact sales@crushura.com or WhatsApp +86 175 0399 6333.',
     'fallback_error' => 'We could not submit the form right now. Please email sales@crushura.com or message us on WhatsApp at +86 175 0399 6333.',
 ];
+const LOCALIZED = [
+    'ru' => [
+        'ok' => 'Ваш запрос принят. Инженерный отдел проверит список оборудования и деталей и ответит на указанный email.',
+    ],
+    'es' => [
+        'ok' => 'Su solicitud de verificación ha sido recibida. Nuestro equipo revisará la lista de equipos y piezas y responderá por correo electrónico.',
+    ],
+];
 const LIMITS = [
     'name' => 100, 'email' => 254, 'whatsapp' => 80, 'message' => 4000,
     'inferred_product' => 5000, 'page_url' => 2048, 'page_lang' => 10,
@@ -24,10 +32,14 @@ header('X-Content-Type-Options: nosniff');
 header('X-Robots-Tag: noindex');
 header("Content-Security-Policy: default-src 'none'; style-src 'self'; base-uri 'none'; frame-ancestors 'none'");
 
-function respond(int $status, string $key = 'fallback_error', array $extra = []): void
+function respond(int $status, string $key = 'fallback_error', array $extra = [], array $values = []): void
 {
     $ok = $status === 200;
     $message = MESSAGES[$key];
+    $lang = $values['page_lang'] ?? 'en';
+    if (isset(LOCALIZED[$lang]) && $ok && !empty($values['email'])) {
+        $message = LOCALIZED[$lang]['ok'];
+    }
     $accept = strtolower($_SERVER['HTTP_ACCEPT'] ?? '');
     if ($status !== 405 && strpos($accept, 'text/html') !== false && strpos($accept, 'application/json') === false) {
         if ($ok) {
@@ -54,16 +66,23 @@ function storage(): string
 {
     $root = dirname(__DIR__);
     $deny = "<IfModule mod_authz_core.c>\nRequire all denied\n</IfModule>\n"
-          . "<IfModule !mod_authz_core.c>\nDeny from all\n</IfModule>\n";
+          . "<IfModule !mod_authz_core.c>\nOrder allow,deny\nDeny from all\n</IfModule>\n";
     foreach ([dirname($root), $root] as $base) {
         $dir = $base . '/.crushura-inquiries';
         if (@is_link($dir) || (!@is_dir($dir) && !@mkdir($dir, 0700) && !@is_dir($dir)) || !@is_writable($dir)) {
             continue;
         }
         // Never write private data to the fallback directory before protecting it.
-        if ($base === $root && @file_get_contents($dir . '/.htaccess') !== $deny &&
-            @file_put_contents($dir . '/.htaccess', $deny, LOCK_EX) !== strlen($deny)) {
-            continue;
+        if ($base === $root) {
+            $rules = $dir . '/.htaccess';
+            if (@is_link($rules)) {
+                continue;
+            }
+            if (@file_get_contents($rules) !== $deny &&
+                (@file_put_contents($rules, $deny, LOCK_EX) !== strlen($deny) ||
+                 @file_get_contents($rules) !== $deny)) {
+                continue;
+            }
         }
         return $dir;
     }
@@ -74,7 +93,7 @@ function record(string $path, array $entry): void
 {
     $line = json_encode($entry, JSON_THROW_ON_ERROR | JSON_INVALID_UTF8_SUBSTITUTE |
         JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . "\n";
-    if (@file_put_contents($path, $line, FILE_APPEND | LOCK_EX) !== strlen($line)) {
+    if (@is_link($path) || @file_put_contents($path, $line, FILE_APPEND | LOCK_EX) !== strlen($line)) {
         throw new \RuntimeException('Log write failed');
     }
 }
@@ -135,14 +154,16 @@ function fields(array $data): array
         respond(422, 'validation_error');
     }
     // Only the originating page belongs here, never its query string, fragment or credentials.
+    $lang = in_array($values['page_lang'], ['en', 'ru', 'es'], true) ? $values['page_lang'] : 'en';
     $url = parse_url($values['page_url']);
     $path = $url['path'] ?? '';
     $values['page_url'] = 'https://crushura.com' . (
         ($url['scheme'] ?? '') === 'https' &&
         in_array($url['host'] ?? '', ['crushura.com', 'www.crushura.com'], true) &&
-        in_array($path, ['/', '/contact.html'], true) ? $path : '/contact.html'
+        in_array($path, ['/', '/contact.html', '/ru/contact/', '/es/contact/'], true)
+            ? $path : ($lang === 'en' ? '/contact.html' : '/' . $lang . '/contact/')
     );
-    $values['page_lang'] = 'en';
+    $values['page_lang'] = $lang;
     $values['message'] = preg_replace('/\r\n?|\n/', "\r\n", $values['message']);
     return $values;
 }
@@ -238,6 +259,7 @@ if (!$honeypot) {
     $values = fields($data);
 }
 try {
+    umask(0077);
     $dir = storage();
     $id = bin2hex(random_bytes(12));
     $utc = gmdate('Y-m-d\TH:i:s\Z', intdiv($now, 1000));
@@ -263,7 +285,7 @@ try {
     record($log, $meta + ['data' => $values, 'mail_accepted' => null]);
     $accepted = notify($values, $id, $utc);
     record($log, ['inquiry_id' => $id, 'mail_accepted' => $accepted]);
-    respond($accepted ? 200 : 503, $accepted ? 'success_message' : 'fallback_error');
+    respond($accepted ? 200 : 503, $accepted ? 'success_message' : 'fallback_error', [], $values);
 } catch (\Throwable $error) {
     respond(503);
 }

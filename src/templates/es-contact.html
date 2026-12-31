@@ -1,0 +1,40 @@
+<main>
+<div class="intro wrap"><div class="eye">VERIFICACIÓN FIT-CHECK Y COTIZACIÓN</div><h1>{{heading}}</h1><p>Indique el modelo de su equipo, los códigos del catálogo y las condiciones de operación. Para planos CAD, archivos PDF o fotografías de piezas desgastadas con regla, envíelos directamente por correo electrónico o WhatsApp tras enviar el formulario.</p></div>
+<div class="wrap contact">
+ <form id="rfq" action="/api/inquiry.php" method="POST" novalidate>
+ <input type="hidden" name="page_url">
+ <input type="hidden" name="page_lang" value="es">
+ <input type="hidden" name="inferred_product">
+ <input type="hidden" name="form_loaded_at">
+ <input type="text" name="website" maxlength="200" value="" aria-hidden="true" tabindex="-1" autocomplete="off" hidden>
+ <p id="page-context" data-clarity-mask="true" hidden></p>
+ <div class="fields">
+ <label class="field field-name">Su nombre<input type="text" id="name" name="name" maxlength="100" autocomplete="name"></label>
+ <label class="field">Correo corporativo<input type="email" id="email" name="email" maxlength="254" autocomplete="email" aria-describedby="contact-hint feedback"></label>
+ <label class="field">WhatsApp / Teléfono<input type="tel" id="whatsapp" name="whatsapp" maxlength="80" autocomplete="tel" aria-describedby="contact-hint feedback"></label>
+ <p id="contact-hint" lang="en">Enter either Email or WhatsApp / Phone (at least one is required).</p>
+ <label class="field field-message">Resumen de solicitud<textarea id="message" name="message" maxlength="4000" rows="4"></textarea></label>
+ </div>
+ <div class="send-row">
+ <button class="btn primary" type="submit" data-busy="…"><span>Enviar Solicitud Fit-Check</span><svg preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24" class="ico" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19L19 5M6 5h13v13"/></svg></button>
+ <p lang="en">We use your contact details only to respond to your inquiry.</p>
+ </div>
+ <p id="feedback" role="status" tabindex="-1" hidden></p>
+<section class="offline" id="fallback" hidden tabindex="-1" role="alert">
+<p>No fue posible enviar en línea en este momento. Sus datos están guardados abajo: cópielos y envíelos por correo electrónico o WhatsApp.</p>
+<textarea aria-label="Resumen de solicitud" id="details" readonly rows="6"></textarea>
+<div class="actions"><button type="button" id="copy-inquiry" class="link" aria-pressed="false">Copiar</button>
+<a class="link" href="mailto:sales@crushura.com">Email</a><a href="https://wa.me/8617503996333">WhatsApp</a></div>
+</section></form>
+ <div class="contact-main">
+<section><div class="row"><h2 class="minor">Piezas seleccionadas</h2><button type="button" class="ico-btn" id="add-part" aria-label="Agregar pieza del catálogo"><svg preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24" class="ico" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12H21"/></svg></button></div><div id="cart" data-clarity-mask="true" aria-live="polite" data-empty="Aún no se han agregado piezas. Seleccione códigos en el catálogo o escríbalos directamente en el formulario."><p>Aún no se han agregado piezas. Seleccione códigos en el catálogo o escríbalos directamente en el formulario.</p></div></section>
+<section><h2 class="minor">Qué agiliza su cotización</h2><ol><li>Tipo y serie del equipo (ej., trituradora de mandíbula PE, cono hidráulico, mezcladora de doble eje)</li><li>Nombre de la pieza o código del catálogo Crushura (01A–38B)</li><li>Plano técnico, número de referencia o fotos frontales y posteriores junto a una regla</li><li>Cantidad requerida y puerto de destino</li></ol></section>
+<dl>
+<div><dt>Ubicación de la base:</dt><dd>Xingyang, Zhengzhou, Henan, China</dd></div>
+<div><dt>Correo electrónico:</dt><dd><a href="mailto:sales@crushura.com">sales@crushura.com</a></dd></div>
+<div><dt><a href="https://wa.me/8617503996333">WhatsApp</a> / Teléfono:</dt><dd><a href="tel:+8617503996333">+86 175 0399 6333</a></dd></div>
+<div><dt>Envío de planos y fotos:</dt><dd>Envíe planos CAD, PDF o fotos con regla directamente a nuestro correo o WhatsApp indicando el nombre de su empresa.</dd></div>
+<div><dt>Verificación dimensional y calidad:</dt><dd>Confirmamos dimensiones, perforaciones y grado de aleación contra su plano o muestra antes de producir. Inspección previa al embarque y auditoría SGS / BV disponibles por pedido.</dd></div>
+</dl></div>
+</div>
+</main>
