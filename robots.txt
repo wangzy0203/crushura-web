@@ -11,6 +11,10 @@ User-agent: Bingbot
 Allow: /
 Disallow: /api/
 
+User-agent: Yandex
+Allow: /
+Disallow: /api/
+
 User-agent: GPTBot
 Allow: /
 Disallow: /api/

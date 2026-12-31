@@ -2,6 +2,16 @@ Options -Indexes -MultiViews
 DirectoryIndex index.html
 ErrorDocument 404 /404.html
 
+<FilesMatch "\.(?:log|jsonl)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
 <IfModule mod_headers.c>
   Header always set Content-Security-Policy "default-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.clarity.ms; img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com https://www.clarity.ms https://*.clarity.ms https://c.bing.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.clarity.ms https://*.clarity.ms; object-src 'none'; form-action 'self'; base-uri 'none'; upgrade-insecure-requests"
   Header always set X-Content-Type-Options "nosniff"
@@ -28,8 +38,8 @@ RewriteRule (^|/)\.(?!well-known(?:/|$)) - [F,L,NC]
 RewriteCond %{THE_REQUEST} \s/+index\.html[?\s] [NC]
 RewriteRule ^index\.html$ https://crushura.com/ [R=301,L,QSD,NC]
 RewriteCond %{THE_REQUEST} \s/+[^?\s]+/index\.html[?\s] [NC]
-RewriteRule ^((?:systems|machines|parts)/[a-z0-9-]+)/index\.html$ https://crushura.com/$1/ [R=301,L,QSD,NC]
-RewriteRule ^((?:systems|machines|parts)/[a-z0-9-]+)$ https://crushura.com/$1/ [R=301,L,NC]
+RewriteRule ^((?:systems|machines|parts|guides)/[a-z0-9-]+|about|cases|service|dealers|guides|ru|ru/products|ru/contact|es|es/products|es/contact)/index\.html$ https://crushura.com/$1/ [R=301,L,QSD,NC]
+RewriteRule ^((?:systems|machines|parts|guides)/[a-z0-9-]+|about|cases|service|dealers|guides|ru|ru/products|ru/contact|es|es/products|es/contact)$ https://crushura.com/$1/ [R=301,L,NC]
 
 RewriteCond %{QUERY_STRING} (^|&)cat=(?:0|01)(&|$) [NC]
 RewriteRule ^machine\.html$ https://crushura.com/systems/feeding-crushing/ [R=301,L,NC,QSD]
@@ -402,9 +412,7 @@ RewriteRule ^news/wear-parts-replacement-schedule-three-shift-line(?:/index\.htm
 RewriteRule ^sand-making-machinery/composite-sand-making-machine(?:/index\.html|/)?$ https://crushura.com/machines/composite-sand-making-machine/ [R=301,L,NC,QSD]
 RewriteRule ^sand-making-machinery/vertical-shaft-impact-crusher(?:/index\.html|/)?$ https://crushura.com/machines/vertical-shaft-impact-crusher/ [R=301,L,NC,QSD]
 RewriteRule ^screening-machinery/vibrating-screen-feeder(?:/index\.html|/)?$ https://crushura.com/machines/vibrating-screen/ [R=301,L,NC,QSD]
-RewriteRule ^about(?:/index\.html|/)?$ https://crushura.com/factory.html [R=301,L,NC,QSD]
 RewriteRule ^applications(?:/index\.html|/)?$ https://crushura.com/applications.html [R=301,L,NC,QSD]
-RewriteRule ^cases(?:/index\.html|/)?$ https://crushura.com/applications.html [R=301,L,NC,QSD]
 RewriteRule ^contact(?:/index\.html|/)?$ https://crushura.com/contact.html [R=301,L,NC,QSD]
 RewriteRule ^conveying-machinery(?:/index\.html|/)?$ https://crushura.com/systems/belt-conveying/ [R=301,L,NC,QSD]
 RewriteRule ^crusher-parts(?:/index\.html|/)?$ https://crushura.com/systems/feeding-crushing/ [R=301,L,NC,QSD]
@@ -429,8 +437,8 @@ RewriteRule ^conveying-machinery/.*$ https://crushura.com/systems/belt-conveying
 RewriteRule ^grinding-machinery/.*$ https://crushura.com/systems/grinding-mineral-processing/ [R=301,L,NC,QSD]
 RewriteRule ^mixing-machinery/.*$ https://crushura.com/systems/concrete-batching-plant/ [R=301,L,NC,QSD]
 RewriteRule ^news/.*$ https://crushura.com/materials.html [R=301,L,NC,QSD]
-RewriteRule ^cases/.*$ https://crushura.com/applications.html [R=301,L,NC,QSD]
-RewriteRule ^about/.*$ https://crushura.com/factory.html [R=301,L,NC,QSD]
+RewriteRule ^cases/(?!index\.html$).+$ https://crushura.com/applications.html [R=301,L,NC,QSD]
+RewriteRule ^about/(?!index\.html$).+$ https://crushura.com/factory.html [R=301,L,NC,QSD]
 RewriteRule ^products/.*$ https://crushura.com/products.html [R=301,L,NC,QSD]
 RewriteRule ^support/.*$ https://crushura.com/contact.html [R=301,L,NC,QSD]
 RewriteRule ^contact/.*$ https://crushura.com/contact.html [R=301,L,NC,QSD]

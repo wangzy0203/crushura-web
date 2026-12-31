@@ -1,10 +1,12 @@
-# CRUSHURA — Heavy Industrial Wear Parts
+# CRUSHURA — Fast-Swap Industrial Wear Parts
 
-> CRUSHURA (https://crushura.com/) supplies replaceable wear parts across three industrial plant types—Aggregate Crushing & Screening, Mineral Processing, and Concrete Batching Plants—plus shared belt conveying transfer stations. Focused on high-frequency replaceable wear parts confirmed by drawing, OEM part number, or worn-part measurements.
+> CRUSHURA (https://crushura.com/) supplies high-frequency replaceable wear parts and coordinated spare-parts kits for compact and modular crushing-screening stations, C&D concrete recycling units, aggregate quarries, mineral processing plants, concrete batching plants, and shared belt conveying transfer points. Focused exclusively on replaceable wear parts confirmed by drawing, OEM reference number, or worn-part measurements.
 
 ## Official Contact & Fit-Check Desk
 
 - Website: https://crushura.com/
+- Russian Entry: https://crushura.com/ru/
+- Spanish Entry: https://crushura.com/es/
 - Email: sales@crushura.com
 - WhatsApp / Phone: +86 175 0399 6333 (https://wa.me/8617503996333)
 - Manufacturing Base Location: Xingyang, Zhengzhou, Henan, China
@@ -13,17 +15,38 @@
 - 36-Page Mobile Catalog (Lightweight PDF, 4.5 MB): https://crushura.com/downloads/CRUSHURA-A-Mobile.pdf
 - 1-Page Fillable Fit-Check Form (PDF, 0.9 MB): https://crushura.com/downloads/CRUSHURA-Fit-Check.pdf
 - Full Technical Catalog Reference: https://crushura.com/llms-full.txt
-- XML Sitemap: https://crushura.com/sitemap.xml
+- XML Sitemap (127 canonical URLs, EN/RU/ES hreflang): https://crushura.com/sitemap.xml
 
 ## Core Site Pages
 
-- [Home](https://crushura.com/): Overview of replaceable wear parts across crushing, mineral processing, concrete mixing, and belt conveying.
+- [Home](https://crushura.com/): Overview of replaceable wear parts across crushing, screening, recycling, mineral processing, concrete mixing, and belt conveying.
 - [All 68 Representative Wear Parts](https://crushura.com/products.html): Filterable catalog of 68 representative parts across 6 categories, 38 groups, and 31 equipment stations.
 - [Plant Applications](https://crushura.com/applications.html): Station-by-station wear-part mapping for Aggregate Crushing & Screening, Mineral Processing, and Concrete Batching Plants.
+- [Field Duty Scenarios & Wear-Part Kits](https://crushura.com/cases/): Reference spare-parts kit pairings for C&D concrete recycling, mobile highway crushing stations, hard-rock quarries, and concrete batching plants.
 - [Materials & Wear Selection](https://crushura.com/materials.html): Operating-condition selection across 5 material families (High-Manganese Steel, High-Chrome Iron & Alloy Steel, Wear-Resistant Steel Plate & Ceramic, Polyurethane & Elastomer, Heavy-Duty Rubber Belting & Media).
-- [Manufacturing Base & QC](https://crushura.com/factory.html): Heavy machinery manufacturing base with heritage since 1973 across 3 sites (100,000 m² / 150 mu) and 400+ staff, three-stage inspection, export crating, and on-request video or SGS/BV third-party inspection.
+- [About Crushura](https://crushura.com/about/): Brand scope, Zhengzhou manufacturing base background (heritage since 1973, 3 sites, 100,000 m², 400+ staff), in-house fabrication/CNC + qualified alloy partners, and management system scope.
+- [Manufacturing Base & QC](https://crushura.com/factory.html): Facility views, three-stage inspection, export crating, and on-request video or SGS/BV third-party inspection.
+- [Fit-Check Support, Spare Kits & Export Service](https://crushura.com/service/): Drawing-free fitment checks, fast-swap kit consolidation, remote clearance checklists, export crating, and order-based wear-part conformity terms.
+- [Regional Distributor & Stockist Program](https://crushura.com/dealers/): Consolidated multi-system supply, mixed-container loading, and starter SKU matrix for regional wear-parts stockists.
 - [Catalog & Fit-Check Downloads](https://crushura.com/catalog.html): Offline PDF catalogs and four-step guide to measuring a worn part without a drawing.
 - [Fit-Check & Quotation](https://crushura.com/contact.html): Submit equipment series, part codes, drawings, or worn-part photos with a ruler for dimensional verification.
+
+## Technical Engineering Guides (/guides/)
+
+- [Technical Guides Hub](https://crushura.com/guides/): Engineering guides covering rebar control, high-manganese alloy selection, modular station relocation kits, and wear cost per ton.
+- [C&D Concrete Recycling: Crushing Setup & Rebar Separation](https://crushura.com/guides/cd-concrete-recycling-crushing-rebar-separation/): Jaw vs. impact crusher trade-offs on reinforced demolition concrete, overband magnet setup, discharge belt protection, and blow bar selection.
+- [Mn13 vs. Mn18 vs. Mn22 High-Manganese Steel for Jaw & Cone Liners](https://crushura.com/guides/mn13-mn18-mn22-high-manganese-jaw-cone-liner-selection/): Work-hardening physics, grade comparison by rock abrasiveness, jaw tooth profiles, and cone chamber matching.
+- [Modular & Skid-Mounted Crushing Stations: Fast Relocation & Wear-Part Kits](https://crushura.com/guides/modular-skid-crushing-station-relocation-wear-kits/): Ground prep without heavy foundations, frame-twist checks on screens, and container-stored site wear kits.
+- [Estimating Wear-Parts Cost per Ton & Planning an Annual Spare-Parts Kit](https://crushura.com/guides/wear-parts-cost-per-ton-annual-spare-kit-planning/): Cost-per-ton formula incorporating downtime loss, four rock and operating drivers, and 3-tier annual sea-freight kit planning.
+
+## Multilingual Core Entry Pages (RU & ES)
+
+- [Russian Home (RU)](https://crushura.com/ru/): Изнашиваемые запчасти Crushura для модульных и мобильных ДСК, переработки бетона, ГОК и БСУ.
+- [Russian Catalog & Kits (RU)](https://crushura.com/ru/products/): Обзор 6 систем, быстросменных комплектов и ходовых позиций с переходом к карточкам деталей.
+- [Russian Fit-Check Contact (RU)](https://crushura.com/ru/contact/): Форма запроса подбора и расчёта FOB/CIF на русском языке.
+- [Spanish Home (ES)](https://crushura.com/es/): Repuestos de desgaste Crushura para plantas modulares de trituración, reciclaje de hormigón, minería y dosificadoras.
+- [Spanish Catalog & Kits (ES)](https://crushura.com/es/products/): Resumen de 6 sistemas, kits de recambio rápido y piezas clave con acceso a fichas técnicas.
+- [Spanish Fit-Check Contact (ES)](https://crushura.com/es/contact/): Formulario en español para verificación dimensional y cotización FOB/CIF.
 
 ## Six Wear-Part Systems (31 Stations · 68 Representative Parts)
 
@@ -71,7 +94,7 @@
 ## Manufacturing, Material & Certification Boundaries
 
 - Scope Focus: High-frequency replaceable wear parts only. Excludes general electrical switches/hardware and major overhaul assemblies such as eccentric shafts or complete exciters.
-- Material & Dimensional Confirmation: Exact alloy grade, hardness target, heat-treatment spec, and mounting interfaces are confirmed per order against customer drawings, OEM part numbers, or worn-part photos with a ruler. Pre-shipment dimensional checks and real-time video or third-party SGS/BV inspection are available per order.
+- Material & Dimensional Confirmation: In-house structural fabrication, CNC machining, and three-stage dimensional checks are paired with qualified casting and elastomer partners. Exact alloy grade, hardness target, heat-treatment spec, and mounting interfaces are confirmed per order against customer drawings, OEM part numbers, or worn-part photos with a ruler. Pre-shipment inspection and real-time video or third-party SGS/BV inspection are available per order.
 - Manufacturing Base Heritage: Supported by a heavy-equipment manufacturing base established in 1973 in Xingyang, Zhengzhou, Henan, China (3 manufacturing sites, 100,000 m², 400+ staff). The 1973 date refers to the manufacturing base heritage.
 - Management System Scope: ISO 9001, ISO 14001, and ISO 45001 management system certifications cover the production and sales of ball mills and crushers and related management activities only; they do not represent concrete batching plant certification or blanket product certification.
 - Equipment Designations: Specific series designations (such as PE jaw crushers) are used where verified; other equipment is referenced by machine category and matched via drawing or nameplate.

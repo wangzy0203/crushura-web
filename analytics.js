@@ -1,8 +1,10 @@
 'use strict';
 (() => {
-  if (location.protocol !== 'https:' || !['crushura.com', 'www.crushura.com'].includes(location.hostname)) return;
+  const isProdHost = location.hostname === 'crushura.com' || location.hostname === 'www.crushura.com';
+  if (!isProdHost || location.protocol !== 'https:') return;
 
-  const id = document.currentScript.dataset.measurementId || 'G-M94BRSNWEL';
+  const id = document.currentScript.dataset.measurementId;
+  const clarityId = document.currentScript.dataset.clarityId;
   const page = document.body.dataset.page;
   const url = new URL(document.querySelector('meta[property="og:url"]').content);
   const source = url.pathname;
@@ -69,14 +71,16 @@
 
   const script = document.createElement('script');
   script.async = true;
-  script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+  script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id);
   document.head.append(script);
 
-  window.clarity = window.clarity || function () {
-    (window.clarity.q = window.clarity.q || []).push(arguments);
-  };
-  const clarityScript = document.createElement('script');
-  clarityScript.async = true;
-  clarityScript.src = 'https://www.clarity.ms/tag/zxcpbuqcka';
-  document.head.append(clarityScript);
+  if (clarityId) {
+    window.clarity = window.clarity || function () {
+      (window.clarity.q = window.clarity.q || []).push(arguments);
+    };
+    const clarityScript = document.createElement('script');
+    clarityScript.async = true;
+    clarityScript.src = 'https://www.clarity.ms/tag/' + encodeURIComponent(clarityId);
+    document.head.append(clarityScript);
+  }
 })();
